@@ -1,0 +1,32 @@
+[
+  {
+    "source": "/about.php",
+    "status": 301,
+    "destination": "https://antera.com.au/about"
+  },
+  {
+    "source": "/menu.php",
+    "status": 301,
+    "destination": "https://antera.com.au/menu"
+  },
+  {
+    "source": "/gallery.php",
+    "status": 301,
+    "destination": "https://antera.com.au/gallery"
+  },
+  {
+    "source": "/catering.php",
+    "status": 301,
+    "destination": "https://antera.com.au/catering"
+  },
+  {
+    "source": "/franchise.php",
+    "status": 301,
+    "destination": "https://antera.com.au/franchise"
+  },
+  {
+    "source": "/reservation.php",
+    "status": 301,
+    "destination": "https://antera.com.au/reservation"
+  }
+]

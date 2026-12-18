@@ -1,0 +1,713 @@
+{
+  "url": "https://antera.com.au/blog/ordering-indian-food-guide-how-to-order-a-balanced-indian-meal-for-the-first-time",
+  "route": "/blog/ordering-indian-food-guide-how-to-order-a-balanced-indian-meal-for-the-first-time",
+  "pathname": "/blog/ordering-indian-food-guide-how-to-order-a-balanced-indian-meal-for-the-first-time",
+  "query": {},
+  "status": 200,
+  "finalUrl": "https://antera.com.au/blog/ordering-indian-food-guide-how-to-order-a-balanced-indian-meal-for-the-first-time",
+  "redirected": false,
+  "rawHtmlFile": "raw-html/blog/ordering-indian-food-guide-how-to-order-a-balanced-indian-meal-for-the-first-time.html",
+  "seo": {
+    "title": "How to Order a Balanced Indian Meal for the First Time | Antera",
+    "description": "Learn how to order Indian appetisers, curries, breads, rice, drinks and desserts in a balanced way for couples, families or groups.",
+    "keywords": null,
+    "robots": "noindex, follow",
+    "author": null,
+    "viewport": "width=device-width, initial-scale=1.0",
+    "canonical": "https://antera.com.au/blog/ordering-indian-food-guide-how-to-order-a-balanced-indian-meal-for-the-first-time",
+    "openGraph": {
+      "og:title": "First Time Ordering Indian Food? Build a Balanced Meal With Confidence",
+      "og:description": "Use this beginner-friendly Indian dining guide to balance variety, spice level, mains, sides and portions without over-ordering.",
+      "og:type": "article",
+      "og:url": "https://antera.com.au/blog/ordering-indian-food-guide-how-to-order-a-balanced-indian-meal-for-the-first-time",
+      "og:image": "https://antera.com.au//assets/uploads/blog/53cdf247f37c2dae0a854d4ca4425f0e.png"
+    },
+    "twitter": {},
+    "icons": [
+      {
+        "rel": "icon",
+        "type": "image/png",
+        "sizes": null,
+        "href": "/assets/images/logo.png"
+      }
+    ],
+    "alternates": [],
+    "otherMeta": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "@id": "https://antera.com.au/#restaurant",
+        "name": "Antera Riverstone",
+        "url": "https://antera.com.au/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://antera.com.au/assets/images/logo.png"
+        },
+        "description": "Antera Riverstone is an Indian restaurant in Riverstone, NSW, serving authentic Indian cuisine for lunch, dinner, family dining, celebrations and catered events.",
+        "telephone": "+61 2 8605 2666",
+        "email": "anterariv@gmail.com",
+        "servesCuisine": "Indian",
+        "menu": "https://antera.com.au/menu",
+        "acceptsReservations": true,
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "50 Garfield Road East",
+          "addressLocality": "Riverstone",
+          "addressRegion": "NSW",
+          "postalCode": "2765",
+          "addressCountry": "AU"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "https://schema.org/Monday",
+              "https://schema.org/Tuesday",
+              "https://schema.org/Wednesday",
+              "https://schema.org/Thursday",
+              "https://schema.org/Friday"
+            ],
+            "opens": "12:00",
+            "closes": "22:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "https://schema.org/Saturday",
+              "https://schema.org/Sunday"
+            ],
+            "opens": "11:00",
+            "closes": "23:59"
+          }
+        ],
+        "potentialAction": {
+          "@type": "ReserveAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://antera.com.au/reservation",
+            "inLanguage": "en-AU",
+            "actionPlatform": [
+              "https://schema.org/DesktopWebPlatform",
+              "https://schema.org/MobileWebPlatform"
+            ]
+          },
+          "result": {
+            "@type": "FoodEstablishmentReservation",
+            "name": "Reserve a table at Antera Riverstone"
+          }
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Blog post",
+        "description": "Learn how to order Indian appetisers, curries, breads, rice, drinks and desserts in a balanced way for couples, families or groups.",
+        "author": {
+          "@type": "Organization",
+          "name": "Antera Restaurant"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Antera Restaurant",
+          "url": "https://antera.com.au"
+        }
+      }
+    ]
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "id": null,
+      "className": "post-hero-title",
+      "text": "Ordering Indian Food Guide: How to Order a Balanced Indian Meal for the First Time"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": null,
+      "text": "Frequently Asked Questions"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": null,
+      "text": "More from Antera"
+    }
+  ],
+  "sections": [
+    {
+      "tag": "article",
+      "id": null,
+      "className": "blog-post",
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Ordering Indian Food Guide: How to Order a Balanced Indian Meal for the First Time"
+        },
+        {
+          "tag": "h2",
+          "text": "Frequently Asked Questions"
+        },
+        {
+          "tag": "h2",
+          "text": "More from Antera"
+        }
+      ],
+      "paragraphs": [
+        "Learn how to order Indian appetisers, curries, breads, rice, drinks and desserts in a balanced way for couples, families or groups.",
+        "Planning your visit to an Indian restaurant with your family or friends for the first time might make you a little bit confused about ordering Indian food. When it comes to Indian food, the varieties and flavors are beyond the universe, often leaving you scratching your head as to what to order first. Specifically, when it's about ordering for a group for the first time, ensuring proper and well-balanced Indian food options on the dining table is crucial. From Indian appetisers to main courses and desserts, your friends or family members must feel stuffed, with satiated taste buds. You can make this possible with smart ordering. Indian food includes numerous flavors in terms of savour, spicy or tangy; therefore, ensuring that your dining table is full of balanced flavors can significantly make this an interactive and unforgettable dining experience.",
+        "Welcome to this blog post where you'll be introduced to a few factors indicating how to order Indian food for the first time, followed by the menu example at the end as well.",
+        "Start with a variety, not by volume!",
+        "If you think ordering Indian food in maximum volume would make your dining experience exciting, then you are completely wrong here. The hidden secret behind balancing the Indian flavors on your table is variety, not volume.",
+        "Order a few Indian appetisers!",
+        "The first and foremost thing you can do while ordering Indian food for the first time is add mouth-watering Indian appetisers.",
+        "Your main course needs to be perfect!",
+        "After appetisers, it's the main course that needs to be exciting and mouth-watering; therefore, it should be splendid and majestic.",
+        "If you prefer vegetarian options:-",
+        "If you prefer non-vegetarian options:-",
+        "Consider your spice preference before ordering!",
+        "Balance your dining table with breads & rice!",
+        "Here’s an example of ordering Indian food for the first time!",
+        "If you are two people:-",
+        "If you are in a group:-",
+        "Ordering and eating your meal while sitting relaxed in the restaurant is a great experience. However, if you are someone who loves to explore different food spots, then try Meat Mechanics once, as they provide food truck service.",
+        "The Bottom Line!",
+        "Summing up the above-mentioned points, you might have apparently understood the right way of ordering Indian food for the first time, considering your spice level along with the number of people you have been visiting a restaurant with. Smart ordering begins with knowing that adding a variety of flavors to your dining table is the real game of satisfying your taste buds.",
+        "Now that you have the real hack for ordering Indian food for the first time, let’s implement it by visiting the well-known restaurant, Antera. We offer perfect and authentic Indian food, satisfying your taste buds, along with serving you an unforgettable dining experience.",
+        "Mango Lassi would be the best choice for the first time, as it contains rejuvenating ingredients along with balanced sweetness to make you feel refreshed.",
+        "For the first time, you can try having Butter Chicken, with a scrumptious and perfect taste.",
+        "Indian cuisine often includes vegan-friendly food options, especially if you order South Indian cuisine, including rice and lentils; however, North Indian cuisine includes dairy products.",
+        "Flavourful Indian curry entirely depends on your preferred taste; however, the most loved ones are Butter Chicken and Kadai.",
+        "You can have Butter Chicken with garlic naan or tandoori roti to get exciting flavors to satisfy your taste buds.",
+        "Keep exploring"
+      ],
+      "listItems": [
+        "When you focus on ordering varieties of Indian food, such as tandoori dishes, grilled or drier dishes, then this is what we call having a balanced meal.",
+        "To keep everything balanced, you can consider having samosas, a tandoori dish such as Tandoori Chicken and an Indian curry.",
+        "Your friends or family having the balanced flavors would surely feel content and over the moon.",
+        "When you go through an Indian menu, you will surely find different Indian appetisers such as Samosa, Pakora, Paneer Tikka, Chicken Tikka and Samosa Chaat.",
+        "To add tandoori and smoky flavour, you can go with Paneer Tikka and Chicken Tikka; along with this, pakora and samosa can be considered for the crispy options.",
+        "Also, different chutney options might be available, tangy or spicy ones; you can order according to your taste preferences.",
+        "You can order Dal Makhani, Palak Paneer and Paneer Butter Masala, including different Indian spices and ingredients.",
+        "To balance your dining table, you can also go for a dry main course such as Aloo Gobi and Bhindi Masala.",
+        "As a beginner in Indian cuisine, if you prefer non-vegetarian options, then choosing Butter Chicken would be the perfect idea.",
+        "Instead of this, you can also choose Chicken Tikka Masala, along with Lamb Rogan Josh to make it a memorable meal.",
+        "After choosing appetisers and main course options, make sure to consider your preferred spice level as well.",
+        "Usually, Indian foods are very spicy; in fact, there are few dishes with mild spice levels, such as Butter Chicken, Dal Makhani and Korma.",
+        "You can even ask the server to balance the spice level according to your specific taste preferences to have the perfect meal of your entire life.",
+        "If you find any Indian dish with a high heat level, then you can combine it with Mango Lassi or yogurt, the perfect accompaniment for your exciting dining experience.",
+        "Do not go for only appetisers and Indian curries for your main course; instead, ensure you add Indian breads and rice alongside as well.",
+        "Different Indian breads such as garlic naan, roti or paratha can be added, making your dining experience super exciting.",
+        "Adding basmati rice gives you a wholesome and perfect meal to enjoy, especially with Indian curries such as Dal Makhani and Paneer Butter Masala.",
+        "For appetisers, you can choose 1 platter; the specific appetiser depends on your personal choice. However, choosing samosa and pakora would be better for the first time.",
+        "For the main course, you can choose 2 mains: Dal Makhani and Butter Chicken; however, the choice is yours.",
+        "You can consider including one basmati rice plate, along with a few Indian breads, for a complete meal.",
+        "Even though you have been choosing Indian food for a group, consider balancing the flavors rather than adding volume.",
+        "For appetizers, you can go for 2 or 3 shared platters of samosa or pakora.",
+        "For the main course, you can add 3 curries, along with one or two dry options, such as Dal Makhani, Butter Chicken, Paneer Butter Masala and Aloo Gobi.",
+        "Adding multiple shared baskets of Indian breads, along with a generous portion of rice, can make for a perfect meal."
+      ],
+      "ctas": [
+        {
+          "tag": "a",
+          "text": "ordering Indian food",
+          "href": "https://antera.com.au/blog/how-to-order-indian-food-for-easy-group-sharing",
+          "className": null
+        },
+        {
+          "tag": "a",
+          "text": "group",
+          "href": "https://antera.com.au/function-centre",
+          "className": null
+        },
+        {
+          "tag": "a",
+          "text": "Indian menu",
+          "href": "https://antera.com.au/menu",
+          "className": null
+        },
+        {
+          "tag": "a",
+          "text": "spice level",
+          "href": "https://antera.com.au/blog/how-to-choose-your-spice-level-at-an-indian-restaurant-without-losing-the-flavour",
+          "className": null
+        },
+        {
+          "tag": "a",
+          "text": "Meat Mechanics",
+          "href": "https://meatmechanics.com.au/",
+          "className": null
+        },
+        {
+          "tag": "a",
+          "text": "Antera",
+          "href": "https://antera.com.au/",
+          "className": null
+        },
+        {
+          "tag": "a",
+          "text": "← Back to all blogs",
+          "href": "/blog/",
+          "className": null
+        },
+        {
+          "tag": "a",
+          "text": "Stories Too Much Curry Or Not Enough Naan? How Much Indian Takeout To Order, Depending On The Number Of Members? Nov 13, 2026",
+          "href": "/blog/too-much-curry-or-not-enough-naan-how-much-indian-takeout-to-order-depending-on-the-number-of-members",
+          "className": "post-related-slide"
+        },
+        {
+          "tag": "a",
+          "text": "Stories Indian Desserts Beyond Gulab Jamun: A Guide to Textures, Flavours and Festive Sweets Nov 10, 2026",
+          "href": "/blog/indian-desserts-beyond-gulab-jamun-a-guide-to-textures-flavours-and-festive-sweets",
+          "className": "post-related-slide"
+        },
+        {
+          "tag": "a",
+          "text": "Indian food Indian Wedding Catering: Comprehensive Guide To Indian Wedding Food Dec 7, 2026",
+          "href": "/blog/indian-wedding-catering-comprehensive-guide-to-indian-wedding-food",
+          "className": "post-related-slide"
+        },
+        {
+          "tag": "a",
+          "text": "Indian Food How to Choose Your Spice Level at an Indian Restaurant Without Losing the Flavour Oct 19, 2026",
+          "href": "/blog/how-to-choose-your-spice-level-at-an-indian-restaurant-without-losing-the-flavour",
+          "className": "post-related-slide"
+        },
+        {
+          "tag": "a",
+          "text": "Indian Food How To Order Indian Food For Easy Group Sharing? Sep 23, 2026",
+          "href": "/blog/how-to-order-indian-food-for-easy-group-sharing",
+          "className": "post-related-slide"
+        },
+        {
+          "tag": "button",
+          "text": "←",
+          "href": null,
+          "className": null
+        },
+        {
+          "tag": "button",
+          "text": "→",
+          "href": null,
+          "className": null
+        }
+      ],
+      "text": "Ordering Indian Food Guide: How to Order a Balanced Indian Meal for the First Time Oct 24, 2026 · 6 min read · 71 views Learn how to order Indian appetisers, curries, breads, rice, drinks and desserts in a balanced way for couples, families or groups. Planning your visit to an Indian restaurant with your family or friends for the first time might make you a little bit confused about ordering Indian food. When it comes to Indian food, the varieties and flavors are beyond the universe, often leaving you scratching your head as to what to order first. Specifically, when it's about ordering for a group for the first time, ensuring proper and well-balanced Indian food options on the dining table is crucial. From Indian appetisers to main courses and desserts, your friends or family members must feel stuffed, with satiated taste buds. You can make this possible with smart ordering. Indian food includes numerous flavors in terms of savour, spicy or tangy; therefore, ensuring that your dining table is full of balanced flavors can significantly make this an interactive and unforgettable dining experience. Welcome to this blog post where you'll be introduced to a few factors indicating how to order Indian food for the first time, followed by the menu example at the end as well. Start with a variety, not by volume! If you think ordering Indian food in maximum volume would make your dining experience exciting, then you are completely wrong here. The hidden secret behind balancing the Indian flavors on your table is variety, not volume. When you focus on ordering varieties of Indian food, such as tandoori dishes, grilled or drier dishes, then this is what we call having a balanced meal. To keep everything balanced, you can consider having samosas, a tandoori dish such as Tandoori Chicken and an Indian curry.Your friends or family having the balanced flavors would surely feel content and over the moon. Order a few Indian appetisers! The first and foremost thing you can do while ordering Indian food for the first time is add mouth-watering Indian appetisers. When you go through an Indian menu, you will surely find different Indian appetisers such as Samosa, Pakora, Paneer Tikka, Chicken Tikka and Samosa Chaat. To add tandoori and smoky flavour, you can go with Paneer Tikka and Chicken Tikka; along with this, pakora and samosa can be considered for the crispy options.Also, different chutney options might be available, tangy or spicy ones; you can order according to your taste preferences. Your main course needs to be perfect! After appetisers, it's the main course that needs to be exciting and mouth-watering; therefore, it should be splendid and majestic. If you prefer vegetarian options:- You can order Dal Makhani, Palak Paneer and Paneer Butter Masala, including different Indian spices and ingredients. To balance your dining table, you can also go for a dry main course such as Aloo Gobi and Bhindi Masala. If you prefer non-vegetarian options:- As a beginner in Indian cuisine, if you prefer non-vegetarian options, then choosing Butter Chicken would be the perfect idea. Instead of this, you can also choose Chicken Tikka Masala, along with Lamb Rogan Josh to make it a memorable meal. Consider your spice preference before ordering! After choosing appetisers and main course options, make sure to consider your preferred spice level as well. Usually, Indian foods are very spicy; in fact, there are few dishes with mild spice levels, such as Butter Chicken, Dal Makhani and Korma. You can even ask the server to balance the spice level according to your specific taste preferences to have the perfect meal of your entire life. If you find any Indian dish with a high heat level, then you can combine it with Mango Lassi or yogurt, the perfect accompaniment for your exciting dining experience.Balance your dining table with breads & rice! Do not go for only appetisers and Indian curries for your main course; instead, ensure you add Indian breads and rice alongside as well. Different Indian breads such as garlic naan, roti or paratha can be added, making your dining experience super exciting. Adding basmati rice gives you a wholesome and perfect meal to enjoy, especially with Indian curries such as Dal Makhani and Paneer Butter Masala. Here’s an example of ordering Indian food for the first time! If you are two people:- For appetisers, you can choose 1 platter; the specific appetiser depends on your personal choice. However, choosing samosa and pakora would be better for the first time. For the main course, you can choose 2 mains: Dal Makhani and Butter Chicken; however, the choice is yours. You can consider including one basmati rice plate, along with a few Indian breads, for a complete meal.If you are in a group:- Even though you have been choosing Indian food for a group, consider balancing the flavors rather than adding volume. For appetizers, you can go for 2 or 3 shared platters of samosa or pakora.For the main course, you can add 3 curries, along with one or two dry options, such as Dal Makhani, Butter Chicken, Paneer Butter Masala and Aloo Gobi. Adding multiple shared baskets of Indian breads, along with a generous portion of rice, can make for a perfect meal. Ordering and eating your meal while sitting relaxed in the restaurant is a great experience. However, if you are someone who loves to explore different food spots, then try Meat Mechanics once, as they provide food truck service. The Bottom Line!Summing up the above-mentioned points, you might have apparently understood the right way of ordering Indian food for the first time, considering your spice level along with the number of people you have been visiting a restaurant with. Smart ordering begins with knowing that adding a variety of flavors to your dining table is the real game of satisfying your taste buds. Now that you have the real hack for ordering Indian food for the first time, let’s implement it by visiting the well-known restaurant, Antera. We offer perfect and authentic Indian food, satisfying your taste buds, along with serving you an unforgettable dining experience. Frequently Asked Questions Which Indian drink would be best for the first time? Mango Lassi would be the best choice for the first time, as it contains rejuvenating ingredients along with balanced sweetness to make you feel refreshed. What is the best Indian dish for someone who has never been into Indian cuisine? For the first time, you can try having Butter Chicken, with a scrumptious and perfect taste. Are Indian foods vegan-friendly or not? Indian cuisine often includes vegan-friendly food options, especially if you order South Indian cuisine, including rice and lentils; however, North Indian cuisine includes dairy products. Which Indian curry has the most flavourful taste? Flavourful Indian curry entirely depends on your preferred taste; however, the most loved ones are Butter Chicken and Kadai. What to have with Butter Chicken for a perfect meal? You can have Butter Chicken with garlic naan or tandoori roti to get exciting flavors to satisfy your taste buds. ← Back to all blogs Keep exploring More from Antera Stories Too Much Curry Or Not Enough Naan? How Much Indian Takeout To Order, Depending On The Number Of Members? Nov 13, 2026 Stories Indian Desserts Beyond Gulab Jamun: A Guide to Textures, Flavours and Festive Sweets Nov 10, 2026 Indian food Indian Wedding Catering: Comprehensive Guide To Indian Wedding Food Dec 7, 2026 Indian Food How to Choose Your Spice Level at an Indian Restaurant Without Losing the Flavour Oct 19, 2026 Indian Food How To Order Indian Food For Easy Group Sharing? Sep 23, 2026 ← 5 stories →"
+    }
+  ],
+  "mainText": "Home Menu Veg Starters Non Veg Starters Kababs & Tikkas Soups Indo Chinese Mains - Veg Indo Chinese Mains - Non Veg Dosa (Lunch Only) Kids Menu Veg Curries Non Veg Curries Weekday Lunch Thali Antera Signature Combos Biryanis - Non Veg Biryanis - Veg Breads Rice Antera Grand Feast Desserts Beverages Mocktails Cocktails Beers Spirits Wines Our Story Gallery Catering & Events Function Centre Franchise Contact 📅 Reserve Table Learn how to order Indian appetisers, curries, breads, rice, drinks and desserts in a balanced way for couples, families or groups. Planning your visit to an Indian restaurant with your family or friends for the first time might make you a little bit confused about ordering Indian food. When it comes to Indian food, the varieties and flavors are beyond the universe, often leaving you scratching your head as to what to order first. Specifically, when it's about ordering for a group for the first time, ensuring proper and well-balanced Indian food options on the dining table is crucial. From Indian appetisers to main courses and desserts, your friends or family members must feel stuffed, with satiated taste buds. You can make this possible with smart ordering. Indian food includes numerous flavors in terms of savour, spicy or tangy; therefore, ensuring that your dining table is full of balanced flavors can significantly make this an interactive and unforgettable dining experience. Welcome to this blog post where you'll be introduced to a few factors indicating how to order Indian food for the first time, followed by the menu example at the end as well. Start with a variety, not by volume! If you think ordering Indian food in maximum volume would make your dining experience exciting, then you are completely wrong here. The hidden secret behind balancing the Indian flavors on your table is variety, not volume. When you focus on ordering varieties of Indian food, such as tandoori dishes, grilled or drier dishes, then this is what we call having a balanced meal. To keep everything balanced, you can consider having samosas, a tandoori dish such as Tandoori Chicken and an Indian curry.Your friends or family having the balanced flavors would surely feel content and over the moon. Order a few Indian appetisers! The first and foremost thing you can do while ordering Indian food for the first time is add mouth-watering Indian appetisers. When you go through an Indian menu, you will surely find different Indian appetisers such as Samosa, Pakora, Paneer Tikka, Chicken Tikka and Samosa Chaat. To add tandoori and smoky flavour, you can go with Paneer Tikka and Chicken Tikka; along with this, pakora and samosa can be considered for the crispy options.Also, different chutney options might be available, tangy or spicy ones; you can order according to your taste preferences. Your main course needs to be perfect! After appetisers, it's the main course that needs to be exciting and mouth-watering; therefore, it should be splendid and majestic. If you prefer vegetarian options:- You can order Dal Makhani, Palak Paneer and Paneer Butter Masala, including different Indian spices and ingredients. To balance your dining table, you can also go for a dry main course such as Aloo Gobi and Bhindi Masala. If you prefer non-vegetarian options:- As a beginner in Indian cuisine, if you prefer non-vegetarian options, then choosing Butter Chicken would be the perfect idea. Instead of this, you can also choose Chicken Tikka Masala, along with Lamb Rogan Josh to make it a memorable meal. Consider your spice preference before ordering! After choosing appetisers and main course options, make sure to consider your preferred spice level as well. Usually, Indian foods are very spicy; in fact, there are few dishes with mild spice levels, such as Butter Chicken, Dal Makhani and Korma. You can even ask the server to balance the spice level according to your specific taste preferences to have the perfect meal of your entire life. If you find any Indian dish with a high heat level, then you can combine it with Mango Lassi or yogurt, the perfect accompaniment for your exciting dining experience.Balance your dining table with breads & rice! Do not go for only appetisers and Indian curries for your main course; instead, ensure you add Indian breads and rice alongside as well. Different Indian breads such as garlic naan, roti or paratha can be added, making your dining experience super exciting. Adding basmati rice gives you a wholesome and perfect meal to enjoy, especially with Indian curries such as Dal Makhani and Paneer Butter Masala. Here’s an example of ordering Indian food for the first time! If you are two people:- For appetisers, you can choose 1 platter; the specific appetiser depends on your personal choice. However, choosing samosa and pakora would be better for the first time. For the main course, you can choose 2 mains: Dal Makhani and Butter Chicken; however, the choice is yours. You can consider including one basmati rice plate, along with a few Indian breads, for a complete meal.If you are in a group:- Even though you have been choosing Indian food for a group, consider balancing the flavors rather than adding volume. For appetizers, you can go for 2 or 3 shared platters of samosa or pakora.For the main course, you can add 3 curries, along with one or two dry options, such as Dal Makhani, Butter Chicken, Paneer Butter Masala and Aloo Gobi. Adding multiple shared baskets of Indian breads, along with a generous portion of rice, can make for a perfect meal. Ordering and eating your meal while sitting relaxed in the restaurant is a great experience. However, if you are someone who loves to explore different food spots, then try Meat Mechanics once, as they provide food truck service. The Bottom Line!Summing up the above-mentioned points, you might have apparently understood the right way of ordering Indian food for the first time, considering your spice level along with the number of people you have been visiting a restaurant with. Smart ordering begins with knowing that adding a variety of flavors to your dining table is the real game of satisfying your taste buds. Now that you have the real hack for ordering Indian food for the first time, let’s implement it by visiting the well-known restaurant, Antera. We offer perfect and authentic Indian food, satisfying your taste buds, along with serving you an unforgettable dining experience. Frequently Asked Questions Which Indian drink would be best for the first time? Mango Lassi would be the best choice for the first time, as it contains rejuvenating ingredients along with balanced sweetness to make you feel refreshed. What is the best Indian dish for someone who has never been into Indian cuisine? For the first time, you can try having Butter Chicken, with a scrumptious and perfect taste. Are Indian foods vegan-friendly or not? Indian cuisine often includes vegan-friendly food options, especially if you order South Indian cuisine, including rice and lentils; however, North Indian cuisine includes dairy products. Which Indian curry has the most flavourful taste? Flavourful Indian curry entirely depends on your preferred taste; however, the most loved ones are Butter Chicken and Kadai. What to have with Butter Chicken for a perfect meal? You can have Butter Chicken with garlic naan or tandoori roti to get exciting flavors to satisfy your taste buds. ← Back to all blogs Keep exploring More from Antera Stories Too Much Curry Or Not Enough Naan? How Much Indian Takeout To Order, Depending On The Number Of Members? Nov 13, 2026 Stories Indian Desserts Beyond Gulab Jamun: A Guide to Textures, Flavours and Festive Sweets Nov 10, 2026 Indian food Indian Wedding Catering: Comprehensive Guide To Indian Wedding Food Dec 7, 2026 Indian Food How to Choose Your Spice Level at an Indian Restaurant Without Losing the Flavour Oct 19, 2026 Indian Food How To Order Indian Food For Easy Group Sharing? Sep 23, 2026 ← 5 stories → Floating Buttons Container --> Online Order Download Menu × ← →",
+  "forms": [
+    {
+      "id": null,
+      "className": "newsletter-form",
+      "action": "/ajax/subscribe.php",
+      "method": "POST",
+      "fields": [
+        {
+          "tag": "input",
+          "type": "hidden",
+          "name": "csrf_token",
+          "id": null,
+          "placeholder": null,
+          "required": false,
+          "value": "de3d623898fd5f2c603321a7396497dfb15a07eea1f139dc85911c74d3ea50a7"
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "website_url_hp",
+          "id": null,
+          "placeholder": null,
+          "required": false,
+          "value": null
+        },
+        {
+          "tag": "input",
+          "type": "hidden",
+          "name": "form_start_time",
+          "id": null,
+          "placeholder": null,
+          "required": false,
+          "value": "1797579000"
+        },
+        {
+          "tag": "input",
+          "type": "email",
+          "name": "email",
+          "id": null,
+          "placeholder": "Your email address",
+          "required": true,
+          "value": null
+        },
+        {
+          "tag": "button",
+          "type": "submit",
+          "name": null,
+          "id": null,
+          "placeholder": null,
+          "required": false,
+          "value": null,
+          "text": "Join"
+        }
+      ]
+    }
+  ],
+  "links": {
+    "internal": [
+      "https://antera.com.au/",
+      "https://antera.com.au/about",
+      "https://antera.com.au/assets/images/menu/Latest-menu.pdf",
+      "https://antera.com.au/blog/",
+      "https://antera.com.au/blog/how-to-choose-your-spice-level-at-an-indian-restaurant-without-losing-the-flavour",
+      "https://antera.com.au/blog/how-to-order-indian-food-for-easy-group-sharing",
+      "https://antera.com.au/blog/indian-desserts-beyond-gulab-jamun-a-guide-to-textures-flavours-and-festive-sweets",
+      "https://antera.com.au/blog/indian-wedding-catering-comprehensive-guide-to-indian-wedding-food",
+      "https://antera.com.au/blog/too-much-curry-or-not-enough-naan-how-much-indian-takeout-to-order-depending-on-the-number-of-members",
+      "https://antera.com.au/catering",
+      "https://antera.com.au/contact",
+      "https://antera.com.au/franchise",
+      "https://antera.com.au/function-centre",
+      "https://antera.com.au/gallery",
+      "https://antera.com.au/menu",
+      "https://antera.com.au/menu?category=antera-grand-feast",
+      "https://antera.com.au/menu?category=antera-signature-combos",
+      "https://antera.com.au/menu?category=beers",
+      "https://antera.com.au/menu?category=beverages",
+      "https://antera.com.au/menu?category=biryanis-non-veg",
+      "https://antera.com.au/menu?category=biryanis-veg",
+      "https://antera.com.au/menu?category=breads",
+      "https://antera.com.au/menu?category=cocktails",
+      "https://antera.com.au/menu?category=desserts",
+      "https://antera.com.au/menu?category=dosa-lunch-only",
+      "https://antera.com.au/menu?category=indo-chinese-mains-non-veg",
+      "https://antera.com.au/menu?category=indo-chinese-mains-veg",
+      "https://antera.com.au/menu?category=kababs-tikkas",
+      "https://antera.com.au/menu?category=kids-menu",
+      "https://antera.com.au/menu?category=mocktails",
+      "https://antera.com.au/menu?category=non-veg-curries",
+      "https://antera.com.au/menu?category=non-veg-starters",
+      "https://antera.com.au/menu?category=rice",
+      "https://antera.com.au/menu?category=soups",
+      "https://antera.com.au/menu?category=spirits",
+      "https://antera.com.au/menu?category=veg-curries",
+      "https://antera.com.au/menu?category=veg-starters",
+      "https://antera.com.au/menu?category=weekday-lunch-thali",
+      "https://antera.com.au/menu?category=wines",
+      "https://antera.com.au/reservation"
+    ],
+    "external": [
+      "https://flymediatech.com/",
+      "https://meatmechanics.com.au/",
+      "https://orderonline-antera.twirll.com/order-online/menu",
+      "https://wa.me/61481552666",
+      "https://www.facebook.com/people/Antera-Riverstone/61578949727535/",
+      "https://www.instagram.com/anterariverstone/",
+      "https://www.tiktok.com/@antera.riverstone"
+    ],
+    "tel": [
+      "tel:+61481552666",
+      "tel:0286052666"
+    ],
+    "mailto": [
+      "mailto:anterariv@gmail.com"
+    ]
+  },
+  "media": [
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/logo.png",
+      "localPath": "/assets/images/logo.png",
+      "alt": "Antera",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_biryani.jpg",
+      "localPath": "/assets/images/dishes/chicken_biryani.jpg",
+      "alt": "Category Preview",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/blog/53cdf247f37c2dae0a854d4ca4425f0e.png",
+      "localPath": "/assets/uploads/blog/53cdf247f37c2dae0a854d4ca4425f0e.png",
+      "alt": "Ordering Indian Food Guide: How to Order a Balanced Indian Meal for the First Time",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/blog/3ba94f5be6bb85c186435a48add72872.png",
+      "localPath": "/assets/uploads/blog/3ba94f5be6bb85c186435a48add72872.png",
+      "alt": "Too Much Curry Or Not Enough Naan? How Much Indian Takeout To Order, Depending On The Number Of Members?",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/blog/30d57eed9dfdc8877d324de440fe3b8e.png",
+      "localPath": "/assets/uploads/blog/30d57eed9dfdc8877d324de440fe3b8e.png",
+      "alt": "Indian Desserts Beyond Gulab Jamun: A Guide to Textures, Flavours and Festive Sweets",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/blog/c103b721c92bbafc8831b5e4de4a8e60.png",
+      "localPath": "/assets/uploads/blog/c103b721c92bbafc8831b5e4de4a8e60.png",
+      "alt": "Indian Wedding Catering: Comprehensive Guide To Indian Wedding Food",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/blog/e711cdb1d5cae9b82775a91c5e85c8eb.png",
+      "localPath": "/assets/uploads/blog/e711cdb1d5cae9b82775a91c5e85c8eb.png",
+      "alt": "How to Choose Your Spice Level at an Indian Restaurant Without Losing the Flavour",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/blog/9b128cc831420cf1d1e90b5114c72770.png",
+      "localPath": "/assets/uploads/blog/9b128cc831420cf1d1e90b5114c72770.png",
+      "alt": "How To Order Indian Food For Easy Group Sharing?",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/svg/handi.png",
+      "localPath": "/assets/svg/handi.png",
+      "alt": "",
+      "title": null,
+      "width": "120",
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/svg/mandala.png",
+      "localPath": "/assets/svg/mandala.png",
+      "alt": "",
+      "title": null,
+      "width": "200",
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/svg/saffron.png",
+      "localPath": "/assets/svg/saffron.png",
+      "alt": "",
+      "title": null,
+      "width": "80",
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/gobi_65_chilli.jpg",
+      "localPath": "/assets/images/dishes/gobi_65_chilli.jpg",
+      "alt": "Veg Starters"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_65_chilli.jpg",
+      "localPath": "/assets/images/dishes/chicken_65_chilli.jpg",
+      "alt": "Non Veg Starters"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/tandoori_chicken.jpg",
+      "localPath": "/assets/images/dishes/tandoori_chicken.jpg",
+      "alt": "Kababs & Tikkas"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/manchow_soup_new.jpg",
+      "localPath": "/assets/images/dishes/manchow_soup_new.jpg",
+      "alt": "Soups"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/veg_manchurian.jpg",
+      "localPath": "/assets/images/dishes/veg_manchurian.jpg",
+      "alt": "Indo Chinese Mains - Veg"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_chilli.jpg",
+      "localPath": "/assets/images/dishes/chicken_chilli.jpg",
+      "alt": "Indo Chinese Mains - Non Veg"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/dosa_varieties.jpg",
+      "localPath": "/assets/images/dishes/dosa_varieties.jpg",
+      "alt": "Dosa (Lunch Only)"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_nuggets.jpg",
+      "localPath": "/assets/images/dishes/chicken_nuggets.jpg",
+      "alt": "Kids Menu"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/palak_paneer.jpg",
+      "localPath": "/assets/images/dishes/palak_paneer.jpg",
+      "alt": "Veg Curries"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/mutton_curry.jpg",
+      "localPath": "/assets/images/dishes/mutton_curry.jpg",
+      "alt": "Non Veg Curries"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/feast_thali_mutton.jpg",
+      "localPath": "/assets/images/dishes/feast_thali_mutton.jpg",
+      "alt": "Weekday Lunch Thali"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/combo_pakodi_korma.jpg",
+      "localPath": "/assets/images/dishes/combo_pakodi_korma.jpg",
+      "alt": "Antera Signature Combos"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_biryani.jpg",
+      "localPath": "/assets/images/dishes/chicken_biryani.jpg",
+      "alt": "Biryanis - Non Veg"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/mix_veg_biryani.jpg",
+      "localPath": "/assets/images/dishes/mix_veg_biryani.jpg",
+      "alt": "Biryanis - Veg"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/garlic_naan.jpg",
+      "localPath": "/assets/images/dishes/garlic_naan.jpg",
+      "alt": "Breads"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/jeera_rice.jpg",
+      "localPath": "/assets/images/dishes/jeera_rice.jpg",
+      "alt": "Rice"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/grand_feast.jpg",
+      "localPath": "/assets/images/dishes/grand_feast.jpg",
+      "alt": "Antera Grand Feast"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/gulab_jamun.jpg",
+      "localPath": "/assets/images/dishes/gulab_jamun.jpg",
+      "alt": "Desserts"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/mango_lassi.jpg",
+      "localPath": "/assets/images/dishes/mango_lassi.jpg",
+      "alt": "Beverages"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/lychee_cocktail.jpg",
+      "localPath": "/assets/images/dishes/lychee_cocktail.jpg",
+      "alt": "Mocktails"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/long_island_cocktail.jpg",
+      "localPath": "/assets/images/dishes/long_island_cocktail.jpg",
+      "alt": "Cocktails"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/beer_bottles.jpg",
+      "localPath": "/assets/images/dishes/beer_bottles.jpg",
+      "alt": "Beers"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chivas.jpg",
+      "localPath": "/assets/images/dishes/chivas.jpg",
+      "alt": "Spirits"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/brut_cuvee.jpg",
+      "localPath": "/assets/images/dishes/brut_cuvee.jpg",
+      "alt": "Wines"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/nalli_biryani.jpg",
+      "localPath": "/assets/images/dishes/nalli_biryani.jpg",
+      "alt": "Best Sellers"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/paneer_masala.jpg",
+      "localPath": "/assets/images/dishes/paneer_masala.jpg",
+      "alt": "Vegetarian"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/guntur_chicken.jpg",
+      "localPath": "/assets/images/dishes/guntur_chicken.jpg",
+      "alt": "Spicy Picks"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/mutton_biryani.jpg",
+      "localPath": "/assets/images/dishes/mutton_biryani.jpg",
+      "alt": "Signature Combos"
+    },
+    {
+      "type": "pdf",
+      "url": "https://antera.com.au/assets/images/menu/Latest-menu.pdf",
+      "localPath": "/assets/images/menu/Latest-menu.pdf",
+      "label": "Download Menu"
+    }
+  ],
+  "stylesheets": [
+    "/assets/css/style.css",
+    "/assets/css/animations.css",
+    "/assets/css/banner.css",
+    "/assets/css/blog.css"
+  ],
+  "scripts": [
+    "https://www.googletagmanager.com/gtag/js?id=G-J8919308CE",
+    "/assets/js/main.js"
+  ]
+}

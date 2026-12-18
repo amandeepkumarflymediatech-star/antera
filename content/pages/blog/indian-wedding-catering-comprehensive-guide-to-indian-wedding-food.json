@@ -1,0 +1,719 @@
+{
+  "url": "https://antera.com.au/blog/indian-wedding-catering-comprehensive-guide-to-indian-wedding-food",
+  "route": "/blog/indian-wedding-catering-comprehensive-guide-to-indian-wedding-food",
+  "pathname": "/blog/indian-wedding-catering-comprehensive-guide-to-indian-wedding-food",
+  "query": {},
+  "status": 200,
+  "finalUrl": "https://antera.com.au/blog/indian-wedding-catering-comprehensive-guide-to-indian-wedding-food",
+  "redirected": false,
+  "rawHtmlFile": "raw-html/blog/indian-wedding-catering-comprehensive-guide-to-indian-wedding-food.html",
+  "seo": {
+    "title": "A Complete Guide to Wedding Food for Indian Wedding",
+    "description": "Discover the best Indian wedding catering ideas in Riverstone, from delicious starters and curries to traditional breads, desserts, and buffet options.",
+    "keywords": null,
+    "robots": "noindex, follow",
+    "author": null,
+    "viewport": "width=device-width, initial-scale=1.0",
+    "canonical": "https://antera.com.au/blog/indian-wedding-catering-comprehensive-guide-to-indian-wedding-food",
+    "openGraph": {
+      "og:title": "A Complete Guide to Wedding Food for Indian Wedding",
+      "og:description": "Discover the best Indian wedding catering ideas in Riverstone, from delicious starters and curries to traditional breads, desserts, and buffet options.",
+      "og:type": "article",
+      "og:url": "https://antera.com.au/blog/indian-wedding-catering-comprehensive-guide-to-indian-wedding-food",
+      "og:image": "/assets/uploads/blog/c103b721c92bbafc8831b5e4de4a8e60.png"
+    },
+    "twitter": {},
+    "icons": [
+      {
+        "rel": "icon",
+        "type": "image/png",
+        "sizes": null,
+        "href": "/assets/images/logo.png"
+      }
+    ],
+    "alternates": [],
+    "otherMeta": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "@id": "https://antera.com.au/#restaurant",
+        "name": "Antera Riverstone",
+        "url": "https://antera.com.au/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://antera.com.au/assets/images/logo.png"
+        },
+        "description": "Antera Riverstone is an Indian restaurant in Riverstone, NSW, serving authentic Indian cuisine for lunch, dinner, family dining, celebrations and catered events.",
+        "telephone": "+61 2 8605 2666",
+        "email": "anterariv@gmail.com",
+        "servesCuisine": "Indian",
+        "menu": "https://antera.com.au/menu",
+        "acceptsReservations": true,
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "50 Garfield Road East",
+          "addressLocality": "Riverstone",
+          "addressRegion": "NSW",
+          "postalCode": "2765",
+          "addressCountry": "AU"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "https://schema.org/Monday",
+              "https://schema.org/Tuesday",
+              "https://schema.org/Wednesday",
+              "https://schema.org/Thursday",
+              "https://schema.org/Friday"
+            ],
+            "opens": "12:00",
+            "closes": "22:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "https://schema.org/Saturday",
+              "https://schema.org/Sunday"
+            ],
+            "opens": "11:00",
+            "closes": "23:59"
+          }
+        ],
+        "potentialAction": {
+          "@type": "ReserveAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://antera.com.au/reservation",
+            "inLanguage": "en-AU",
+            "actionPlatform": [
+              "https://schema.org/DesktopWebPlatform",
+              "https://schema.org/MobileWebPlatform"
+            ]
+          },
+          "result": {
+            "@type": "FoodEstablishmentReservation",
+            "name": "Reserve a table at Antera Riverstone"
+          }
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@context": "https://schema.org",
+            "@type": "BlogPosting",
+            "headline": "Indian Wedding Catering: Comprehensive Guide To Indian Wedding Food",
+            "description": "Discover the best Indian wedding catering ideas in Riverstone, from delicious starters and curries to traditional breads, desserts, and buffet options.",
+            "datePublished": "2026-12-07T10:24:25+00:00",
+            "dateModified": "2026-12-18T07:26:29+00:00",
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "https://antera.com.au/blog/indian-wedding-catering-comprehensive-guide-to-indian-wedding-food"
+            },
+            "author": {
+              "@type": "Organization",
+              "name": "Antera Restaurant"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "Antera Restaurant",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://antera.com.au/assets/images/logo.png"
+              }
+            },
+            "image": [
+              "/assets/uploads/blog/c103b721c92bbafc8831b5e4de4a8e60.png"
+            ]
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "How can I decide the menu for my wedding when there is a wide variety of dishes available?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "You can decide on the dishes that are meaningful to you and your family, such as the curry your grandmother makes. You should keep in mind your guest list while deciding the menu, and an expert caterer can help to guide you in creating a balanced menu."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Some of our guests are not familiar with Indian dishes, so how can I make a balanced menu?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "A thoughtful menu can be perfect even for the guests who are unfamiliar with Indian food, as you can add fresh naan, samosas and flavourful tandoori chicken, which is always a hit with guests from all types of backgrounds."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How many months should I have to hire caterers?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "After making a guest list, you can hire professional caterers 6 to 8 months before the wedding day because during the wedding season, hiring caterers just a few days before can be more expensive."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Do you offer sweet dishes for Indian weddings?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes, you can choose any type of dish for your wedding day because Indian cuisine is not complete without Indian Sweets."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "id": null,
+      "className": "post-hero-title",
+      "text": "Indian Wedding Catering: Comprehensive Guide To Indian Wedding Food"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": null,
+      "text": "Frequently Asked Questions"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": null,
+      "text": "More from Antera"
+    }
+  ],
+  "sections": [
+    {
+      "tag": "article",
+      "id": null,
+      "className": "blog-post",
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Indian Wedding Catering: Comprehensive Guide To Indian Wedding Food"
+        },
+        {
+          "tag": "h2",
+          "text": "Frequently Asked Questions"
+        },
+        {
+          "tag": "h2",
+          "text": "More from Antera"
+        }
+      ],
+      "paragraphs": [
+        "Discover the best Indian wedding catering ideas in Riverstone, from delicious starters and curries to traditional breads, desserts, and buffet options.",
+        "Are you hosting an event and worrying about food? Of course, it should be a worry for weddings because food is a crucial part of every event, whether it is a small birthday party or a corporate lunch. If you want your event to feel unique and leave a lasting impression on every guest, then this blog is for you. Take a deep breath and just imagine everyone is ready, music is starting, and the eye-catching decorative doors of your wedding hall are open.",
+        "At the same time, a mouthwatering, rich aroma of warm tandoori naan and curry fills the room. All your guests are smiling at the aroma even before reaching the food counters, and it is fine to stress over the food because great food brings everyone together. Suppose you have dreamed of serving the Best Indian Food for a Wedding in Riverstone and want your big day to become memorable for years. Then you can do this in one of the most powerful ways through an exceptional culinary experience by choosing Indian food.",
+        "What Is Indian Food And How Can Great Catering Make The Lasting Impression?",
+        "Indian catering is much more than just serving food, as it is about creating an atmosphere of warmth, celebration and sophisticated taste in your overall event. Whether you are hosting a corporate gathering, festive private party or an elegant wedding, a professional caterer who specializes in Indian cuisine will help to design a menu. From fragrant curry and grilled tandoori meat to delicate breads and desserts, every dish is presented to be a memorable part of the celebration. If you want BBQ and gourmet burgers or you are thinking of hiring food trucks with Indian catering for your event, you can contact Meat Mechanics.",
+        "Choose Indian Cuisine For Your Event",
+        "Choosing Indian food for your event is a beautiful way to treat your guests to a rich and dynamic culinary journey. The diversity of flavors, from mild and creamy to bold and spicy, ensures there is something to delight every palate. Indian food is visually stunning, with vibrant colors from spices such as turmeric and paprika that make for a beautiful presentation. Indian cuisine's abundance of vegetarian and vegan dishes makes it exceptional for guests with different dietary preferences.",
+        "Appetizers And Starters",
+        "This is your first chance to make a positive impression, as your guests’ first taste of the culinary journey you have planned. You can welcome your guests with flavorful paneer tikka and chicken kabab, selecting three to five appetizers that will set a warm, inviting tone for the rest of your celebrations.",
+        "Main Course: Curries, Tandoori and Many More",
+        "Indian cuisine offers a wide range of options from rich and creamy curries such as butter chicken and paneer makhani to tandoori meats and biryani with layered spices. You can select vegetarian options such as dal makhani and chana masala for your event.",
+        "Breads, Sides, and Desserts",
+        "No Indian meal is complete without essential supporting dishes, such as freshly baked breads like soft naan or wheat roti that are a perfect combination with delicious curry. For a sweet finish, you can please your guests with warm, syrup-soaked gulab jamun, creamy rice kheer, or rich carrot halwa; these are the dishes that make the meal feel truly complete and memorable.",
+        "Service Style: Buffet vs. Plated",
+        "Buffet-style service is an amazing option for creating a relaxed and social atmosphere, and this helps guests interact while exploring a wide range of dishes at their own pace. However, the plated system provides a more formal and traditional dining experience.",
+        "Role Of Food In Wedding Rituals",
+        "Many dishes served at Indian weddings carry a meaning and old tradition with them; therefore, these recipes pass from one generation to the next. A food menu is an amazing way to connect the past to the future or the old generation to the new one.",
+        "Conclusion",
+        "Planning an event can be challenging when it comes to deciding on food for an event, whether it is a small party, a corporate gathering or a large wedding event. The most important decision you make for your wedding is to choose the right caterers because now you may know the importance of the food in any event, as we mentioned above.",
+        "However, it is not just about hiring the vendors; it is all about finding the right partner who can help you to transform your dream into reality. Experienced caterers listen to you carefully, and some professional caterers offer expert guidance that would be beneficial for your event. After hiring the right catering partner, you can just focus on your celebration; they will manage every detail.",
+        "You can contact experienced caterers at Antera if you are looking for the best Indian food for your Indian guests, as Antera is the best Indian restaurant in Riverstone. They have years of experience not just in preparing food but also in flow and presenting food in exceptional ways, and all these things are crucial to completing large-scale celebrations such as Indian weddings.",
+        "You can decide on the dishes that are meaningful to you and your family, such as the curry your grandmother makes. You should keep in mind your guest list while deciding the menu, and an expert caterer can help to guide you in creating a balanced menu.",
+        "A thoughtful menu can be perfect even for the guests who are unfamiliar with Indian food, as you can add fresh naan, samosas and flavourful tandoori chicken, which is always a hit with guests from all types of backgrounds.",
+        "After making a guest list, you can hire professional caterers 6 to 8 months before the wedding day because during the wedding season, hiring caterers just a few days before can be more expensive.",
+        "Yes, you can choose any type of dish for your wedding day because Indian cuisine is not complete without Indian Sweets.",
+        "Keep exploring"
+      ],
+      "listItems": [],
+      "ctas": [
+        {
+          "tag": "a",
+          "text": "Best Indian Food for a Wedding in Riverstone",
+          "href": "https://antera.com.au/",
+          "className": null
+        },
+        {
+          "tag": "a",
+          "text": "Meat Mechanics",
+          "href": "https://meatmechanics.com.au/",
+          "className": null
+        },
+        {
+          "tag": "a",
+          "text": "← Back to all blogs",
+          "href": "/blog/",
+          "className": null
+        },
+        {
+          "tag": "a",
+          "text": "Indian Food How to Choose Your Spice Level at an Indian Restaurant Without Losing the Flavour Oct 19, 2026",
+          "href": "/blog/how-to-choose-your-spice-level-at-an-indian-restaurant-without-losing-the-flavour",
+          "className": "post-related-slide"
+        },
+        {
+          "tag": "a",
+          "text": "Indian Food How To Order Indian Food For Easy Group Sharing? Sep 23, 2026",
+          "href": "/blog/how-to-order-indian-food-for-easy-group-sharing",
+          "className": "post-related-slide"
+        },
+        {
+          "tag": "a",
+          "text": "Indian Food What Do You Order From The Vegetarian Menu For High Protein? Sep 21, 2026",
+          "href": "/blog/what-do-you-order-from-the-vegetarian-menu-for-high-protein",
+          "className": "post-related-slide"
+        },
+        {
+          "tag": "a",
+          "text": "Indian Food What Are The Signature Dishes Of Chettinad Cuisine In Tamil Nadu? Aug 29, 2026",
+          "href": "/blog/what-are-the-signature-dishes-of-chettinad-cuisine-in-tamil-nadu",
+          "className": "post-related-slide"
+        },
+        {
+          "tag": "a",
+          "text": "Indian Food What Bhojpuri dishes are recommended if you are trying Uttar Pradesh and Bihari cuisine for the first time? Aug 29, 2026",
+          "href": "/blog/what-bhojpuri-dishes-are-recommended-if-you-are-trying-uttar-pradesh-and-bihari-cuisine-for-the-first-time",
+          "className": "post-related-slide"
+        },
+        {
+          "tag": "button",
+          "text": "←",
+          "href": null,
+          "className": null
+        },
+        {
+          "tag": "button",
+          "text": "→",
+          "href": null,
+          "className": null
+        }
+      ],
+      "text": "Indian food Indian Wedding Catering: Comprehensive Guide To Indian Wedding Food Dec 7, 2026 · 5 min read · 120 views Discover the best Indian wedding catering ideas in Riverstone, from delicious starters and curries to traditional breads, desserts, and buffet options. Are you hosting an event and worrying about food? Of course, it should be a worry for weddings because food is a crucial part of every event, whether it is a small birthday party or a corporate lunch. If you want your event to feel unique and leave a lasting impression on every guest, then this blog is for you. Take a deep breath and just imagine everyone is ready, music is starting, and the eye-catching decorative doors of your wedding hall are open.At the same time, a mouthwatering, rich aroma of warm tandoori naan and curry fills the room. All your guests are smiling at the aroma even before reaching the food counters, and it is fine to stress over the food because great food brings everyone together. Suppose you have dreamed of serving the Best Indian Food for a Wedding in Riverstone and want your big day to become memorable for years. Then you can do this in one of the most powerful ways through an exceptional culinary experience by choosing Indian food. What Is Indian Food And How Can Great Catering Make The Lasting Impression? Indian catering is much more than just serving food, as it is about creating an atmosphere of warmth, celebration and sophisticated taste in your overall event. Whether you are hosting a corporate gathering, festive private party or an elegant wedding, a professional caterer who specializes in Indian cuisine will help to design a menu. From fragrant curry and grilled tandoori meat to delicate breads and desserts, every dish is presented to be a memorable part of the celebration. If you want BBQ and gourmet burgers or you are thinking of hiring food trucks with Indian catering for your event, you can contact Meat Mechanics. Choose Indian Cuisine For Your EventChoosing Indian food for your event is a beautiful way to treat your guests to a rich and dynamic culinary journey. The diversity of flavors, from mild and creamy to bold and spicy, ensures there is something to delight every palate. Indian food is visually stunning, with vibrant colors from spices such as turmeric and paprika that make for a beautiful presentation. Indian cuisine's abundance of vegetarian and vegan dishes makes it exceptional for guests with different dietary preferences.Appetizers And StartersThis is your first chance to make a positive impression, as your guests’ first taste of the culinary journey you have planned. You can welcome your guests with flavorful paneer tikka and chicken kabab, selecting three to five appetizers that will set a warm, inviting tone for the rest of your celebrations.Main Course: Curries, Tandoori and Many MoreIndian cuisine offers a wide range of options from rich and creamy curries such as butter chicken and paneer makhani to tandoori meats and biryani with layered spices. You can select vegetarian options such as dal makhani and chana masala for your event.Breads, Sides, and DessertsNo Indian meal is complete without essential supporting dishes, such as freshly baked breads like soft naan or wheat roti that are a perfect combination with delicious curry. For a sweet finish, you can please your guests with warm, syrup-soaked gulab jamun, creamy rice kheer, or rich carrot halwa; these are the dishes that make the meal feel truly complete and memorable.Service Style: Buffet vs. Plated Buffet-style service is an amazing option for creating a relaxed and social atmosphere, and this helps guests interact while exploring a wide range of dishes at their own pace. However, the plated system provides a more formal and traditional dining experience.Role Of Food In Wedding RitualsMany dishes served at Indian weddings carry a meaning and old tradition with them; therefore, these recipes pass from one generation to the next. A food menu is an amazing way to connect the past to the future or the old generation to the new one. Conclusion Planning an event can be challenging when it comes to deciding on food for an event, whether it is a small party, a corporate gathering or a large wedding event. The most important decision you make for your wedding is to choose the right caterers because now you may know the importance of the food in any event, as we mentioned above.However, it is not just about hiring the vendors; it is all about finding the right partner who can help you to transform your dream into reality. Experienced caterers listen to you carefully, and some professional caterers offer expert guidance that would be beneficial for your event. After hiring the right catering partner, you can just focus on your celebration; they will manage every detail. You can contact experienced caterers at Antera if you are looking for the best Indian food for your Indian guests, as Antera is the best Indian restaurant in Riverstone. They have years of experience not just in preparing food but also in flow and presenting food in exceptional ways, and all these things are crucial to completing large-scale celebrations such as Indian weddings. Frequently Asked Questions How can I decide the menu for my wedding when there is a wide variety of dishes available? You can decide on the dishes that are meaningful to you and your family, such as the curry your grandmother makes. You should keep in mind your guest list while deciding the menu, and an expert caterer can help to guide you in creating a balanced menu. Some of our guests are not familiar with Indian dishes, so how can I make a balanced menu? A thoughtful menu can be perfect even for the guests who are unfamiliar with Indian food, as you can add fresh naan, samosas and flavourful tandoori chicken, which is always a hit with guests from all types of backgrounds. How many months should I have to hire caterers? After making a guest list, you can hire professional caterers 6 to 8 months before the wedding day because during the wedding season, hiring caterers just a few days before can be more expensive. Do you offer sweet dishes for Indian weddings? Yes, you can choose any type of dish for your wedding day because Indian cuisine is not complete without Indian Sweets. ← Back to all blogs Keep exploring More from Antera Indian Food How to Choose Your Spice Level at an Indian Restaurant Without Losing the Flavour Oct 19, 2026 Indian Food How To Order Indian Food For Easy Group Sharing? Sep 23, 2026 Indian Food What Do You Order From The Vegetarian Menu For High Protein? Sep 21, 2026 Indian Food What Are The Signature Dishes Of Chettinad Cuisine In Tamil Nadu? Aug 29, 2026 Indian Food What Bhojpuri dishes are recommended if you are trying Uttar Pradesh and Bihari cuisine for the first time? Aug 29, 2026 ← 5 stories →"
+    }
+  ],
+  "mainText": "Home Menu Veg Starters Non Veg Starters Kababs & Tikkas Soups Indo Chinese Mains - Veg Indo Chinese Mains - Non Veg Dosa (Lunch Only) Kids Menu Veg Curries Non Veg Curries Weekday Lunch Thali Antera Signature Combos Biryanis - Non Veg Biryanis - Veg Breads Rice Antera Grand Feast Desserts Beverages Mocktails Cocktails Beers Spirits Wines Our Story Gallery Catering & Events Function Centre Franchise Contact 📅 Reserve Table Discover the best Indian wedding catering ideas in Riverstone, from delicious starters and curries to traditional breads, desserts, and buffet options. Are you hosting an event and worrying about food? Of course, it should be a worry for weddings because food is a crucial part of every event, whether it is a small birthday party or a corporate lunch. If you want your event to feel unique and leave a lasting impression on every guest, then this blog is for you. Take a deep breath and just imagine everyone is ready, music is starting, and the eye-catching decorative doors of your wedding hall are open.At the same time, a mouthwatering, rich aroma of warm tandoori naan and curry fills the room. All your guests are smiling at the aroma even before reaching the food counters, and it is fine to stress over the food because great food brings everyone together. Suppose you have dreamed of serving the Best Indian Food for a Wedding in Riverstone and want your big day to become memorable for years. Then you can do this in one of the most powerful ways through an exceptional culinary experience by choosing Indian food. What Is Indian Food And How Can Great Catering Make The Lasting Impression? Indian catering is much more than just serving food, as it is about creating an atmosphere of warmth, celebration and sophisticated taste in your overall event. Whether you are hosting a corporate gathering, festive private party or an elegant wedding, a professional caterer who specializes in Indian cuisine will help to design a menu. From fragrant curry and grilled tandoori meat to delicate breads and desserts, every dish is presented to be a memorable part of the celebration. If you want BBQ and gourmet burgers or you are thinking of hiring food trucks with Indian catering for your event, you can contact Meat Mechanics. Choose Indian Cuisine For Your EventChoosing Indian food for your event is a beautiful way to treat your guests to a rich and dynamic culinary journey. The diversity of flavors, from mild and creamy to bold and spicy, ensures there is something to delight every palate. Indian food is visually stunning, with vibrant colors from spices such as turmeric and paprika that make for a beautiful presentation. Indian cuisine's abundance of vegetarian and vegan dishes makes it exceptional for guests with different dietary preferences.Appetizers And StartersThis is your first chance to make a positive impression, as your guests’ first taste of the culinary journey you have planned. You can welcome your guests with flavorful paneer tikka and chicken kabab, selecting three to five appetizers that will set a warm, inviting tone for the rest of your celebrations.Main Course: Curries, Tandoori and Many MoreIndian cuisine offers a wide range of options from rich and creamy curries such as butter chicken and paneer makhani to tandoori meats and biryani with layered spices. You can select vegetarian options such as dal makhani and chana masala for your event.Breads, Sides, and DessertsNo Indian meal is complete without essential supporting dishes, such as freshly baked breads like soft naan or wheat roti that are a perfect combination with delicious curry. For a sweet finish, you can please your guests with warm, syrup-soaked gulab jamun, creamy rice kheer, or rich carrot halwa; these are the dishes that make the meal feel truly complete and memorable.Service Style: Buffet vs. Plated Buffet-style service is an amazing option for creating a relaxed and social atmosphere, and this helps guests interact while exploring a wide range of dishes at their own pace. However, the plated system provides a more formal and traditional dining experience.Role Of Food In Wedding RitualsMany dishes served at Indian weddings carry a meaning and old tradition with them; therefore, these recipes pass from one generation to the next. A food menu is an amazing way to connect the past to the future or the old generation to the new one. Conclusion Planning an event can be challenging when it comes to deciding on food for an event, whether it is a small party, a corporate gathering or a large wedding event. The most important decision you make for your wedding is to choose the right caterers because now you may know the importance of the food in any event, as we mentioned above.However, it is not just about hiring the vendors; it is all about finding the right partner who can help you to transform your dream into reality. Experienced caterers listen to you carefully, and some professional caterers offer expert guidance that would be beneficial for your event. After hiring the right catering partner, you can just focus on your celebration; they will manage every detail. You can contact experienced caterers at Antera if you are looking for the best Indian food for your Indian guests, as Antera is the best Indian restaurant in Riverstone. They have years of experience not just in preparing food but also in flow and presenting food in exceptional ways, and all these things are crucial to completing large-scale celebrations such as Indian weddings. Frequently Asked Questions How can I decide the menu for my wedding when there is a wide variety of dishes available? You can decide on the dishes that are meaningful to you and your family, such as the curry your grandmother makes. You should keep in mind your guest list while deciding the menu, and an expert caterer can help to guide you in creating a balanced menu. Some of our guests are not familiar with Indian dishes, so how can I make a balanced menu? A thoughtful menu can be perfect even for the guests who are unfamiliar with Indian food, as you can add fresh naan, samosas and flavourful tandoori chicken, which is always a hit with guests from all types of backgrounds. How many months should I have to hire caterers? After making a guest list, you can hire professional caterers 6 to 8 months before the wedding day because during the wedding season, hiring caterers just a few days before can be more expensive. Do you offer sweet dishes for Indian weddings? Yes, you can choose any type of dish for your wedding day because Indian cuisine is not complete without Indian Sweets. ← Back to all blogs Keep exploring More from Antera Indian Food How to Choose Your Spice Level at an Indian Restaurant Without Losing the Flavour Oct 19, 2026 Indian Food How To Order Indian Food For Easy Group Sharing? Sep 23, 2026 Indian Food What Do You Order From The Vegetarian Menu For High Protein? Sep 21, 2026 Indian Food What Are The Signature Dishes Of Chettinad Cuisine In Tamil Nadu? Aug 29, 2026 Indian Food What Bhojpuri dishes are recommended if you are trying Uttar Pradesh and Bihari cuisine for the first time? Aug 29, 2026 ← 5 stories → Floating Buttons Container --> Online Order Download Menu × ← →",
+  "forms": [
+    {
+      "id": null,
+      "className": "newsletter-form",
+      "action": "/ajax/subscribe.php",
+      "method": "POST",
+      "fields": [
+        {
+          "tag": "input",
+          "type": "hidden",
+          "name": "csrf_token",
+          "id": null,
+          "placeholder": null,
+          "required": false,
+          "value": "bc9b1c74aec92f8123f97ece10631fbc5cddfcbb7b777995c08752ccf6e07bc4"
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "website_url_hp",
+          "id": null,
+          "placeholder": null,
+          "required": false,
+          "value": null
+        },
+        {
+          "tag": "input",
+          "type": "hidden",
+          "name": "form_start_time",
+          "id": null,
+          "placeholder": null,
+          "required": false,
+          "value": "1797579004"
+        },
+        {
+          "tag": "input",
+          "type": "email",
+          "name": "email",
+          "id": null,
+          "placeholder": "Your email address",
+          "required": true,
+          "value": null
+        },
+        {
+          "tag": "button",
+          "type": "submit",
+          "name": null,
+          "id": null,
+          "placeholder": null,
+          "required": false,
+          "value": null,
+          "text": "Join"
+        }
+      ]
+    }
+  ],
+  "links": {
+    "internal": [
+      "https://antera.com.au/",
+      "https://antera.com.au/about",
+      "https://antera.com.au/assets/images/menu/Latest-menu.pdf",
+      "https://antera.com.au/blog/",
+      "https://antera.com.au/blog/how-to-choose-your-spice-level-at-an-indian-restaurant-without-losing-the-flavour",
+      "https://antera.com.au/blog/how-to-order-indian-food-for-easy-group-sharing",
+      "https://antera.com.au/blog/what-are-the-signature-dishes-of-chettinad-cuisine-in-tamil-nadu",
+      "https://antera.com.au/blog/what-bhojpuri-dishes-are-recommended-if-you-are-trying-uttar-pradesh-and-bihari-cuisine-for-the-first-time",
+      "https://antera.com.au/blog/what-do-you-order-from-the-vegetarian-menu-for-high-protein",
+      "https://antera.com.au/catering",
+      "https://antera.com.au/contact",
+      "https://antera.com.au/franchise",
+      "https://antera.com.au/function-centre",
+      "https://antera.com.au/gallery",
+      "https://antera.com.au/menu",
+      "https://antera.com.au/menu?category=antera-grand-feast",
+      "https://antera.com.au/menu?category=antera-signature-combos",
+      "https://antera.com.au/menu?category=beers",
+      "https://antera.com.au/menu?category=beverages",
+      "https://antera.com.au/menu?category=biryanis-non-veg",
+      "https://antera.com.au/menu?category=biryanis-veg",
+      "https://antera.com.au/menu?category=breads",
+      "https://antera.com.au/menu?category=cocktails",
+      "https://antera.com.au/menu?category=desserts",
+      "https://antera.com.au/menu?category=dosa-lunch-only",
+      "https://antera.com.au/menu?category=indo-chinese-mains-non-veg",
+      "https://antera.com.au/menu?category=indo-chinese-mains-veg",
+      "https://antera.com.au/menu?category=kababs-tikkas",
+      "https://antera.com.au/menu?category=kids-menu",
+      "https://antera.com.au/menu?category=mocktails",
+      "https://antera.com.au/menu?category=non-veg-curries",
+      "https://antera.com.au/menu?category=non-veg-starters",
+      "https://antera.com.au/menu?category=rice",
+      "https://antera.com.au/menu?category=soups",
+      "https://antera.com.au/menu?category=spirits",
+      "https://antera.com.au/menu?category=veg-curries",
+      "https://antera.com.au/menu?category=veg-starters",
+      "https://antera.com.au/menu?category=weekday-lunch-thali",
+      "https://antera.com.au/menu?category=wines",
+      "https://antera.com.au/reservation"
+    ],
+    "external": [
+      "https://flymediatech.com/",
+      "https://meatmechanics.com.au/",
+      "https://orderonline-antera.twirll.com/order-online/menu",
+      "https://wa.me/61481552666",
+      "https://www.facebook.com/people/Antera-Riverstone/61578949727535/",
+      "https://www.instagram.com/anterariverstone/",
+      "https://www.tiktok.com/@antera.riverstone"
+    ],
+    "tel": [
+      "tel:+61481552666",
+      "tel:0286052666"
+    ],
+    "mailto": [
+      "mailto:anterariv@gmail.com"
+    ]
+  },
+  "media": [
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/logo.png",
+      "localPath": "/assets/images/logo.png",
+      "alt": "Antera",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_biryani.jpg",
+      "localPath": "/assets/images/dishes/chicken_biryani.jpg",
+      "alt": "Category Preview",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/blog/c103b721c92bbafc8831b5e4de4a8e60.png",
+      "localPath": "/assets/uploads/blog/c103b721c92bbafc8831b5e4de4a8e60.png",
+      "alt": "Indian Wedding Catering: Comprehensive Guide To Indian Wedding Food",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/blog/e711cdb1d5cae9b82775a91c5e85c8eb.png",
+      "localPath": "/assets/uploads/blog/e711cdb1d5cae9b82775a91c5e85c8eb.png",
+      "alt": "How to Choose Your Spice Level at an Indian Restaurant Without Losing the Flavour",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/blog/9b128cc831420cf1d1e90b5114c72770.png",
+      "localPath": "/assets/uploads/blog/9b128cc831420cf1d1e90b5114c72770.png",
+      "alt": "How To Order Indian Food For Easy Group Sharing?",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/blog/e73578a66bd65544296c8e6e6fb29417.png",
+      "localPath": "/assets/uploads/blog/e73578a66bd65544296c8e6e6fb29417.png",
+      "alt": "What Do You Order From The Vegetarian Menu For High Protein?",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/blog/55c05f4b664ebcd275ee6cc1ed916171.png",
+      "localPath": "/assets/uploads/blog/55c05f4b664ebcd275ee6cc1ed916171.png",
+      "alt": "What Are The Signature Dishes Of Chettinad Cuisine In Tamil Nadu?",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/blog/a8341e5797f0b43e0a8da219e6ea0993.png",
+      "localPath": "/assets/uploads/blog/a8341e5797f0b43e0a8da219e6ea0993.png",
+      "alt": "What Bhojpuri dishes are recommended if you are trying Uttar Pradesh and Bihari cuisine for the first time?",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/svg/handi.png",
+      "localPath": "/assets/svg/handi.png",
+      "alt": "",
+      "title": null,
+      "width": "120",
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/svg/mandala.png",
+      "localPath": "/assets/svg/mandala.png",
+      "alt": "",
+      "title": null,
+      "width": "200",
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/svg/saffron.png",
+      "localPath": "/assets/svg/saffron.png",
+      "alt": "",
+      "title": null,
+      "width": "80",
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/gobi_65_chilli.jpg",
+      "localPath": "/assets/images/dishes/gobi_65_chilli.jpg",
+      "alt": "Veg Starters"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_65_chilli.jpg",
+      "localPath": "/assets/images/dishes/chicken_65_chilli.jpg",
+      "alt": "Non Veg Starters"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/tandoori_chicken.jpg",
+      "localPath": "/assets/images/dishes/tandoori_chicken.jpg",
+      "alt": "Kababs & Tikkas"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/manchow_soup_new.jpg",
+      "localPath": "/assets/images/dishes/manchow_soup_new.jpg",
+      "alt": "Soups"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/veg_manchurian.jpg",
+      "localPath": "/assets/images/dishes/veg_manchurian.jpg",
+      "alt": "Indo Chinese Mains - Veg"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_chilli.jpg",
+      "localPath": "/assets/images/dishes/chicken_chilli.jpg",
+      "alt": "Indo Chinese Mains - Non Veg"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/dosa_varieties.jpg",
+      "localPath": "/assets/images/dishes/dosa_varieties.jpg",
+      "alt": "Dosa (Lunch Only)"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_nuggets.jpg",
+      "localPath": "/assets/images/dishes/chicken_nuggets.jpg",
+      "alt": "Kids Menu"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/palak_paneer.jpg",
+      "localPath": "/assets/images/dishes/palak_paneer.jpg",
+      "alt": "Veg Curries"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/mutton_curry.jpg",
+      "localPath": "/assets/images/dishes/mutton_curry.jpg",
+      "alt": "Non Veg Curries"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/feast_thali_mutton.jpg",
+      "localPath": "/assets/images/dishes/feast_thali_mutton.jpg",
+      "alt": "Weekday Lunch Thali"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/combo_pakodi_korma.jpg",
+      "localPath": "/assets/images/dishes/combo_pakodi_korma.jpg",
+      "alt": "Antera Signature Combos"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_biryani.jpg",
+      "localPath": "/assets/images/dishes/chicken_biryani.jpg",
+      "alt": "Biryanis - Non Veg"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/mix_veg_biryani.jpg",
+      "localPath": "/assets/images/dishes/mix_veg_biryani.jpg",
+      "alt": "Biryanis - Veg"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/garlic_naan.jpg",
+      "localPath": "/assets/images/dishes/garlic_naan.jpg",
+      "alt": "Breads"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/jeera_rice.jpg",
+      "localPath": "/assets/images/dishes/jeera_rice.jpg",
+      "alt": "Rice"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/grand_feast.jpg",
+      "localPath": "/assets/images/dishes/grand_feast.jpg",
+      "alt": "Antera Grand Feast"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/gulab_jamun.jpg",
+      "localPath": "/assets/images/dishes/gulab_jamun.jpg",
+      "alt": "Desserts"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/mango_lassi.jpg",
+      "localPath": "/assets/images/dishes/mango_lassi.jpg",
+      "alt": "Beverages"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/lychee_cocktail.jpg",
+      "localPath": "/assets/images/dishes/lychee_cocktail.jpg",
+      "alt": "Mocktails"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/long_island_cocktail.jpg",
+      "localPath": "/assets/images/dishes/long_island_cocktail.jpg",
+      "alt": "Cocktails"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/beer_bottles.jpg",
+      "localPath": "/assets/images/dishes/beer_bottles.jpg",
+      "alt": "Beers"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chivas.jpg",
+      "localPath": "/assets/images/dishes/chivas.jpg",
+      "alt": "Spirits"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/brut_cuvee.jpg",
+      "localPath": "/assets/images/dishes/brut_cuvee.jpg",
+      "alt": "Wines"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/nalli_biryani.jpg",
+      "localPath": "/assets/images/dishes/nalli_biryani.jpg",
+      "alt": "Best Sellers"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/paneer_masala.jpg",
+      "localPath": "/assets/images/dishes/paneer_masala.jpg",
+      "alt": "Vegetarian"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/guntur_chicken.jpg",
+      "localPath": "/assets/images/dishes/guntur_chicken.jpg",
+      "alt": "Spicy Picks"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/mutton_biryani.jpg",
+      "localPath": "/assets/images/dishes/mutton_biryani.jpg",
+      "alt": "Signature Combos"
+    },
+    {
+      "type": "pdf",
+      "url": "https://antera.com.au/assets/images/menu/Latest-menu.pdf",
+      "localPath": "/assets/images/menu/Latest-menu.pdf",
+      "label": "Download Menu"
+    }
+  ],
+  "stylesheets": [
+    "/assets/css/style.css",
+    "/assets/css/animations.css",
+    "/assets/css/banner.css",
+    "/assets/css/blog.css"
+  ],
+  "scripts": [
+    "https://www.googletagmanager.com/gtag/js?id=G-J8919308CE",
+    "/assets/js/main.js"
+  ]
+}

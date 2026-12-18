@@ -1,0 +1,1410 @@
+{
+  "url": "https://antera.com.au/",
+  "route": "/",
+  "pathname": "/",
+  "query": {},
+  "status": 200,
+  "finalUrl": "https://antera.com.au/",
+  "redirected": false,
+  "rawHtmlFile": "raw-html/index.html",
+  "seo": {
+    "title": "Best Indian Restaurant Riverstone, Sydney | Grand Feasts",
+    "description": "Enjoy regional Indian flavours at Antera Riverstone, including signature curries, biryanis, flame grills, grand feasts and warm family dining.",
+    "keywords": null,
+    "robots": "index, follow",
+    "author": null,
+    "viewport": "width=device-width, initial-scale=1.0",
+    "canonical": "https://antera.com.au/",
+    "openGraph": {
+      "og:title": "Celebrate Every Meal at Antera Riverstone",
+      "og:description": "Discover bold regional Indian flavours, grand feasts, signature combos and warm hospitality at Antera in Riverstone, Sydney.",
+      "og:type": "restaurant",
+      "og:url": "https://antera.com.au/",
+      "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+    },
+    "twitter": {},
+    "icons": [
+      {
+        "rel": "icon",
+        "type": "image/png",
+        "sizes": null,
+        "href": "/assets/images/logo.png"
+      }
+    ],
+    "alternates": [],
+    "otherMeta": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "@id": "https://antera.com.au/#restaurant",
+        "name": "Antera Riverstone",
+        "url": "https://antera.com.au/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://antera.com.au/assets/images/logo.png"
+        },
+        "description": "Antera Riverstone is an Indian restaurant in Riverstone, NSW, serving authentic Indian cuisine for lunch, dinner, family dining, celebrations and catered events.",
+        "telephone": "+61 2 8605 2666",
+        "email": "anterariv@gmail.com",
+        "servesCuisine": "Indian",
+        "menu": "https://antera.com.au/menu",
+        "acceptsReservations": true,
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "50 Garfield Road East",
+          "addressLocality": "Riverstone",
+          "addressRegion": "NSW",
+          "postalCode": "2765",
+          "addressCountry": "AU"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "https://schema.org/Monday",
+              "https://schema.org/Tuesday",
+              "https://schema.org/Wednesday",
+              "https://schema.org/Thursday",
+              "https://schema.org/Friday"
+            ],
+            "opens": "12:00",
+            "closes": "22:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "https://schema.org/Saturday",
+              "https://schema.org/Sunday"
+            ],
+            "opens": "11:00",
+            "closes": "23:59"
+          }
+        ],
+        "potentialAction": {
+          "@type": "ReserveAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://antera.com.au/reservation",
+            "inLanguage": "en-AU",
+            "actionPlatform": [
+              "https://schema.org/DesktopWebPlatform",
+              "https://schema.org/MobileWebPlatform"
+            ]
+          },
+          "result": {
+            "@type": "FoodEstablishmentReservation",
+            "name": "Reserve a table at Antera Riverstone"
+          }
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "If I am new to Indian food, then what can I order?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can start with Samosa, Indian curries or Butter Chicken if you have not been introduced to an Indian flavor yet."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What can I have with Malai Kofte to excite my taste buds?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can pick any Indian flatbread with the pickles or any spicy chutney to balance the flavor of your whole meal."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "I love having spicy food on my table. So what can I order to fulfill my taste?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can order Paneer Tikka Masala, which has a higher spice level, making it a perfect dish for spicy lovers."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which drink can I have with Indian starters?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can have Mango Lassi or sweet Lassi with Indian starters to balance the flavors and make your beginning beautiful."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "id": null,
+      "className": "hero-tagline hero-animate-3",
+      "text": "Craving India? Savour Our Chef's Specials"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": null,
+      "text": "Our Mouth-Watering Menu"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": "reveal delay-1",
+      "text": "Bahubali Bhojanam — The Grand Feast"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": null,
+      "text": "Signature Combos – Our Chef's Masterpieces"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": null,
+      "text": "Indian Soul, Indian Vibes – Crafted For Your Table"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": null,
+      "text": "Our Crowd-Pleasers"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": "reveal",
+      "text": "Craving? Bring Indian Dishes Straight To Your Door"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": null,
+      "text": "Our Refined Flavors For Impeccable Moments"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": null,
+      "text": "Crafted Menu For Every Crowd"
+    },
+    {
+      "tag": "h4",
+      "id": null,
+      "className": null,
+      "text": "For 20 People"
+    },
+    {
+      "tag": "h4",
+      "id": null,
+      "className": null,
+      "text": "For 50 People"
+    },
+    {
+      "tag": "h4",
+      "id": null,
+      "className": null,
+      "text": "For 100 People"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": null,
+      "text": "Love Notes From Our Customers"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": null,
+      "text": "Our Location"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "location-name",
+      "text": "Antera Riverstone"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": null,
+      "text": "Latest Stories"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "blog-card-title",
+      "text": "Indian Wedding Catering: Comprehensive Guide To Indian Wedding Food"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "blog-card-title",
+      "text": "Too Much Curry Or Not Enough Naan? How Much Indian Takeout To Order, Depending On The Number Of Members?"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "blog-card-title",
+      "text": "Indian Desserts Beyond Gulab Jamun: A Guide to Textures, Flavours and Festive Sweets"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": null,
+      "text": "Join Us To Add Incredible Taste To Your Community"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": null,
+      "text": "Frequently Asked Questions"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": null,
+      "text": "If I am new to Indian food, then what can I order?"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": null,
+      "text": "What can I have with Malai Kofte to excite my taste buds?"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": null,
+      "text": "I love having spicy food on my table. So what can I order to fulfill my taste?"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": null,
+      "text": "Which drink can I have with Indian starters?"
+    }
+  ],
+  "sections": [
+    {
+      "tag": "section",
+      "id": null,
+      "className": "hero",
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Craving India? Savour Our Chef's Specials"
+        }
+      ],
+      "paragraphs": [
+        "Each Indian dish is crafted with passion to serve with soul at your dining table. The best Indian restaurant in Riverstone heartily welcomes foodies here to savour traditional spices for an exciting dining experience. Our signature combos at your grand feasts can take the spotlight, delighting your cravings! Our mouth-watering and delicious dishes can make your every visit outstanding."
+      ],
+      "listItems": [],
+      "ctas": [
+        {
+          "tag": "a",
+          "text": "Reserve a Table",
+          "href": "/reservation.php",
+          "className": "btn btn-primary"
+        },
+        {
+          "tag": "a",
+          "text": "Explore Menu",
+          "href": "/menu.php",
+          "className": "btn btn-outline-white"
+        }
+      ],
+      "text": "ANTERA Craving India? Savour Our Chef's Specials Each Indian dish is crafted with passion to serve with soul at your dining table. The best Indian restaurant in Riverstone heartily welcomes foodies here to savour traditional spices for an exciting dining experience. Our signature combos at your grand feasts can take the spotlight, delighting your cravings! Our mouth-watering and delicious dishes can make your every visit outstanding. RIVERSTONE Reserve a Table Explore Menu"
+    },
+    {
+      "tag": "section",
+      "id": null,
+      "className": "promo-banner-section",
+      "headings": [],
+      "paragraphs": [],
+      "listItems": [],
+      "ctas": [],
+      "text": ""
+    },
+    {
+      "tag": "section",
+      "id": null,
+      "className": "section-pad categories-section",
+      "headings": [
+        {
+          "tag": "h2",
+          "text": "Our Mouth-Watering Menu"
+        }
+      ],
+      "paragraphs": [
+        "What We Serve",
+        "Our traditional Indian dishes, holding the irresistible flavours, turn into the centre of attraction for your dining parties. Relish having our luscious dishes, adding Indian spices and a pinch of passion to conquer your heart. Scroll down to get introduced to have a look towards our appetizing Indian menu!"
+      ],
+      "listItems": [],
+      "ctas": [
+        {
+          "tag": "a",
+          "text": "Veg Starters Vegetarian starters....",
+          "href": "/menu.php?category=veg-starters",
+          "className": "cat-card card-3d reveal spotlight"
+        },
+        {
+          "tag": "a",
+          "text": "Non Veg Starters Chicken, seafood and meat starters....",
+          "href": "/menu.php?category=non-veg-starters",
+          "className": "cat-card card-3d reveal spotlight"
+        },
+        {
+          "tag": "a",
+          "text": "Kababs & Tikkas Tandoor-grilled kababs and tikkas....",
+          "href": "/menu.php?category=kababs-tikkas",
+          "className": "cat-card card-3d reveal spotlight"
+        },
+        {
+          "tag": "a",
+          "text": "Soups Warm, comforting soups....",
+          "href": "/menu.php?category=soups",
+          "className": "cat-card card-3d reveal spotlight"
+        },
+        {
+          "tag": "a",
+          "text": "Indo Chinese Mains - Veg Vegetarian Indo-Chinese mains....",
+          "href": "/menu.php?category=indo-chinese-mains-veg",
+          "className": "cat-card card-3d reveal spotlight"
+        },
+        {
+          "tag": "a",
+          "text": "Indo Chinese Mains - Non Veg Egg, chicken and seafood Indo-Chinese mains....",
+          "href": "/menu.php?category=indo-chinese-mains-non-veg",
+          "className": "cat-card card-3d reveal spotlight"
+        },
+        {
+          "tag": "a",
+          "text": "Dosa (Lunch Only) Dosa available during lunch....",
+          "href": "/menu.php?category=dosa-lunch-only",
+          "className": "cat-card card-3d reveal spotlight"
+        },
+        {
+          "tag": "a",
+          "text": "Kids Menu Family-friendly favourites....",
+          "href": "/menu.php?category=kids-menu",
+          "className": "cat-card card-3d reveal spotlight"
+        },
+        {
+          "tag": "a",
+          "text": "Veg Curries Vegetarian curries....",
+          "href": "/menu.php?category=veg-curries",
+          "className": "cat-card card-3d reveal spotlight"
+        },
+        {
+          "tag": "a",
+          "text": "Non Veg Curries Chicken, lamb, goat and seafood curries....",
+          "href": "/menu.php?category=non-veg-curries",
+          "className": "cat-card card-3d reveal spotlight"
+        }
+      ],
+      "text": "What We Serve Our Mouth-Watering Menu Our traditional Indian dishes, holding the irresistible flavours, turn into the centre of attraction for your dining parties. Relish having our luscious dishes, adding Indian spices and a pinch of passion to conquer your heart. Scroll down to get introduced to have a look towards our appetizing Indian menu! Veg Starters Vegetarian starters.... Non Veg Starters Chicken, seafood and meat starters.... Kababs & Tikkas Tandoor-grilled kababs and tikkas.... Soups Warm, comforting soups.... Indo Chinese Mains - Veg Vegetarian Indo-Chinese mains.... Indo Chinese Mains - Non Veg Egg, chicken and seafood Indo-Chinese mains.... Dosa (Lunch Only) Dosa available during lunch.... Kids Menu Family-friendly favourites.... Veg Curries Vegetarian curries.... Non Veg Curries Chicken, lamb, goat and seafood curries...."
+    },
+    {
+      "tag": "section",
+      "id": null,
+      "className": "section-pad grand-feast",
+      "headings": [
+        {
+          "tag": "h2",
+          "text": "Bahubali Bhojanam — The Grand Feast"
+        }
+      ],
+      "paragraphs": [
+        "Weekend Special",
+        "Available Saturday & Sunday — Till 4:00 PM",
+        "* All feasts include unlimited: Rice, Dal, Sambhar, Rasam, Chutney, Podi, Pickle, Raita, Fryums, Malabar Roti & Sweet (except Prawns)"
+      ],
+      "listItems": [
+        "Veg Fry of the Day",
+        "Veg Curry of the Day",
+        "Zaffrani Bhagara Rice",
+        "Unlimited Dal & Sambhar",
+        "Rasam, Chutney, Podi",
+        "Pickle, Raita, Fryums",
+        "Malabar Roti & Sweet",
+        "Chicken Fry",
+        "Mutton Curry",
+        "Unlimited Rice & Breads",
+        "Dal, Sambhar, Rasam",
+        "Chutney, Podi, Pickle",
+        "Raita, Fryums & Sweet",
+        "Everything in Unlimited!",
+        "Chicken + Mutton",
+        "Fish + Prawns",
+        "Unlimited Common Items",
+        "Zaffrani Bhagara Rice",
+        "Dal, Sambhar, Rasam",
+        "Malabar Roti & More",
+        "The Ultimate Feast!"
+      ],
+      "ctas": [
+        {
+          "tag": "a",
+          "text": "Book Now",
+          "href": "/reservation.php",
+          "className": "btn btn-gold btn-sm"
+        },
+        {
+          "tag": "a",
+          "text": "Book Now",
+          "href": "/reservation.php",
+          "className": "btn btn-gold btn-sm"
+        },
+        {
+          "tag": "a",
+          "text": "Book Now",
+          "href": "/reservation.php",
+          "className": "btn btn-gold btn-sm"
+        }
+      ],
+      "text": "Weekend Special Bahubali Bhojanam — The Grand Feast Available Saturday & Sunday — Till 4:00 PM $26 Vegetarian Feast Veg Fry of the Day Veg Curry of the Day Zaffrani Bhagara Rice Unlimited Dal & Sambhar Rasam, Chutney, Podi Pickle, Raita, Fryums Malabar Roti & Sweet Book Now $29 Non-Veg Feast Chicken Fry Mutton Curry Unlimited Rice & Breads Dal, Sambhar, Rasam Chutney, Podi, Pickle Raita, Fryums & Sweet Everything in Unlimited! Book Now $34 Land & Sea Feast Chicken + Mutton Fish + Prawns Unlimited Common Items Zaffrani Bhagara Rice Dal, Sambhar, Rasam Malabar Roti & More The Ultimate Feast! Book Now * All feasts include unlimited: Rice, Dal, Sambhar, Rasam, Chutney, Podi, Pickle, Raita, Fryums, Malabar Roti & Sweet (except Prawns)"
+    },
+    {
+      "tag": "section",
+      "id": null,
+      "className": "section-pad combos-section",
+      "headings": [
+        {
+          "tag": "h2",
+          "text": "Signature Combos – Our Chef's Masterpieces"
+        }
+      ],
+      "paragraphs": [
+        "Dine-in from 5 PM",
+        "Our chefs make sure to let you feel the joy of mouth-watering food, demonstrating our signature combos so that you can dine well. Antera – the best Indian restaurant in Sydney holds some signature dishes to relish with Malabar Roti, Zaffrani Bhagara rice and Onion Salad for experiencing exquisite flavours. Our crown jewels can also be enjoyed with Chutney and Dalcha, making you crave more!"
+      ],
+      "listItems": [],
+      "ctas": [
+        {
+          "tag": "a",
+          "text": "View All Combos",
+          "href": "/menu.php?category=antera-signature-combos",
+          "className": "btn btn-outline"
+        }
+      ],
+      "text": "Dine-in from 5 PM Signature Combos – Our Chef's Masterpieces Our chefs make sure to let you feel the joy of mouth-watering food, demonstrating our signature combos so that you can dine well. Antera – the best Indian restaurant in Sydney holds some signature dishes to relish with Malabar Roti, Zaffrani Bhagara rice and Onion Salad for experiencing exquisite flavours. Our crown jewels can also be enjoyed with Chutney and Dalcha, making you crave more! Chicken 65 + Mutton Dalcha + Sambar + Bilal Rice + Roti + Spiced Raita $24.90 From 5 PM Guntur Chicken Curry + Golconda Mutton Curry + Mom's Dal + Bilal Rice + Roti + Spiced Raita $24.90 From 5 PM Chef's Special Paneer + Veg Curry of the Day + Mom's Dal + Bilal Rice + Roti + Spiced Raita $24.90 From 5 PM View All Combos"
+    },
+    {
+      "tag": "section",
+      "id": null,
+      "className": "section-pad story-section",
+      "headings": [
+        {
+          "tag": "h2",
+          "text": "Indian Soul, Indian Vibes – Crafted For Your Table"
+        }
+      ],
+      "paragraphs": [
+        "Who We Are",
+        "Chefs of Antera ensure to make perfect use of Indian spices and ingredients, serving the delicious Indian food in Riverstone. Our talented chefs use their creative side to prepare the mouth-watering Indian dish with customized options to fulfil your cravings. Being connected to our roots is what encourages us to prepare the perfectly balanced Indian food by thoroughly following specific Indian cooking techniques. Savouring your taste buds with a variety of Indian dishes, from spicy or smoky and tandoori flavors, makes your culinary journey extra special.",
+        "What makes your mornings, evenings and nights memorable is our Indian dishes, which hold great uniqueness. You would surely feel the presence of Indian vibes through our variety of dishes, meeting your cravings. We ensure to thoroughly focus on adding the Indian spices perfectly with the specific Indian cooking techniques to bring a smile to your faces. We understand your cravings for authentic Indian food while being physically away from India, thus bringing delicious flavours to your dining table."
+      ],
+      "listItems": [],
+      "ctas": [
+        {
+          "tag": "a",
+          "text": "Our Full Story",
+          "href": "/about.php",
+          "className": "btn btn-primary"
+        }
+      ],
+      "text": "Who We Are Indian Soul, Indian Vibes – Crafted For Your Table Chefs of Antera ensure to make perfect use of Indian spices and ingredients, serving the delicious Indian food in Riverstone. Our talented chefs use their creative side to prepare the mouth-watering Indian dish with customized options to fulfil your cravings. Being connected to our roots is what encourages us to prepare the perfectly balanced Indian food by thoroughly following specific Indian cooking techniques. Savouring your taste buds with a variety of Indian dishes, from spicy or smoky and tandoori flavors, makes your culinary journey extra special. What makes your mornings, evenings and nights memorable is our Indian dishes, which hold great uniqueness. You would surely feel the presence of Indian vibes through our variety of dishes, meeting your cravings. We ensure to thoroughly focus on adding the Indian spices perfectly with the specific Indian cooking techniques to bring a smile to your faces. We understand your cravings for authentic Indian food while being physically away from India, thus bringing delicious flavours to your dining table. Our Full Story 1 Locations in Sydney 80+ Menu Items 5000+ Happy Guests 3 Years of Excellence"
+    },
+    {
+      "tag": "section",
+      "id": null,
+      "className": "section-pad bestsellers-section",
+      "headings": [
+        {
+          "tag": "h2",
+          "text": "Our Crowd-Pleasers"
+        }
+      ],
+      "paragraphs": [
+        "Most Loved",
+        "Most loved and highly ordered Indian dishes, making our guests feel on cloud nine! Visit us to relish the scrumptious flavors of our best Indian dishes for turning your mood exciting and joyous. Due to our chef's mastery in preparing Indian dishes with exciting ingredients and spices, an irresistible flavor would be added to your dining table."
+      ],
+      "listItems": [],
+      "ctas": [
+        {
+          "tag": "a",
+          "text": "View Full Menu",
+          "href": "/menu.php",
+          "className": "btn btn-outline"
+        }
+      ],
+      "text": "Most Loved Our Crowd-Pleasers Most loved and highly ordered Indian dishes, making our guests feel on cloud nine! Visit us to relish the scrumptious flavors of our best Indian dishes for turning your mood exciting and joyous. Due to our chef's mastery in preparing Indian dishes with exciting ingredients and spices, an irresistible flavor would be added to your dining table. View Full Menu"
+    },
+    {
+      "tag": "section",
+      "id": null,
+      "className": "order-banner",
+      "headings": [
+        {
+          "tag": "h2",
+          "text": "Craving? Bring Indian Dishes Straight To Your Door"
+        }
+      ],
+      "paragraphs": [
+        "You are just one click away from Indian curries, tandoori flavour and sweet Indian dishes! Skip the wait and relish the taste!"
+      ],
+      "listItems": [],
+      "ctas": [],
+      "text": "Craving? Bring Indian Dishes Straight To Your Door You are just one click away from Indian curries, tandoori flavour and sweet Indian dishes! Skip the wait and relish the taste!"
+    },
+    {
+      "tag": "section",
+      "id": null,
+      "className": "section-pad gallery-preview",
+      "headings": [
+        {
+          "tag": "h2",
+          "text": "Our Refined Flavors For Impeccable Moments"
+        }
+      ],
+      "paragraphs": [
+        "Visual Journey",
+        "Delve into the aromatic and traditional flavors of our chef's masterpieces for an unforgettable dining experience. Relish the exceptional and incredible flavors of our Indian dishes for an exciting culinary journey."
+      ],
+      "listItems": [],
+      "ctas": [
+        {
+          "tag": "a",
+          "text": "View Full Gallery →",
+          "href": "/gallery.php",
+          "className": "btn btn-primary"
+        }
+      ],
+      "text": "Visual Journey Our Refined Flavors For Impeccable Moments Delve into the aromatic and traditional flavors of our chef's masterpieces for an unforgettable dining experience. Relish the exceptional and incredible flavors of our Indian dishes for an exciting culinary journey. View View View View View View View Full Gallery →"
+    },
+    {
+      "tag": "section",
+      "id": null,
+      "className": "section-pad catering-section",
+      "headings": [
+        {
+          "tag": "h2",
+          "text": "Crafted Menu For Every Crowd"
+        },
+        {
+          "tag": "h4",
+          "text": "For 20 People"
+        },
+        {
+          "tag": "h4",
+          "text": "For 50 People"
+        },
+        {
+          "tag": "h4",
+          "text": "For 100 People"
+        }
+      ],
+      "paragraphs": [
+        "Events & Catering",
+        "Antera – the best Indian restaurant in Sydney, not only focuses on adding mouth-watering flavors to your dining table, but also elevating your events or weddings is also on our to-do list. Tell us your taste preferences for making your event outstanding and memorable, and the rest is our responsibility for making it your dream event with delectable catering menu options.",
+        "2 Starters + 2 Curries + Choice of Veg or Non Veg Biryani + White Rice + Bread 40pcs + Salad + Raita + 1 Dessert",
+        "4 Starters + 4 Curries + Choice of Veg or Non Veg Biryani + White Rice + Bread 100pcs + Salad + Raita + 1 Dessert",
+        "6 Starters + 6 Curries + Choice of Veg or Non Veg Biryani + White Rice + Bread 200pcs + Salad + Raita + 2 Desserts"
+      ],
+      "listItems": [],
+      "ctas": [
+        {
+          "tag": "a",
+          "text": "Get a Quote",
+          "href": "/catering.php",
+          "className": "btn btn-primary"
+        },
+        {
+          "tag": "a",
+          "text": "View Catering Menu",
+          "href": "/catering.php",
+          "className": "btn btn-outline"
+        }
+      ],
+      "text": "Events & Catering Crafted Menu For Every Crowd Antera – the best Indian restaurant in Sydney, not only focuses on adding mouth-watering flavors to your dining table, but also elevating your events or weddings is also on our to-do list. Tell us your taste preferences for making your event outstanding and memorable, and the rest is our responsibility for making it your dream event with delectable catering menu options. For 20 People 2 Starters + 2 Curries + Choice of Veg or Non Veg Biryani + White Rice + Bread 40pcs + Salad + Raita + 1 Dessert $599 For 50 People 4 Starters + 4 Curries + Choice of Veg or Non Veg Biryani + White Rice + Bread 100pcs + Salad + Raita + 1 Dessert $1,499 For 100 People 6 Starters + 6 Curries + Choice of Veg or Non Veg Biryani + White Rice + Bread 200pcs + Salad + Raita + 2 Desserts $2,950 Get a Quote View Catering Menu"
+    },
+    {
+      "tag": "section",
+      "id": null,
+      "className": "section-pad testimonials",
+      "headings": [
+        {
+          "tag": "h2",
+          "text": "Love Notes From Our Customers"
+        }
+      ],
+      "paragraphs": [
+        "What Our Guests Say",
+        "I visited an amazing restaurant to celebrate my promotion party with a few colleagues, and I must say, what great hospitality and great Indian food! It's unbelievable to get perfect Indian vibes in Sydney with delicious Indian dishes. Yes, that Bahubali Bhojnama, what an incredible Indian Thali! I loved being there! I will visit again for sure!",
+        "Wow! What a food, especially Indian desserts! I am still stuck on the taste of Gulab Jamun! I will never forget an incredible dining experience with my family. The staff were so polite and quick in serving the food. I enjoyed it a lot here. This restaurant deserves tons of appreciation! Loved every bite!",
+        "What a delicious and satisfying Indian food! I was craving hard for something spicy and searched \"the best Indian restaurant near me\" on Google, and then I found this restaurant with plenty of positive reviews. Now, after visiting this restaurant, I believe this Indian restaurant deserves more appreciation for serving authentic and spicy Indian food with so much love!",
+        "I came here almost every weekend to enjoy having tasty food with my family, and I must say this restaurant never disappoints me. Delicious food, great hospitality and commendable staff services! Now this restaurant is my happy place!",
+        "Finally, I have found the palace where I can end all my cravings, yes, Antera restaurant! I am in love with Bahubali Bhojnama, incredible taste and wonderful flavours! Highly recommended for foodies like me!"
+      ],
+      "listItems": [],
+      "ctas": [],
+      "text": "What Our Guests Say Love Notes From Our Customers \" I visited an amazing restaurant to celebrate my promotion party with a few colleagues, and I must say, what great hospitality and great Indian food! It's unbelievable to get perfect Indian vibes in Sydney with delicious Indian dishes. Yes, that Bahubali Bhojnama, what an incredible Indian Thali! I loved being there! I will visit again for sure! R Raj Kapur ★★★★★ 📍 Riverstone \" Wow! What a food, especially Indian desserts! I am still stuck on the taste of Gulab Jamun! I will never forget an incredible dining experience with my family. The staff were so polite and quick in serving the food. I enjoyed it a lot here. This restaurant deserves tons of appreciation! Loved every bite! P Priya ★★★★★ 📍 Riverstone \" What a delicious and satisfying Indian food! I was craving hard for something spicy and searched \"the best Indian restaurant near me\" on Google, and then I found this restaurant with plenty of positive reviews. Now, after visiting this restaurant, I believe this Indian restaurant deserves more appreciation for serving authentic and spicy Indian food with so much love! S Sarah ★★★★★ 📍 Riverstone \" I came here almost every weekend to enjoy having tasty food with my family, and I must say this restaurant never disappoints me. Delicious food, great hospitality and commendable staff services! Now this restaurant is my happy place! G Gautam ★★★★★ 📍 Riverstone \" Finally, I have found the palace where I can end all my cravings, yes, Antera restaurant! I am in love with Bahubali Bhojnama, incredible taste and wonderful flavours! Highly recommended for foodies like me! A Ankush ★★★★★ 📍 Riverstone"
+    },
+    {
+      "tag": "section",
+      "id": null,
+      "className": "section-pad locations-section",
+      "headings": [
+        {
+          "tag": "h2",
+          "text": "Our Location"
+        },
+        {
+          "tag": "h3",
+          "text": "Antera Riverstone"
+        }
+      ],
+      "paragraphs": [
+        "Find Us",
+        "Visit us in Riverstone, Sydney for an authentic Antera experience."
+      ],
+      "listItems": [],
+      "ctas": [
+        {
+          "tag": "a",
+          "text": "+61 481 552 666",
+          "href": "tel:+61481552666",
+          "className": null
+        },
+        {
+          "tag": "a",
+          "text": "02 8605 2666",
+          "href": "tel:0286052666",
+          "className": null
+        },
+        {
+          "tag": "a",
+          "text": "",
+          "href": "https://www.instagram.com/anterariverstone/",
+          "className": null
+        },
+        {
+          "tag": "a",
+          "text": "",
+          "href": "https://www.facebook.com/people/Antera-Riverstone/61578949727535/",
+          "className": null
+        },
+        {
+          "tag": "a",
+          "text": "",
+          "href": "https://www.tiktok.com/@antera.riverstone",
+          "className": null
+        }
+      ],
+      "text": "Find Us Our Location Visit us in Riverstone, Sydney for an authentic Antera experience. Antera Riverstone 50 Garfield Rd E, Riverstone NSW 2765 +61 481 552 666 02 8605 2666 Mon – Fri: 12:00 - 22:00"
+    },
+    {
+      "tag": "section",
+      "id": null,
+      "className": "section-pad home-blog-section",
+      "headings": [
+        {
+          "tag": "h2",
+          "text": "Latest Stories"
+        },
+        {
+          "tag": "h3",
+          "text": "Indian Wedding Catering: Comprehensive Guide To Indian Wedding Food"
+        },
+        {
+          "tag": "h3",
+          "text": "Too Much Curry Or Not Enough Naan? How Much Indian Takeout To Order, Depending On The Number Of Members?"
+        },
+        {
+          "tag": "h3",
+          "text": "Indian Desserts Beyond Gulab Jamun: A Guide to Textures, Flavours and Festive Sweets"
+        }
+      ],
+      "paragraphs": [
+        "From Our Kitchen",
+        "Discover the best Indian wedding catering ideas in Riverstone, from delicious starters and curries to traditional breads…",
+        "Learn how to estimate Indian takeaway portions by group size, including curries, naan, rice, appetisers and family-style…",
+        "Explore Indian desserts beyond gulab jamun, including kulfi, shahi tukda, phirni, halwa and modern festive variations fo…"
+      ],
+      "listItems": [],
+      "ctas": [
+        {
+          "tag": "a",
+          "text": "",
+          "href": "/blog/indian-wedding-catering-comprehensive-guide-to-indian-wedding-food",
+          "className": null
+        },
+        {
+          "tag": "a",
+          "text": "Indian Wedding Catering: Comprehensive Guide To Indian Wedding Food",
+          "href": "/blog/indian-wedding-catering-comprehensive-guide-to-indian-wedding-food",
+          "className": null
+        },
+        {
+          "tag": "a",
+          "text": "Read More →",
+          "href": "/blog/indian-wedding-catering-comprehensive-guide-to-indian-wedding-food",
+          "className": "blog-card-read-more"
+        },
+        {
+          "tag": "a",
+          "text": "",
+          "href": "/blog/too-much-curry-or-not-enough-naan-how-much-indian-takeout-to-order-depending-on-the-number-of-members",
+          "className": null
+        },
+        {
+          "tag": "a",
+          "text": "Too Much Curry Or Not Enough Naan? How Much Indian Takeout To Order, Depending On The Number Of Members?",
+          "href": "/blog/too-much-curry-or-not-enough-naan-how-much-indian-takeout-to-order-depending-on-the-number-of-members",
+          "className": null
+        },
+        {
+          "tag": "a",
+          "text": "Read More →",
+          "href": "/blog/too-much-curry-or-not-enough-naan-how-much-indian-takeout-to-order-depending-on-the-number-of-members",
+          "className": "blog-card-read-more"
+        },
+        {
+          "tag": "a",
+          "text": "",
+          "href": "/blog/indian-desserts-beyond-gulab-jamun-a-guide-to-textures-flavours-and-festive-sweets",
+          "className": null
+        },
+        {
+          "tag": "a",
+          "text": "Indian Desserts Beyond Gulab Jamun: A Guide to Textures, Flavours and Festive Sweets",
+          "href": "/blog/indian-desserts-beyond-gulab-jamun-a-guide-to-textures-flavours-and-festive-sweets",
+          "className": null
+        },
+        {
+          "tag": "a",
+          "text": "Read More →",
+          "href": "/blog/indian-desserts-beyond-gulab-jamun-a-guide-to-textures-flavours-and-festive-sweets",
+          "className": "blog-card-read-more"
+        },
+        {
+          "tag": "a",
+          "text": "View All Blogs",
+          "href": "/blog/",
+          "className": "btn btn-outline"
+        }
+      ],
+      "text": "From Our Kitchen Latest Stories Indian food Indian Wedding Catering: Comprehensive Guide To Indian Wedding Food Discover the best Indian wedding catering ideas in Riverstone, from delicious starters and curries to traditional breads… Read More → Too Much Curry Or Not Enough Naan? How Much Indian Takeout To Order, Depending On The Number Of Members? Learn how to estimate Indian takeaway portions by group size, including curries, naan, rice, appetisers and family-style… Read More → Indian Desserts Beyond Gulab Jamun: A Guide to Textures, Flavours and Festive Sweets Explore Indian desserts beyond gulab jamun, including kulfi, shahi tukda, phirni, halwa and modern festive variations fo… Read More → View All Blogs"
+    },
+    {
+      "tag": "section",
+      "id": null,
+      "className": "section-pad franchise-cta",
+      "headings": [
+        {
+          "tag": "h2",
+          "text": "Join Us To Add Incredible Taste To Your Community"
+        }
+      ],
+      "paragraphs": [
+        "Join the Family",
+        "Now you can join to start your franchise journey and add the delectable flavours to your community as well!"
+      ],
+      "listItems": [],
+      "ctas": [
+        {
+          "tag": "a",
+          "text": "Start Your Franchise Journey",
+          "href": "/franchise.php",
+          "className": "btn btn-primary"
+        }
+      ],
+      "text": "Join the Family Join Us To Add Incredible Taste To Your Community Now you can join to start your franchise journey and add the delectable flavours to your community as well! Start Your Franchise Journey"
+    },
+    {
+      "tag": "section",
+      "id": null,
+      "className": "section-pad faq-section",
+      "headings": [
+        {
+          "tag": "h2",
+          "text": "Frequently Asked Questions"
+        },
+        {
+          "tag": "h3",
+          "text": "If I am new to Indian food, then what can I order?"
+        },
+        {
+          "tag": "h3",
+          "text": "What can I have with Malai Kofte to excite my taste buds?"
+        },
+        {
+          "tag": "h3",
+          "text": "I love having spicy food on my table. So what can I order to fulfill my taste?"
+        },
+        {
+          "tag": "h3",
+          "text": "Which drink can I have with Indian starters?"
+        }
+      ],
+      "paragraphs": [
+        "Got Questions?",
+        "You can start with Samosa, Indian curries or Butter Chicken if you have not been introduced to an Indian flavor yet.",
+        "You can pick any Indian flatbread with the pickles or any spicy chutney to balance the flavor of your whole meal.",
+        "You can order Paneer Tikka Masala, which has a higher spice level, making it a perfect dish for spicy lovers.",
+        "You can have Mango Lassi or sweet Lassi with Indian starters to balance the flavors and make your beginning beautiful."
+      ],
+      "listItems": [],
+      "ctas": [],
+      "text": "Got Questions? Frequently Asked Questions If I am new to Indian food, then what can I order? + You can start with Samosa, Indian curries or Butter Chicken if you have not been introduced to an Indian flavor yet. What can I have with Malai Kofte to excite my taste buds? + You can pick any Indian flatbread with the pickles or any spicy chutney to balance the flavor of your whole meal. I love having spicy food on my table. So what can I order to fulfill my taste? + You can order Paneer Tikka Masala, which has a higher spice level, making it a perfect dish for spicy lovers. Which drink can I have with Indian starters? + You can have Mango Lassi or sweet Lassi with Indian starters to balance the flavors and make your beginning beautiful."
+    }
+  ],
+  "mainText": "Home Menu Veg Starters Non Veg Starters Kababs & Tikkas Soups Indo Chinese Mains - Veg Indo Chinese Mains - Non Veg Dosa (Lunch Only) Kids Menu Veg Curries Non Veg Curries Weekday Lunch Thali Antera Signature Combos Biryanis - Non Veg Biryanis - Veg Breads Rice Antera Grand Feast Desserts Beverages Mocktails Cocktails Beers Spirits Wines Our Story Gallery Catering & Events Function Centre Franchise Contact 📅 Reserve Table ANTERA Craving India? Savour Our Chef's Specials Each Indian dish is crafted with passion to serve with soul at your dining table. The best Indian restaurant in Riverstone heartily welcomes foodies here to savour traditional spices for an exciting dining experience. Our signature combos at your grand feasts can take the spotlight, delighting your cravings! Our mouth-watering and delicious dishes can make your every visit outstanding. RIVERSTONE Reserve a Table Explore Menu TASTE THE CELEBRATION CELEBRATE EVERY MEAL ANTERA SYDNEY RIVERSTONE GRAND FEAST BAHUBALI BHOJANAM AUTHENTIC INDIAN DINING TASTE THE CELEBRATION CELEBRATE EVERY MEAL ANTERA SYDNEY RIVERSTONE GRAND FEAST BAHUBALI BHOJANAM AUTHENTIC INDIAN DINING TASTE THE CELEBRATION CELEBRATE EVERY MEAL ANTERA SYDNEY RIVERSTONE GRAND FEAST BAHUBALI BHOJANAM AUTHENTIC INDIAN DINING What We Serve Our Mouth-Watering Menu Our traditional Indian dishes, holding the irresistible flavours, turn into the centre of attraction for your dining parties. Relish having our luscious dishes, adding Indian spices and a pinch of passion to conquer your heart. Scroll down to get introduced to have a look towards our appetizing Indian menu! Veg Starters Vegetarian starters.... Non Veg Starters Chicken, seafood and meat starters.... Kababs & Tikkas Tandoor-grilled kababs and tikkas.... Soups Warm, comforting soups.... Indo Chinese Mains - Veg Vegetarian Indo-Chinese mains.... Indo Chinese Mains - Non Veg Egg, chicken and seafood Indo-Chinese mains.... Dosa (Lunch Only) Dosa available during lunch.... Kids Menu Family-friendly favourites.... Veg Curries Vegetarian curries.... Non Veg Curries Chicken, lamb, goat and seafood curries.... Weekend Special Bahubali Bhojanam — The Grand Feast Available Saturday & Sunday — Till 4:00 PM $26 Vegetarian Feast Veg Fry of the Day Veg Curry of the Day Zaffrani Bhagara Rice Unlimited Dal & Sambhar Rasam, Chutney, Podi Pickle, Raita, Fryums Malabar Roti & Sweet Book Now $29 Non-Veg Feast Chicken Fry Mutton Curry Unlimited Rice & Breads Dal, Sambhar, Rasam Chutney, Podi, Pickle Raita, Fryums & Sweet Everything in Unlimited! Book Now $34 Land & Sea Feast Chicken + Mutton Fish + Prawns Unlimited Common Items Zaffrani Bhagara Rice Dal, Sambhar, Rasam Malabar Roti & More The Ultimate Feast! Book Now * All feasts include unlimited: Rice, Dal, Sambhar, Rasam, Chutney, Podi, Pickle, Raita, Fryums, Malabar Roti & Sweet (except Prawns) Dine-in from 5 PM Signature Combos – Our Chef's Masterpieces Our chefs make sure to let you feel the joy of mouth-watering food, demonstrating our signature combos so that you can dine well. Antera – the best Indian restaurant in Sydney holds some signature dishes to relish with Malabar Roti, Zaffrani Bhagara rice and Onion Salad for experiencing exquisite flavours. Our crown jewels can also be enjoyed with Chutney and Dalcha, making you crave more! Chicken 65 + Mutton Dalcha + Sambar + Bilal Rice + Roti + Spiced Raita $24.90 From 5 PM Guntur Chicken Curry + Golconda Mutton Curry + Mom's Dal + Bilal Rice + Roti + Spiced Raita $24.90 From 5 PM Chef's Special Paneer + Veg Curry of the Day + Mom's Dal + Bilal Rice + Roti + Spiced Raita $24.90 From 5 PM View All Combos Who We Are Indian Soul, Indian Vibes – Crafted For Your Table Chefs of Antera ensure to make perfect use of Indian spices and ingredients, serving the delicious Indian food in Riverstone. Our talented chefs use their creative side to prepare the mouth-watering Indian dish with customized options to fulfil your cravings. Being connected to our roots is what encourages us to prepare the perfectly balanced Indian food by thoroughly following specific Indian cooking techniques. Savouring your taste buds with a variety of Indian dishes, from spicy or smoky and tandoori flavors, makes your culinary journey extra special. What makes your mornings, evenings and nights memorable is our Indian dishes, which hold great uniqueness. You would surely feel the presence of Indian vibes through our variety of dishes, meeting your cravings. We ensure to thoroughly focus on adding the Indian spices perfectly with the specific Indian cooking techniques to bring a smile to your faces. We understand your cravings for authentic Indian food while being physically away from India, thus bringing delicious flavours to your dining table. Our Full Story 1 Locations in Sydney 80+ Menu Items 5000+ Happy Guests 3 Years of Excellence Most Loved Our Crowd-Pleasers Most loved and highly ordered Indian dishes, making our guests feel on cloud nine! Visit us to relish the scrumptious flavors of our best Indian dishes for turning your mood exciting and joyous. Due to our chef's mastery in preparing Indian dishes with exciting ingredients and spices, an irresistible flavor would be added to your dining table. View Full Menu Craving? Bring Indian Dishes Straight To Your Door You are just one click away from Indian curries, tandoori flavour and sweet Indian dishes! Skip the wait and relish the taste! Visual Journey Our Refined Flavors For Impeccable Moments Delve into the aromatic and traditional flavors of our chef's masterpieces for an unforgettable dining experience. Relish the exceptional and incredible flavors of our Indian dishes for an exciting culinary journey. View View View View View View View Full Gallery → Events & Catering Crafted Menu For Every Crowd Antera – the best Indian restaurant in Sydney, not only focuses on adding mouth-watering flavors to your dining table, but also elevating your events or weddings is also on our to-do list. Tell us your taste preferences for making your event outstanding and memorable, and the rest is our responsibility for making it your dream event with delectable catering menu options. For 20 People 2 Starters + 2 Curries + Choice of Veg or Non Veg Biryani + White Rice + Bread 40pcs + Salad + Raita + 1 Dessert $599 For 50 People 4 Starters + 4 Curries + Choice of Veg or Non Veg Biryani + White Rice + Bread 100pcs + Salad + Raita + 1 Dessert $1,499 For 100 People 6 Starters + 6 Curries + Choice of Veg or Non Veg Biryani + White Rice + Bread 200pcs + Salad + Raita + 2 Desserts $2,950 Get a Quote View Catering Menu What Our Guests Say Love Notes From Our Customers \" I visited an amazing restaurant to celebrate my promotion party with a few colleagues, and I must say, what great hospitality and great Indian food! It's unbelievable to get perfect Indian vibes in Sydney with delicious Indian dishes. Yes, that Bahubali Bhojnama, what an incredible Indian Thali! I loved being there! I will visit again for sure! R Raj Kapur ★★★★★ 📍 Riverstone \" Wow! What a food, especially Indian desserts! I am still stuck on the taste of Gulab Jamun! I will never forget an incredible dining experience with my family. The staff were so polite and quick in serving the food. I enjoyed it a lot here. This restaurant deserves tons of appreciation! Loved every bite! P Priya ★★★★★ 📍 Riverstone \" What a delicious and satisfying Indian food! I was craving hard for something spicy and searched \"the best Indian restaurant near me\" on Google, and then I found this restaurant with plenty of positive reviews. Now, after visiting this restaurant, I believe this Indian restaurant deserves more appreciation for serving authentic and spicy Indian food with so much love! S Sarah ★★★★★ 📍 Riverstone \" I came here almost every weekend to enjoy having tasty food with my family, and I must say this restaurant never disappoints me. Delicious food, great hospitality and commendable staff services! Now this restaurant is my happy place! G Gautam ★★★★★ 📍 Riverstone \" Finally, I have found the palace where I can end all my cravings, yes, Antera restaurant! I am in love with Bahubali Bhojnama, incredible taste and wonderful flavours! Highly recommended for foodies like me! A Ankush ★★★★★ 📍 Riverstone Find Us Our Location Visit us in Riverstone, Sydney for an authentic Antera experience. Antera Riverstone 50 Garfield Rd E, Riverstone NSW 2765 +61 481 552 666 02 8605 2666 Mon – Fri: 12:00 - 22:00 From Our Kitchen Latest Stories Indian food Indian Wedding Catering: Comprehensive Guide To Indian Wedding Food Discover the best Indian wedding catering ideas in Riverstone, from delicious starters and curries to traditional breads… Read More → Too Much Curry Or Not Enough Naan? How Much Indian Takeout To Order, Depending On The Number Of Members? Learn how to estimate Indian takeaway portions by group size, including curries, naan, rice, appetisers and family-style… Read More → Indian Desserts Beyond Gulab Jamun: A Guide to Textures, Flavours and Festive Sweets Explore Indian desserts beyond gulab jamun, including kulfi, shahi tukda, phirni, halwa and modern festive variations fo… Read More → View All Blogs Join the Family Join Us To Add Incredible Taste To Your Community Now you can join to start your franchise journey and add the delectable flavours to your community as well! Start Your Franchise Journey Got Questions? Frequently Asked Questions If I am new to Indian food, then what can I order? + You can start with Samosa, Indian curries or Butter Chicken if you have not been introduced to an Indian flavor yet. What can I have with Malai Kofte to excite my taste buds? + You can pick any Indian flatbread with the pickles or any spicy chutney to balance the flavor of your whole meal. I love having spicy food on my table. So what can I order to fulfill my taste? + You can order Paneer Tikka Masala, which has a higher spice level, making it a perfect dish for spicy lovers. Which drink can I have with Indian starters? + You can have Mango Lassi or sweet Lassi with Indian starters to balance the flavors and make your beginning beautiful. Floating Buttons Container --> Online Order Download Menu × ← →",
+  "forms": [
+    {
+      "id": null,
+      "className": "newsletter-form",
+      "action": "/ajax/subscribe.php",
+      "method": "POST",
+      "fields": [
+        {
+          "tag": "input",
+          "type": "hidden",
+          "name": "csrf_token",
+          "id": null,
+          "placeholder": null,
+          "required": false,
+          "value": "135003f4d9d96a1da200ad46c0789bf239672a237f5a5519547c3521ed609479"
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "website_url_hp",
+          "id": null,
+          "placeholder": null,
+          "required": false,
+          "value": null
+        },
+        {
+          "tag": "input",
+          "type": "hidden",
+          "name": "form_start_time",
+          "id": null,
+          "placeholder": null,
+          "required": false,
+          "value": "1797578993"
+        },
+        {
+          "tag": "input",
+          "type": "email",
+          "name": "email",
+          "id": null,
+          "placeholder": "Your email address",
+          "required": true,
+          "value": null
+        },
+        {
+          "tag": "button",
+          "type": "submit",
+          "name": null,
+          "id": null,
+          "placeholder": null,
+          "required": false,
+          "value": null,
+          "text": "Join"
+        }
+      ]
+    }
+  ],
+  "links": {
+    "internal": [
+      "https://antera.com.au/",
+      "https://antera.com.au/about",
+      "https://antera.com.au/about.php",
+      "https://antera.com.au/assets/images/menu/Latest-menu.pdf",
+      "https://antera.com.au/blog/",
+      "https://antera.com.au/blog/indian-desserts-beyond-gulab-jamun-a-guide-to-textures-flavours-and-festive-sweets",
+      "https://antera.com.au/blog/indian-wedding-catering-comprehensive-guide-to-indian-wedding-food",
+      "https://antera.com.au/blog/too-much-curry-or-not-enough-naan-how-much-indian-takeout-to-order-depending-on-the-number-of-members",
+      "https://antera.com.au/catering",
+      "https://antera.com.au/catering.php",
+      "https://antera.com.au/contact",
+      "https://antera.com.au/franchise",
+      "https://antera.com.au/franchise.php",
+      "https://antera.com.au/function-centre",
+      "https://antera.com.au/gallery",
+      "https://antera.com.au/gallery.php",
+      "https://antera.com.au/menu",
+      "https://antera.com.au/menu.php",
+      "https://antera.com.au/menu.php?category=antera-signature-combos",
+      "https://antera.com.au/menu.php?category=dosa-lunch-only",
+      "https://antera.com.au/menu.php?category=indo-chinese-mains-non-veg",
+      "https://antera.com.au/menu.php?category=indo-chinese-mains-veg",
+      "https://antera.com.au/menu.php?category=kababs-tikkas",
+      "https://antera.com.au/menu.php?category=kids-menu",
+      "https://antera.com.au/menu.php?category=non-veg-curries",
+      "https://antera.com.au/menu.php?category=non-veg-starters",
+      "https://antera.com.au/menu.php?category=soups",
+      "https://antera.com.au/menu.php?category=veg-curries",
+      "https://antera.com.au/menu.php?category=veg-starters",
+      "https://antera.com.au/menu?category=antera-grand-feast",
+      "https://antera.com.au/menu?category=antera-signature-combos",
+      "https://antera.com.au/menu?category=beers",
+      "https://antera.com.au/menu?category=beverages",
+      "https://antera.com.au/menu?category=biryanis-non-veg",
+      "https://antera.com.au/menu?category=biryanis-veg",
+      "https://antera.com.au/menu?category=breads",
+      "https://antera.com.au/menu?category=cocktails",
+      "https://antera.com.au/menu?category=desserts",
+      "https://antera.com.au/menu?category=dosa-lunch-only",
+      "https://antera.com.au/menu?category=indo-chinese-mains-non-veg",
+      "https://antera.com.au/menu?category=indo-chinese-mains-veg",
+      "https://antera.com.au/menu?category=kababs-tikkas",
+      "https://antera.com.au/menu?category=kids-menu",
+      "https://antera.com.au/menu?category=mocktails",
+      "https://antera.com.au/menu?category=non-veg-curries",
+      "https://antera.com.au/menu?category=non-veg-starters",
+      "https://antera.com.au/menu?category=rice",
+      "https://antera.com.au/menu?category=soups",
+      "https://antera.com.au/menu?category=spirits",
+      "https://antera.com.au/menu?category=veg-curries",
+      "https://antera.com.au/menu?category=veg-starters",
+      "https://antera.com.au/menu?category=weekday-lunch-thali",
+      "https://antera.com.au/menu?category=wines",
+      "https://antera.com.au/reservation",
+      "https://antera.com.au/reservation.php"
+    ],
+    "external": [
+      "https://flymediatech.com/",
+      "https://orderonline-antera.twirll.com/order-online/menu",
+      "https://wa.me/61481552666",
+      "https://www.facebook.com/people/Antera-Riverstone/61578949727535/",
+      "https://www.instagram.com/anterariverstone/",
+      "https://www.tiktok.com/@antera.riverstone"
+    ],
+    "tel": [
+      "tel:+61481552666",
+      "tel:0286052666"
+    ],
+    "mailto": [
+      "mailto:anterariv@gmail.com"
+    ]
+  },
+  "media": [
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/logo.png",
+      "localPath": "/assets/images/logo.png",
+      "alt": "Antera",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_biryani.jpg",
+      "localPath": "/assets/images/dishes/chicken_biryani.jpg",
+      "alt": "Category Preview",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/svg/mandala.png",
+      "localPath": "/assets/svg/mandala.png",
+      "alt": "",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/svg/saffron.png",
+      "localPath": "/assets/svg/saffron.png",
+      "alt": "",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/svg/chilli.png",
+      "localPath": "/assets/svg/chilli.png",
+      "alt": "",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/svg/coriander.png",
+      "localPath": "/assets/svg/coriander.png",
+      "alt": "",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/svg/ginger.png",
+      "localPath": "/assets/svg/ginger.png",
+      "alt": "",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/hero2.png",
+      "localPath": "/assets/images/hero2.png",
+      "alt": "We are now open on Tuesdays too! 20% off Takeaway & 10% off Dine-In",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/bg/spices_hero.jpg",
+      "localPath": "/assets/images/bg/spices_hero.jpg",
+      "alt": "Antera Spices and Ingredients",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/dahi_puri.jpg",
+      "localPath": "/assets/images/dishes/dahi_puri.jpg",
+      "alt": "Dahi Puri",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/dahi_bhalla.jpg",
+      "localPath": "/assets/images/dishes/dahi_bhalla.jpg",
+      "alt": "Dahi Bhalla",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/samosa_chat.jpg",
+      "localPath": "/assets/images/dishes/samosa_chat.jpg",
+      "alt": "Samosa Chaat",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/pav_bhaji.jpg",
+      "localPath": "/assets/images/dishes/pav_bhaji.jpg",
+      "alt": "Pav Bhaji",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/veg_manchurian.jpg",
+      "localPath": "/assets/images/dishes/veg_manchurian.jpg",
+      "alt": "Veg Manchurian",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/gobi_65.jpg",
+      "localPath": "/assets/images/dishes/gobi_65.jpg",
+      "alt": "Gobi 65",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/bg/ingredients.jpg",
+      "localPath": "/assets/images/bg/ingredients.jpg",
+      "alt": "Catering at Antera",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/blog/c103b721c92bbafc8831b5e4de4a8e60.png",
+      "localPath": "/assets/uploads/blog/c103b721c92bbafc8831b5e4de4a8e60.png",
+      "alt": "Indian Wedding Catering: Comprehensive Guide To Indian Wedding Food",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/blog/3ba94f5be6bb85c186435a48add72872.png",
+      "localPath": "/assets/uploads/blog/3ba94f5be6bb85c186435a48add72872.png",
+      "alt": "Too Much Curry Or Not Enough Naan? How Much Indian Takeout To Order, Depending On The Number Of Members?",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/blog/30d57eed9dfdc8877d324de440fe3b8e.png",
+      "localPath": "/assets/uploads/blog/30d57eed9dfdc8877d324de440fe3b8e.png",
+      "alt": "Indian Desserts Beyond Gulab Jamun: A Guide to Textures, Flavours and Festive Sweets",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/svg/handi.png",
+      "localPath": "/assets/svg/handi.png",
+      "alt": "",
+      "title": null,
+      "width": "120",
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/gobi_65_chilli.jpg",
+      "localPath": "/assets/images/dishes/gobi_65_chilli.jpg",
+      "alt": "Veg Starters"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_65_chilli.jpg",
+      "localPath": "/assets/images/dishes/chicken_65_chilli.jpg",
+      "alt": "Non Veg Starters"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/tandoori_chicken.jpg",
+      "localPath": "/assets/images/dishes/tandoori_chicken.jpg",
+      "alt": "Kababs & Tikkas"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/manchow_soup_new.jpg",
+      "localPath": "/assets/images/dishes/manchow_soup_new.jpg",
+      "alt": "Soups"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/veg_manchurian.jpg",
+      "localPath": "/assets/images/dishes/veg_manchurian.jpg",
+      "alt": "Indo Chinese Mains - Veg"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_chilli.jpg",
+      "localPath": "/assets/images/dishes/chicken_chilli.jpg",
+      "alt": "Indo Chinese Mains - Non Veg"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/dosa_varieties.jpg",
+      "localPath": "/assets/images/dishes/dosa_varieties.jpg",
+      "alt": "Dosa (Lunch Only)"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_nuggets.jpg",
+      "localPath": "/assets/images/dishes/chicken_nuggets.jpg",
+      "alt": "Kids Menu"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/palak_paneer.jpg",
+      "localPath": "/assets/images/dishes/palak_paneer.jpg",
+      "alt": "Veg Curries"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/mutton_curry.jpg",
+      "localPath": "/assets/images/dishes/mutton_curry.jpg",
+      "alt": "Non Veg Curries"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/feast_thali_mutton.jpg",
+      "localPath": "/assets/images/dishes/feast_thali_mutton.jpg",
+      "alt": "Weekday Lunch Thali"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/combo_pakodi_korma.jpg",
+      "localPath": "/assets/images/dishes/combo_pakodi_korma.jpg",
+      "alt": "Antera Signature Combos"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_biryani.jpg",
+      "localPath": "/assets/images/dishes/chicken_biryani.jpg",
+      "alt": "Biryanis - Non Veg"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/mix_veg_biryani.jpg",
+      "localPath": "/assets/images/dishes/mix_veg_biryani.jpg",
+      "alt": "Biryanis - Veg"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/garlic_naan.jpg",
+      "localPath": "/assets/images/dishes/garlic_naan.jpg",
+      "alt": "Breads"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/jeera_rice.jpg",
+      "localPath": "/assets/images/dishes/jeera_rice.jpg",
+      "alt": "Rice"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/grand_feast.jpg",
+      "localPath": "/assets/images/dishes/grand_feast.jpg",
+      "alt": "Antera Grand Feast"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/gulab_jamun.jpg",
+      "localPath": "/assets/images/dishes/gulab_jamun.jpg",
+      "alt": "Desserts"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/mango_lassi.jpg",
+      "localPath": "/assets/images/dishes/mango_lassi.jpg",
+      "alt": "Beverages"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/lychee_cocktail.jpg",
+      "localPath": "/assets/images/dishes/lychee_cocktail.jpg",
+      "alt": "Mocktails"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/long_island_cocktail.jpg",
+      "localPath": "/assets/images/dishes/long_island_cocktail.jpg",
+      "alt": "Cocktails"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/beer_bottles.jpg",
+      "localPath": "/assets/images/dishes/beer_bottles.jpg",
+      "alt": "Beers"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chivas.jpg",
+      "localPath": "/assets/images/dishes/chivas.jpg",
+      "alt": "Spirits"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/brut_cuvee.jpg",
+      "localPath": "/assets/images/dishes/brut_cuvee.jpg",
+      "alt": "Wines"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/nalli_biryani.jpg",
+      "localPath": "/assets/images/dishes/nalli_biryani.jpg",
+      "alt": "Best Sellers"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/paneer_masala.jpg",
+      "localPath": "/assets/images/dishes/paneer_masala.jpg",
+      "alt": "Vegetarian"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/guntur_chicken.jpg",
+      "localPath": "/assets/images/dishes/guntur_chicken.jpg",
+      "alt": "Spicy Picks"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/mutton_biryani.jpg",
+      "localPath": "/assets/images/dishes/mutton_biryani.jpg",
+      "alt": "Signature Combos"
+    },
+    {
+      "type": "iframe",
+      "url": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d279.3250295859779!2d150.86274480889006!3d-33.67898666385625!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6b129f5dd6d4ab9d%3A0x767aafb134376ad8!2sAntera%20Riverstone.!5e1!3m2!1sen!2sin!4v1796029180599!5m2!1sen!2sin",
+      "title": "Riverstone Location"
+    },
+    {
+      "type": "pdf",
+      "url": "https://antera.com.au/assets/images/menu/Latest-menu.pdf",
+      "localPath": "/assets/images/menu/Latest-menu.pdf",
+      "label": "Download Menu"
+    },
+    {
+      "type": "css-inline-url",
+      "url": "https://antera.com.au/assets/images/hero/hero-with-food.png",
+      "localPath": "/assets/images/hero/hero-with-food.png"
+    },
+    {
+      "type": "css-inline-url",
+      "url": "https://antera.com.au/assets/uploads/products/img_6a6340f659f115.58314570.jpg",
+      "localPath": "/assets/uploads/products/img_6a6340f659f115.58314570.jpg"
+    },
+    {
+      "type": "css-inline-url",
+      "url": "https://antera.com.au/assets/uploads/products/img_6a643e5a93e619.00081956.jpg",
+      "localPath": "/assets/uploads/products/img_6a643e5a93e619.00081956.jpg"
+    },
+    {
+      "type": "css-inline-url",
+      "url": "https://antera.com.au/assets/uploads/products/img_6a6346da0c17f0.30696757.jpg",
+      "localPath": "/assets/uploads/products/img_6a6346da0c17f0.30696757.jpg"
+    }
+  ],
+  "stylesheets": [
+    "/assets/css/style.css",
+    "/assets/css/animations.css",
+    "/assets/css/banner.css",
+    "/assets/css/blog.css"
+  ],
+  "scripts": [
+    "https://www.googletagmanager.com/gtag/js?id=G-J8919308CE",
+    "/assets/js/main.js"
+  ]
+}

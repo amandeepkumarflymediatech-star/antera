@@ -1,0 +1,1554 @@
+{
+  "baseUrl": "https://antera.com.au",
+  "fetchedAt": "2026-12-18T07:31:23.098Z",
+  "totalPages": 67,
+  "brokenOr404Urls": [
+    {
+      "url": "https://antera.com.au/menu?category=starters",
+      "status": 404,
+      "title": "404 Page Not Found | Antera Restaurant Riverstone"
+    },
+    {
+      "url": "https://antera.com.au/menu?category=flame-grills",
+      "status": 404,
+      "title": "404 Page Not Found | Antera Restaurant Riverstone"
+    },
+    {
+      "url": "https://antera.com.au/menu?category=curries",
+      "status": 404,
+      "title": "404 Page Not Found | Antera Restaurant Riverstone"
+    },
+    {
+      "url": "https://antera.com.au/menu?category=biryanis",
+      "status": 404,
+      "title": "404 Page Not Found | Antera Restaurant Riverstone"
+    },
+    {
+      "url": "https://antera.com.au/menu?category=idli-dosa",
+      "status": 404,
+      "title": "404 Page Not Found | Antera Restaurant Riverstone"
+    },
+    {
+      "url": "https://antera.com.au/menu?category=indo-chinese",
+      "status": 404,
+      "title": "404 Page Not Found | Antera Restaurant Riverstone"
+    },
+    {
+      "url": "https://antera.com.au/menu?category=grand-feast",
+      "status": 404,
+      "title": "404 Page Not Found | Antera Restaurant Riverstone"
+    },
+    {
+      "url": "https://antera.com.au/menu?category=signature-combos",
+      "status": 404,
+      "title": "404 Page Not Found | Antera Restaurant Riverstone"
+    },
+    {
+      "url": "https://antera.com.au/menu?category=drinks",
+      "status": 404,
+      "title": "404 Page Not Found | Antera Restaurant Riverstone"
+    },
+    {
+      "url": "https://antera.com.au/menu?category=breads-sides",
+      "status": 404,
+      "title": "404 Page Not Found | Antera Restaurant Riverstone"
+    },
+    {
+      "url": "https://antera.com.au/about-us",
+      "status": 404,
+      "title": "404 Page Not Found | Antera Restaurant Riverstone"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://antera.com.au/",
+      "route": "/",
+      "status": 200,
+      "title": "Best Indian Restaurant Riverstone, Sydney | Grand Feasts",
+      "description": "Enjoy regional Indian flavours at Antera Riverstone, including signature curries, biryanis, flame grills, grand feasts and warm family dining.",
+      "canonical": "https://antera.com.au/",
+      "robots": "index, follow",
+      "h1": "Craving India? Savour Our Chef's Specials",
+      "openGraph": {
+        "og:title": "Celebrate Every Meal at Antera Riverstone",
+        "og:description": "Discover bold regional Indian flavours, grand feasts, signature combos and warm hospitality at Antera in Riverstone, Sydney.",
+        "og:type": "restaurant",
+        "og:url": "https://antera.com.au/",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant",
+        "FAQPage"
+      ],
+      "mediaCount": 54
+    },
+    {
+      "url": "https://antera.com.au/menu",
+      "route": "/menu",
+      "status": 200,
+      "title": "Indian Menu Riverstone | Curries, Biryani & Grills | Antera",
+      "description": "Browse Antera's menu of starters, flame grills, curries, biryanis, dosa, Indo-Chinese favourites, desserts, signature combos and weekend feasts.",
+      "canonical": "https://antera.com.au/menu",
+      "robots": "index, follow",
+      "h1": "Our Menu",
+      "openGraph": {
+        "og:title": "Explore Antera's Full Indian Menu",
+        "og:description": "From spicy starters and flame grills to biryanis, curries, dosas, desserts and grand feasts, discover what is cooking at Antera.",
+        "og:type": "restaurant",
+        "og:url": "https://antera.com.au/menu",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 170
+    },
+    {
+      "url": "https://antera.com.au/about",
+      "route": "/about",
+      "status": 200,
+      "title": "About Antera Riverstone | Rich Indian Dishes in Sydney | Our Story",
+      "description": "Antera Riverstone is the home of rich Indian dishes in Sydney. Discover our story, heritage, handcrafted regional Indian cuisine, and warm hospitality.",
+      "canonical": "https://antera.com.au/about",
+      "robots": "index, follow",
+      "h1": "Antera Riverstone: The Home Of Rich Indian Dishes in Sydney",
+      "openGraph": {
+        "og:title": "Antera Riverstone: The Home Of Rich Indian Dishes in Sydney",
+        "og:description": "Take time to understand why we do what we do every day. Authentic regional Indian flavours, spices, and cultural dining in Sydney.",
+        "og:type": "restaurant",
+        "og:url": "https://antera.com.au/about",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant",
+        "FAQPage"
+      ],
+      "mediaCount": 37
+    },
+    {
+      "url": "https://antera.com.au/gallery",
+      "route": "/gallery",
+      "status": 200,
+      "title": "Indian Food Gallery Riverstone | Antera Restaurant",
+      "description": "View Antera's colourful dishes, biryanis, grills, desserts, grand platters, stylish interiors and memorable celebration moments in Riverstone.",
+      "canonical": "https://antera.com.au/gallery",
+      "robots": "index, follow",
+      "h1": "Our Gallery",
+      "openGraph": {
+        "og:title": "A Visual Feast at Antera",
+        "og:description": "See colourful dishes, grand platters, restaurant ambience and celebration moments captured at Antera Riverstone.",
+        "og:type": "restaurant",
+        "og:url": "https://antera.com.au/gallery",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 132
+    },
+    {
+      "url": "https://antera.com.au/catering",
+      "route": "/catering",
+      "status": 200,
+      "title": "Indian Catering in Riverstone | Caterers in Riverstone | Antera",
+      "description": "Looking for catering in Riverstone? Antera provides authentic Indian catering in Riverstone for weddings, private celebrations, house parties and corporate events.",
+      "canonical": "https://antera.com.au/catering",
+      "robots": "index, follow",
+      "h1": "Antera Catering",
+      "openGraph": {
+        "og:title": "Indian Catering in Riverstone | Antera Caterers",
+        "og:description": "Authentic Indian catering in Riverstone with flexible starters, biryanis, curries and custom banquet menus for your celebrations.",
+        "og:type": "restaurant",
+        "og:url": "https://antera.com.au/catering",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant",
+        "FAQPage"
+      ],
+      "mediaCount": 36
+    },
+    {
+      "url": "https://antera.com.au/function-centre",
+      "route": "/function-centre",
+      "status": 200,
+      "title": "Function Centre in Riverstone | Types of Event We Cater To | Antera",
+      "description": "Looking for a Function Centre in Riverstone? Your Event, Our Menu. We cater to birthday parties, wedding events, anniversaries, corporate night parties & more with authentic Indian banquet dining.",
+      "canonical": "https://antera.com.au/function-centre",
+      "robots": "index, follow",
+      "h1": "Your Event, Our Menu – Types of Event We Cater To",
+      "openGraph": {
+        "og:title": "Function Centre in Riverstone | Your Event, Our Menu | Antera",
+        "og:description": "We believe in making your event more memorable and never-forgetting one by presenting your favorite or chosen catering food options.",
+        "og:type": "restaurant",
+        "og:url": "https://antera.com.au/function-centre",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant",
+        "FAQPage"
+      ],
+      "mediaCount": 37
+    },
+    {
+      "url": "https://antera.com.au/franchise",
+      "route": "/franchise",
+      "status": 200,
+      "title": "Indian Restaurant Franchise Sydney | Opportunities | Antera",
+      "description": "Explore Indian restaurant franchise opportunities in Sydney with Antera. Comprehensive guide to opening an Indian restaurant franchise in Australia.",
+      "canonical": "https://antera.com.au/franchise",
+      "robots": "index, follow",
+      "h1": "Bring Indian Flavors to Your City – An Ultimate Guide to Opening an Antera Franchise!",
+      "openGraph": {
+        "og:title": "Indian Restaurant Franchise Opportunities Sydney | Antera",
+        "og:description": "Bring Indian flavors to your city with Antera franchise opportunities in Sydney. Proven procedures, investment guide, site selection, and training support.",
+        "og:type": "restaurant",
+        "og:url": "https://antera.com.au/franchise",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant",
+        "FAQPage"
+      ],
+      "mediaCount": 35
+    },
+    {
+      "url": "https://antera.com.au/contact",
+      "route": "/contact",
+      "status": 200,
+      "title": "Antera Riverstone Contact, Address & Opening Hours",
+      "description": "Find Antera at 50 Garfield Rd E, Riverstone NSW 2765. View contact details, opening hours and directions, or send the team your enquiry online.",
+      "canonical": "https://antera.com.au/contact",
+      "robots": "index, follow",
+      "h1": "Contact Us",
+      "openGraph": {
+        "og:title": "Visit Antera Riverstone",
+        "og:description": "Get the Riverstone address, phone number, opening hours and enquiry details for your next visit to Antera.",
+        "og:type": "restaurant",
+        "og:url": "https://antera.com.au/contact",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 36
+    },
+    {
+      "url": "https://antera.com.au/reservation",
+      "route": "/reservation",
+      "status": 200,
+      "title": "Indian Restaurant Booking Riverstone | Reserve a Table",
+      "description": "Book your Antera table for lunch, dinner, birthdays, anniversaries, group dining and celebrations. Choose your date, time and number of guests online.",
+      "canonical": "https://antera.com.au/reservation",
+      "robots": "index, follow",
+      "h1": "Reserve a Table",
+      "openGraph": {
+        "og:title": "Your Table at Antera Awaits",
+        "og:description": "Choose your preferred date, time and number of guests, then reserve your Antera Riverstone dining experience online.",
+        "og:type": "restaurant",
+        "og:url": "https://antera.com.au/reservation",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 35
+    },
+    {
+      "url": "https://antera.com.au/blog/",
+      "route": "/blog/",
+      "status": 200,
+      "title": "Blog | Antera Riverstone",
+      "description": "Stories, food guides and updates from Antera Riverstone.",
+      "canonical": "https://antera.com.au/blog/",
+      "robots": "index, follow",
+      "h1": "Our Blog",
+      "openGraph": {
+        "og:title": "Blog | Antera Riverstone",
+        "og:description": "Stories, food guides and updates from Antera Riverstone.",
+        "og:type": "website",
+        "og:url": "https://antera.com.au/blog/",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 43
+    },
+    {
+      "url": "https://antera.com.au/menu?category=starters",
+      "route": "/menu?category=starters",
+      "status": 404,
+      "title": "404 Page Not Found | Antera Restaurant Riverstone",
+      "description": "The page you are looking for does not exist or has been moved. Discover regional Indian feasts, grills, curries and biryanis at Antera Riverstone.",
+      "canonical": "https://antera.com.au/404",
+      "robots": "noindex, follow",
+      "h1": "Page Not Found",
+      "openGraph": {
+        "og:title": "404 Page Not Found | Antera Restaurant Riverstone",
+        "og:description": "The page you are looking for does not exist or has been moved. Discover regional Indian feasts, grills, curries and biryanis at Antera Riverstone.",
+        "og:type": "restaurant",
+        "og:url": "https://antera.com.au/404",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 34
+    },
+    {
+      "url": "https://antera.com.au/menu?category=flame-grills",
+      "route": "/menu?category=flame-grills",
+      "status": 404,
+      "title": "404 Page Not Found | Antera Restaurant Riverstone",
+      "description": "The page you are looking for does not exist or has been moved. Discover regional Indian feasts, grills, curries and biryanis at Antera Riverstone.",
+      "canonical": "https://antera.com.au/404",
+      "robots": "noindex, follow",
+      "h1": "Page Not Found",
+      "openGraph": {
+        "og:title": "404 Page Not Found | Antera Restaurant Riverstone",
+        "og:description": "The page you are looking for does not exist or has been moved. Discover regional Indian feasts, grills, curries and biryanis at Antera Riverstone.",
+        "og:type": "restaurant",
+        "og:url": "https://antera.com.au/404",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 34
+    },
+    {
+      "url": "https://antera.com.au/menu?category=curries",
+      "route": "/menu?category=curries",
+      "status": 404,
+      "title": "404 Page Not Found | Antera Restaurant Riverstone",
+      "description": "The page you are looking for does not exist or has been moved. Discover regional Indian feasts, grills, curries and biryanis at Antera Riverstone.",
+      "canonical": "https://antera.com.au/404",
+      "robots": "noindex, follow",
+      "h1": "Page Not Found",
+      "openGraph": {
+        "og:title": "404 Page Not Found | Antera Restaurant Riverstone",
+        "og:description": "The page you are looking for does not exist or has been moved. Discover regional Indian feasts, grills, curries and biryanis at Antera Riverstone.",
+        "og:type": "restaurant",
+        "og:url": "https://antera.com.au/404",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 34
+    },
+    {
+      "url": "https://antera.com.au/menu?category=biryanis",
+      "route": "/menu?category=biryanis",
+      "status": 404,
+      "title": "404 Page Not Found | Antera Restaurant Riverstone",
+      "description": "The page you are looking for does not exist or has been moved. Discover regional Indian feasts, grills, curries and biryanis at Antera Riverstone.",
+      "canonical": "https://antera.com.au/404",
+      "robots": "noindex, follow",
+      "h1": "Page Not Found",
+      "openGraph": {
+        "og:title": "404 Page Not Found | Antera Restaurant Riverstone",
+        "og:description": "The page you are looking for does not exist or has been moved. Discover regional Indian feasts, grills, curries and biryanis at Antera Riverstone.",
+        "og:type": "restaurant",
+        "og:url": "https://antera.com.au/404",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 34
+    },
+    {
+      "url": "https://antera.com.au/menu?category=idli-dosa",
+      "route": "/menu?category=idli-dosa",
+      "status": 404,
+      "title": "404 Page Not Found | Antera Restaurant Riverstone",
+      "description": "The page you are looking for does not exist or has been moved. Discover regional Indian feasts, grills, curries and biryanis at Antera Riverstone.",
+      "canonical": "https://antera.com.au/404",
+      "robots": "noindex, follow",
+      "h1": "Page Not Found",
+      "openGraph": {
+        "og:title": "404 Page Not Found | Antera Restaurant Riverstone",
+        "og:description": "The page you are looking for does not exist or has been moved. Discover regional Indian feasts, grills, curries and biryanis at Antera Riverstone.",
+        "og:type": "restaurant",
+        "og:url": "https://antera.com.au/404",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 34
+    },
+    {
+      "url": "https://antera.com.au/menu?category=indo-chinese",
+      "route": "/menu?category=indo-chinese",
+      "status": 404,
+      "title": "404 Page Not Found | Antera Restaurant Riverstone",
+      "description": "The page you are looking for does not exist or has been moved. Discover regional Indian feasts, grills, curries and biryanis at Antera Riverstone.",
+      "canonical": "https://antera.com.au/404",
+      "robots": "noindex, follow",
+      "h1": "Page Not Found",
+      "openGraph": {
+        "og:title": "404 Page Not Found | Antera Restaurant Riverstone",
+        "og:description": "The page you are looking for does not exist or has been moved. Discover regional Indian feasts, grills, curries and biryanis at Antera Riverstone.",
+        "og:type": "restaurant",
+        "og:url": "https://antera.com.au/404",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 34
+    },
+    {
+      "url": "https://antera.com.au/menu?category=grand-feast",
+      "route": "/menu?category=grand-feast",
+      "status": 404,
+      "title": "404 Page Not Found | Antera Restaurant Riverstone",
+      "description": "The page you are looking for does not exist or has been moved. Discover regional Indian feasts, grills, curries and biryanis at Antera Riverstone.",
+      "canonical": "https://antera.com.au/404",
+      "robots": "noindex, follow",
+      "h1": "Page Not Found",
+      "openGraph": {
+        "og:title": "404 Page Not Found | Antera Restaurant Riverstone",
+        "og:description": "The page you are looking for does not exist or has been moved. Discover regional Indian feasts, grills, curries and biryanis at Antera Riverstone.",
+        "og:type": "restaurant",
+        "og:url": "https://antera.com.au/404",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 34
+    },
+    {
+      "url": "https://antera.com.au/menu?category=signature-combos",
+      "route": "/menu?category=signature-combos",
+      "status": 404,
+      "title": "404 Page Not Found | Antera Restaurant Riverstone",
+      "description": "The page you are looking for does not exist or has been moved. Discover regional Indian feasts, grills, curries and biryanis at Antera Riverstone.",
+      "canonical": "https://antera.com.au/404",
+      "robots": "noindex, follow",
+      "h1": "Page Not Found",
+      "openGraph": {
+        "og:title": "404 Page Not Found | Antera Restaurant Riverstone",
+        "og:description": "The page you are looking for does not exist or has been moved. Discover regional Indian feasts, grills, curries and biryanis at Antera Riverstone.",
+        "og:type": "restaurant",
+        "og:url": "https://antera.com.au/404",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 34
+    },
+    {
+      "url": "https://antera.com.au/menu?category=desserts",
+      "route": "/menu?category=desserts",
+      "status": 200,
+      "title": "Indian Menu Riverstone | Curries, Biryani & Grills | Antera",
+      "description": "Browse Antera's menu of starters, flame grills, curries, biryanis, dosa, Indo-Chinese favourites, desserts, signature combos and weekend feasts.",
+      "canonical": "https://antera.com.au/menu",
+      "robots": "noindex, follow",
+      "h1": "Our Menu",
+      "openGraph": {
+        "og:title": "Explore Antera's Full Indian Menu",
+        "og:description": "From spicy starters and flame grills to biryanis, curries, dosas, desserts and grand feasts, discover what is cooking at Antera.",
+        "og:type": "restaurant",
+        "og:url": "https://antera.com.au/menu",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 40
+    },
+    {
+      "url": "https://antera.com.au/menu?category=drinks",
+      "route": "/menu?category=drinks",
+      "status": 404,
+      "title": "404 Page Not Found | Antera Restaurant Riverstone",
+      "description": "The page you are looking for does not exist or has been moved. Discover regional Indian feasts, grills, curries and biryanis at Antera Riverstone.",
+      "canonical": "https://antera.com.au/404",
+      "robots": "noindex, follow",
+      "h1": "Page Not Found",
+      "openGraph": {
+        "og:title": "404 Page Not Found | Antera Restaurant Riverstone",
+        "og:description": "The page you are looking for does not exist or has been moved. Discover regional Indian feasts, grills, curries and biryanis at Antera Riverstone.",
+        "og:type": "restaurant",
+        "og:url": "https://antera.com.au/404",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 34
+    },
+    {
+      "url": "https://antera.com.au/menu?category=breads-sides",
+      "route": "/menu?category=breads-sides",
+      "status": 404,
+      "title": "404 Page Not Found | Antera Restaurant Riverstone",
+      "description": "The page you are looking for does not exist or has been moved. Discover regional Indian feasts, grills, curries and biryanis at Antera Riverstone.",
+      "canonical": "https://antera.com.au/404",
+      "robots": "noindex, follow",
+      "h1": "Page Not Found",
+      "openGraph": {
+        "og:title": "404 Page Not Found | Antera Restaurant Riverstone",
+        "og:description": "The page you are looking for does not exist or has been moved. Discover regional Indian feasts, grills, curries and biryanis at Antera Riverstone.",
+        "og:type": "restaurant",
+        "og:url": "https://antera.com.au/404",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 34
+    },
+    {
+      "url": "https://antera.com.au/blog/indian-desserts-beyond-gulab-jamun-a-guide-to-textures-flavours-and-festive-sweets",
+      "route": "/blog/indian-desserts-beyond-gulab-jamun-a-guide-to-textures-flavours-and-festive-sweets",
+      "status": 200,
+      "title": "Indian Desserts Beyond Gulab Jamun: Wedding & Festive Sweets | Antera",
+      "description": "Explore Indian desserts beyond gulab jamun, including kulfi, shahi tukda, phirni, halwa and modern festive variations for weddings and celebrations.",
+      "canonical": "https://antera.com.au/blog/indian-desserts-beyond-gulab-jamun-a-guide-to-textures-flavours-and-festive-sweets",
+      "robots": "noindex, follow",
+      "h1": "Indian Desserts Beyond Gulab Jamun: A Guide to Textures, Flavours and Festive Sweets",
+      "openGraph": {
+        "og:title": "Indian Dessert Ideas With Different Textures, Flavours and Traditions",
+        "og:description": "Discover a mix of classic and contemporary Indian sweets suited to weddings, parties and festive menus, from creamy puddings to chilled kulfi.",
+        "og:type": "article",
+        "og:url": "https://antera.com.au/blog/indian-desserts-beyond-gulab-jamun-a-guide-to-textures-flavours-and-festive-sweets",
+        "og:image": "/assets/uploads/blog/30d57eed9dfdc8877d324de440fe3b8e.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant",
+        "BlogPosting"
+      ],
+      "mediaCount": 40
+    },
+    {
+      "url": "https://antera.com.au/blog/ordering-indian-food-guide-how-to-order-a-balanced-indian-meal-for-the-first-time",
+      "route": "/blog/ordering-indian-food-guide-how-to-order-a-balanced-indian-meal-for-the-first-time",
+      "status": 200,
+      "title": "How to Order a Balanced Indian Meal for the First Time | Antera",
+      "description": "Learn how to order Indian appetisers, curries, breads, rice, drinks and desserts in a balanced way for couples, families or groups.",
+      "canonical": "https://antera.com.au/blog/ordering-indian-food-guide-how-to-order-a-balanced-indian-meal-for-the-first-time",
+      "robots": "noindex, follow",
+      "h1": "Ordering Indian Food Guide: How to Order a Balanced Indian Meal for the First Time",
+      "openGraph": {
+        "og:title": "First Time Ordering Indian Food? Build a Balanced Meal With Confidence",
+        "og:description": "Use this beginner-friendly Indian dining guide to balance variety, spice level, mains, sides and portions without over-ordering.",
+        "og:type": "article",
+        "og:url": "https://antera.com.au/blog/ordering-indian-food-guide-how-to-order-a-balanced-indian-meal-for-the-first-time",
+        "og:image": "https://antera.com.au//assets/uploads/blog/53cdf247f37c2dae0a854d4ca4425f0e.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant",
+        "BlogPosting"
+      ],
+      "mediaCount": 40
+    },
+    {
+      "url": "https://antera.com.au/blog/what-bhojpuri-dishes-are-recommended-if-you-are-trying-uttar-pradesh-and-bihari-cuisine-for-the-first-time",
+      "route": "/blog/what-bhojpuri-dishes-are-recommended-if-you-are-trying-uttar-pradesh-and-bihari-cuisine-for-the-first-time",
+      "status": 200,
+      "title": "Recommended dishes for Uttar Pradesh and Bihari cuisine",
+      "description": "Check the first time Uttar Pradesh and Bihari cuisine, what dishes you need to choose from them, and what are the top Bhojpuri dishes you can try.",
+      "canonical": "https://antera.com.au/blog/what-bhojpuri-dishes-are-recommended-if-you-are-trying-uttar-pradesh-and-bihari-cuisine-for-the-first-time",
+      "robots": "noindex, follow",
+      "h1": "What Bhojpuri dishes are recommended if you are trying Uttar Pradesh and Bihari cuisine for the first time?",
+      "openGraph": {
+        "og:title": "Top dishes for the Uttar Pradesh and Bihari cuisine",
+        "og:description": "Some Bhojpuri dishes you can try if you are going to try Uttar Pradesh and Bihari cuisine for the first time in your life. To choose which ones to try, check out our article.",
+        "og:type": "article",
+        "og:url": "https://antera.com.au/blog/what-bhojpuri-dishes-are-recommended-if-you-are-trying-uttar-pradesh-and-bihari-cuisine-for-the-first-time",
+        "og:image": "https://antera.com.au/assets/uploads/blog/a8341e5797f0b43e0a8da219e6ea0993.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant",
+        "BlogPosting"
+      ],
+      "mediaCount": 40
+    },
+    {
+      "url": "https://antera.com.au/blog/what-do-you-order-from-the-vegetarian-menu-for-high-protein",
+      "route": "/blog/what-do-you-order-from-the-vegetarian-menu-for-high-protein",
+      "status": 200,
+      "title": "High-Protein Vegetarian Foods: What to Order When Dining Out",
+      "description": "Discover high-protein vegetarian menu options, including paneer, tofu, lentils, chickpeas and beans, plus tips for ordering balanced, protein-rich meals.",
+      "canonical": "https://antera.com.au/blog/what-do-you-order-from-the-vegetarian-menu-for-high-protein",
+      "robots": "noindex, follow",
+      "h1": "What Do You Order From The Vegetarian Menu For High Protein?",
+      "openGraph": {
+        "og:title": "Which Vegetarian Dishes Are Rich in Protein?",
+        "og:description": "Explore delicious, protein-rich vegetarian dishes to order at restaurants, from paneer and lentil curries to tofu bowls and chickpea-based meals.",
+        "og:type": "article",
+        "og:url": "https://antera.com.au/blog/what-do-you-order-from-the-vegetarian-menu-for-high-protein",
+        "og:image": "/assets/uploads/blog/e73578a66bd65544296c8e6e6fb29417.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant",
+        "BlogPosting"
+      ],
+      "mediaCount": 40
+    },
+    {
+      "url": "https://antera.com.au/blog/what-are-the-popular-lip-smacking-dishes-of-the-malwa-region",
+      "route": "/blog/what-are-the-popular-lip-smacking-dishes-of-the-malwa-region",
+      "status": 200,
+      "title": "What Are The Popular Lip-Smacking Dishes of the Malwa Region",
+      "description": "Have you ever been to Madhya Pradesh? If your answer is no, then you might be missing out on the exciting Malwa cuisine, including the mouth-watering flavors.",
+      "canonical": "https://antera.com.au/blog/what-are-the-popular-lip-smacking-dishes-of-the-malwa-region",
+      "robots": "noindex, follow",
+      "h1": "What Are The Popular Lip-Smacking Dishes of the Malwa Region?",
+      "openGraph": {
+        "og:title": "What Are The Popular Lip-Smacking Dishes of the Malwa Region? ",
+        "og:description": "Have you ever been to Madhya Pradesh, the heart of India? If your answer is no, then you might be missing out on the exciting Malwa cuisine, including the scrumptious and mouth-watering flavors. If you have not been to Madhya Pradesh yet, then no worries; the deep flavors of its cuisine can be felt …",
+        "og:type": "article",
+        "og:url": "https://antera.com.au/blog/what-are-the-popular-lip-smacking-dishes-of-the-malwa-region",
+        "og:image": "https://antera.com.au/assets/uploads/blog/b0a285926fddfaf5b025c4edd02890b1.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant",
+        "BlogPosting"
+      ],
+      "mediaCount": 40
+    },
+    {
+      "url": "https://antera.com.au/blog/what-are-the-signature-dishes-of-chettinad-cuisine-in-tamil-nadu",
+      "route": "/blog/what-are-the-signature-dishes-of-chettinad-cuisine-in-tamil-nadu",
+      "status": 200,
+      "title": "Special dishes of Chettinad cuisine in Tamil Nadu",
+      "description": "Check out the best dishes of Chettinad cuisine in Tamil Nadu, which you should definitely try out and explore the taste of different varieties in one place.",
+      "canonical": "https://antera.com.au/blog/what-are-the-signature-dishes-of-chettinad-cuisine-in-tamil-nadu",
+      "robots": "noindex, follow",
+      "h1": "What Are The Signature Dishes Of Chettinad Cuisine In Tamil Nadu?",
+      "openGraph": {
+        "og:title": "Signature dishes of Chettinad cuisine in Tamil Nadu",
+        "og:description": "Learn about the signature dishes of Chettinad cuisine in Tamil Nadu, which you should definitely try out and explore the taste of different varieties of dishes",
+        "og:type": "article",
+        "og:url": "https://antera.com.au/blog/what-are-the-signature-dishes-of-chettinad-cuisine-in-tamil-nadu",
+        "og:image": "/assets/uploads/blog/55c05f4b664ebcd275ee6cc1ed916171.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant",
+        "BlogPosting"
+      ],
+      "mediaCount": 40
+    },
+    {
+      "url": "https://antera.com.au/blog/how-to-choose-your-spice-level-at-an-indian-restaurant-without-losing-the-flavour",
+      "route": "/blog/how-to-choose-your-spice-level-at-an-indian-restaurant-without-losing-the-flavour",
+      "status": 200,
+      "title": "How to Choose the Right Indian Food Spice Level | Antera Riverstone",
+      "description": "Learn how to choose a comfortable spice level at an Indian restaurant while still enjoying the original flavour, aroma and balance of the dish.",
+      "canonical": "https://antera.com.au/blog/how-to-choose-your-spice-level-at-an-indian-restaurant-without-losing-the-flavour",
+      "robots": "noindex, follow",
+      "h1": "How to Choose Your Spice Level at an Indian Restaurant Without Losing the Flavour",
+      "openGraph": {
+        "og:title": "Mild, Medium or Hot? Picking Spice Without Losing Indian Flavour",
+        "og:description": "Use this simple spice-level guide to understand mild, medium and hot options and how dishes, dairy and sides can affect perceived heat.",
+        "og:type": "article",
+        "og:url": "https://antera.com.au/blog/how-to-choose-your-spice-level-at-an-indian-restaurant-without-losing-the-flavour",
+        "og:image": "/assets/uploads/blog/e711cdb1d5cae9b82775a91c5e85c8eb.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant",
+        "BlogPosting"
+      ],
+      "mediaCount": 40
+    },
+    {
+      "url": "https://antera.com.au/blog/which-are-the-famous-and-must-try-dishes-of-indian-street-food",
+      "route": "/blog/which-are-the-famous-and-must-try-dishes-of-indian-street-food",
+      "status": 200,
+      "title": "Must-Try Indian Street Foods: Famous Dishes and Flavours",
+      "description": "Discover famous Indian street foods, from pani puri and chaat to vada pav, pav bhaji, dosas, kebabs, and regional favourites worth trying.",
+      "canonical": "https://antera.com.au/blog/which-are-the-famous-and-must-try-dishes-of-indian-street-food",
+      "robots": "noindex, follow",
+      "h1": "Which Are The Famous And Must- Try Dishes Of Indian Street Food?",
+      "openGraph": {
+        "og:title": "Which Indian Street Food Dishes Should You Try First?",
+        "og:description": "Explore iconic street food dishes from across India, known for bold spices, vibrant textures, regional variety, and unforgettable sweet, tangy, and savoury flavours.",
+        "og:type": "article",
+        "og:url": "https://antera.com.au/blog/which-are-the-famous-and-must-try-dishes-of-indian-street-food",
+        "og:image": "/assets/uploads/blog/625a083d8f5f112165171904e5044970.jpg"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant",
+        "BlogPosting"
+      ],
+      "mediaCount": 40
+    },
+    {
+      "url": "https://antera.com.au/blog/how-is-a-small-ingredient-coriander-important-for-every-indian-dish",
+      "route": "/blog/how-is-a-small-ingredient-coriander-important-for-every-indian-dish",
+      "status": 200,
+      "title": "Coriander in Indian Cooking: Flavour, Aroma & Everyday Uses",
+      "description": "Learn how coriander enhances Indian dishes with fresh aroma, balanced flavour, and versatile use in curries, chutneys, dals, snacks, and garnishes.",
+      "canonical": "https://antera.com.au/blog/how-is-a-small-ingredient-coriander-important-for-every-indian-dish",
+      "robots": "noindex, follow",
+      "h1": "How Is A Small Ingredient, Coriander, Important For Every Indian Dish?",
+      "openGraph": {
+        "og:title": "Why Coriander Is a Staple Ingredient in Indian Cuisine",
+        "og:description": "Discover how coriander leaves and seeds add freshness, depth, and distinctive flavour to traditional Indian recipes across regions and cooking styles.",
+        "og:type": "article",
+        "og:url": "https://antera.com.au/blog/how-is-a-small-ingredient-coriander-important-for-every-indian-dish",
+        "og:image": "/assets/uploads/blog/b03f0c2eda5e255f7990bee34f4b5934.jpg"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant",
+        "BlogPosting"
+      ],
+      "mediaCount": 40
+    },
+    {
+      "url": "https://antera.com.au/blog/how-to-order-indian-food-for-easy-group-sharing",
+      "route": "/blog/how-to-order-indian-food-for-easy-group-sharing",
+      "status": 200,
+      "title": "Family Indian Restaurant Riverstone: Group Ordering Guide",
+      "description": "Dining with family or friends in Riverstone? Learn how to order Indian food for easy sharing, balance spice levels and choose curries, breads, rice and sides.",
+      "canonical": "https://antera.com.au/blog/how-to-order-indian-food-for-easy-group-sharing",
+      "robots": "noindex, follow",
+      "h1": "How To Order Indian Food For Easy Group Sharing?",
+      "openGraph": {
+        "og:title": "Ordering Indian Food for a Group? Try This Sharing Strategy",
+        "og:description": "Make group dining easier with a balanced Indian food order. Mix curries, breads, rice, cooling sides and different spice levels so everyone at the table can enjoy.",
+        "og:type": "article",
+        "og:url": "https://antera.com.au/blog/how-to-order-indian-food-for-easy-group-sharing",
+        "og:image": "/assets/uploads/blog/9b128cc831420cf1d1e90b5114c72770.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant",
+        "BlogPosting"
+      ],
+      "mediaCount": 40
+    },
+    {
+      "url": "https://antera.com.au/blog/too-much-curry-or-not-enough-naan-how-much-indian-takeout-to-order-depending-on-the-number-of-members",
+      "route": "/blog/too-much-curry-or-not-enough-naan-how-much-indian-takeout-to-order-depending-on-the-number-of-members",
+      "status": 200,
+      "title": "Indian Takeout Portions by Group Size | Antera Riverstone",
+      "description": "Learn how to estimate Indian takeaway portions by group size, including curries, naan, rice, appetisers and family-style combinations without over-ordering.",
+      "canonical": "https://antera.com.au/blog/too-much-curry-or-not-enough-naan-how-much-indian-takeout-to-order-depending-on-the-number-of-members",
+      "robots": "noindex, follow",
+      "h1": "Too Much Curry Or Not Enough Naan? How Much Indian Takeout To Order, Depending On The Number Of Members?",
+      "openGraph": {
+        "og:title": "How Much Indian Takeaway Should You Order for 1, 2, 4 or 6 People?",
+        "og:description": "Use this practical Indian takeout guide to plan curries, breads, rice and sides for solo meals, couples, families and larger groups.",
+        "og:type": "article",
+        "og:url": "https://antera.com.au/blog/too-much-curry-or-not-enough-naan-how-much-indian-takeout-to-order-depending-on-the-number-of-members",
+        "og:image": "/assets/uploads/blog/3ba94f5be6bb85c186435a48add72872.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant",
+        "BlogPosting"
+      ],
+      "mediaCount": 40
+    },
+    {
+      "url": "https://antera.com.au/blog/indian-wedding-catering-comprehensive-guide-to-indian-wedding-food",
+      "route": "/blog/indian-wedding-catering-comprehensive-guide-to-indian-wedding-food",
+      "status": 200,
+      "title": "A Complete Guide to Wedding Food for Indian Wedding",
+      "description": "Discover the best Indian wedding catering ideas in Riverstone, from delicious starters and curries to traditional breads, desserts, and buffet options.",
+      "canonical": "https://antera.com.au/blog/indian-wedding-catering-comprehensive-guide-to-indian-wedding-food",
+      "robots": "noindex, follow",
+      "h1": "Indian Wedding Catering: Comprehensive Guide To Indian Wedding Food",
+      "openGraph": {
+        "og:title": "A Complete Guide to Wedding Food for Indian Wedding",
+        "og:description": "Discover the best Indian wedding catering ideas in Riverstone, from delicious starters and curries to traditional breads, desserts, and buffet options.",
+        "og:type": "article",
+        "og:url": "https://antera.com.au/blog/indian-wedding-catering-comprehensive-guide-to-indian-wedding-food",
+        "og:image": "/assets/uploads/blog/c103b721c92bbafc8831b5e4de4a8e60.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 40
+    },
+    {
+      "url": "https://antera.com.au/menu?category=antera-grand-feast",
+      "route": "/menu?category=antera-grand-feast",
+      "status": 200,
+      "title": "Indian Menu Riverstone | Curries, Biryani & Grills | Antera",
+      "description": "Browse Antera's menu of starters, flame grills, curries, biryanis, dosa, Indo-Chinese favourites, desserts, signature combos and weekend feasts.",
+      "canonical": "https://antera.com.au/menu",
+      "robots": "noindex, follow",
+      "h1": "Our Menu",
+      "openGraph": {
+        "og:title": "Explore Antera's Full Indian Menu",
+        "og:description": "From spicy starters and flame grills to biryanis, curries, dosas, desserts and grand feasts, discover what is cooking at Antera.",
+        "og:type": "restaurant",
+        "og:url": "https://antera.com.au/menu",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 37
+    },
+    {
+      "url": "https://antera.com.au/menu?category=antera-signature-combos",
+      "route": "/menu?category=antera-signature-combos",
+      "status": 200,
+      "title": "Indian Menu Riverstone | Curries, Biryani & Grills | Antera",
+      "description": "Browse Antera's menu of starters, flame grills, curries, biryanis, dosa, Indo-Chinese favourites, desserts, signature combos and weekend feasts.",
+      "canonical": "https://antera.com.au/menu",
+      "robots": "noindex, follow",
+      "h1": "Our Menu",
+      "openGraph": {
+        "og:title": "Explore Antera's Full Indian Menu",
+        "og:description": "From spicy starters and flame grills to biryanis, curries, dosas, desserts and grand feasts, discover what is cooking at Antera.",
+        "og:type": "restaurant",
+        "og:url": "https://antera.com.au/menu",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 37
+    },
+    {
+      "url": "https://antera.com.au/menu?category=beers",
+      "route": "/menu?category=beers",
+      "status": 200,
+      "title": "Indian Menu Riverstone | Curries, Biryani & Grills | Antera",
+      "description": "Browse Antera's menu of starters, flame grills, curries, biryanis, dosa, Indo-Chinese favourites, desserts, signature combos and weekend feasts.",
+      "canonical": "https://antera.com.au/menu",
+      "robots": "noindex, follow",
+      "h1": "Our Menu",
+      "openGraph": {
+        "og:title": "Explore Antera's Full Indian Menu",
+        "og:description": "From spicy starters and flame grills to biryanis, curries, dosas, desserts and grand feasts, discover what is cooking at Antera.",
+        "og:type": "restaurant",
+        "og:url": "https://antera.com.au/menu",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 37
+    },
+    {
+      "url": "https://antera.com.au/menu?category=beverages",
+      "route": "/menu?category=beverages",
+      "status": 200,
+      "title": "Indian Menu Riverstone | Curries, Biryani & Grills | Antera",
+      "description": "Browse Antera's menu of starters, flame grills, curries, biryanis, dosa, Indo-Chinese favourites, desserts, signature combos and weekend feasts.",
+      "canonical": "https://antera.com.au/menu",
+      "robots": "noindex, follow",
+      "h1": "Our Menu",
+      "openGraph": {
+        "og:title": "Explore Antera's Full Indian Menu",
+        "og:description": "From spicy starters and flame grills to biryanis, curries, dosas, desserts and grand feasts, discover what is cooking at Antera.",
+        "og:type": "restaurant",
+        "og:url": "https://antera.com.au/menu",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 41
+    },
+    {
+      "url": "https://antera.com.au/menu?category=biryanis-non-veg",
+      "route": "/menu?category=biryanis-non-veg",
+      "status": 200,
+      "title": "Indian Menu Riverstone | Curries, Biryani & Grills | Antera",
+      "description": "Browse Antera's menu of starters, flame grills, curries, biryanis, dosa, Indo-Chinese favourites, desserts, signature combos and weekend feasts.",
+      "canonical": "https://antera.com.au/menu",
+      "robots": "noindex, follow",
+      "h1": "Our Menu",
+      "openGraph": {
+        "og:title": "Explore Antera's Full Indian Menu",
+        "og:description": "From spicy starters and flame grills to biryanis, curries, dosas, desserts and grand feasts, discover what is cooking at Antera.",
+        "og:type": "restaurant",
+        "og:url": "https://antera.com.au/menu",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 41
+    },
+    {
+      "url": "https://antera.com.au/menu?category=biryanis-veg",
+      "route": "/menu?category=biryanis-veg",
+      "status": 200,
+      "title": "Indian Menu Riverstone | Curries, Biryani & Grills | Antera",
+      "description": "Browse Antera's menu of starters, flame grills, curries, biryanis, dosa, Indo-Chinese favourites, desserts, signature combos and weekend feasts.",
+      "canonical": "https://antera.com.au/menu",
+      "robots": "noindex, follow",
+      "h1": "Our Menu",
+      "openGraph": {
+        "og:title": "Explore Antera's Full Indian Menu",
+        "og:description": "From spicy starters and flame grills to biryanis, curries, dosas, desserts and grand feasts, discover what is cooking at Antera.",
+        "og:type": "restaurant",
+        "og:url": "https://antera.com.au/menu",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 41
+    },
+    {
+      "url": "https://antera.com.au/menu?category=breads",
+      "route": "/menu?category=breads",
+      "status": 200,
+      "title": "Indian Menu Riverstone | Curries, Biryani & Grills | Antera",
+      "description": "Browse Antera's menu of starters, flame grills, curries, biryanis, dosa, Indo-Chinese favourites, desserts, signature combos and weekend feasts.",
+      "canonical": "https://antera.com.au/menu",
+      "robots": "noindex, follow",
+      "h1": "Our Menu",
+      "openGraph": {
+        "og:title": "Explore Antera's Full Indian Menu",
+        "og:description": "From spicy starters and flame grills to biryanis, curries, dosas, desserts and grand feasts, discover what is cooking at Antera.",
+        "og:type": "restaurant",
+        "og:url": "https://antera.com.au/menu",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 41
+    },
+    {
+      "url": "https://antera.com.au/menu?category=cocktails",
+      "route": "/menu?category=cocktails",
+      "status": 200,
+      "title": "Indian Menu Riverstone | Curries, Biryani & Grills | Antera",
+      "description": "Browse Antera's menu of starters, flame grills, curries, biryanis, dosa, Indo-Chinese favourites, desserts, signature combos and weekend feasts.",
+      "canonical": "https://antera.com.au/menu",
+      "robots": "noindex, follow",
+      "h1": "Our Menu",
+      "openGraph": {
+        "og:title": "Explore Antera's Full Indian Menu",
+        "og:description": "From spicy starters and flame grills to biryanis, curries, dosas, desserts and grand feasts, discover what is cooking at Antera.",
+        "og:type": "restaurant",
+        "og:url": "https://antera.com.au/menu",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 38
+    },
+    {
+      "url": "https://antera.com.au/menu?category=dosa-lunch-only",
+      "route": "/menu?category=dosa-lunch-only",
+      "status": 200,
+      "title": "Indian Menu Riverstone | Curries, Biryani & Grills | Antera",
+      "description": "Browse Antera's menu of starters, flame grills, curries, biryanis, dosa, Indo-Chinese favourites, desserts, signature combos and weekend feasts.",
+      "canonical": "https://antera.com.au/menu",
+      "robots": "noindex, follow",
+      "h1": "Our Menu",
+      "openGraph": {
+        "og:title": "Explore Antera's Full Indian Menu",
+        "og:description": "From spicy starters and flame grills to biryanis, curries, dosas, desserts and grand feasts, discover what is cooking at Antera.",
+        "og:type": "restaurant",
+        "og:url": "https://antera.com.au/menu",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 38
+    },
+    {
+      "url": "https://antera.com.au/menu?category=indo-chinese-mains-non-veg",
+      "route": "/menu?category=indo-chinese-mains-non-veg",
+      "status": 200,
+      "title": "Indian Menu Riverstone | Curries, Biryani & Grills | Antera",
+      "description": "Browse Antera's menu of starters, flame grills, curries, biryanis, dosa, Indo-Chinese favourites, desserts, signature combos and weekend feasts.",
+      "canonical": "https://antera.com.au/menu",
+      "robots": "noindex, follow",
+      "h1": "Our Menu",
+      "openGraph": {
+        "og:title": "Explore Antera's Full Indian Menu",
+        "og:description": "From spicy starters and flame grills to biryanis, curries, dosas, desserts and grand feasts, discover what is cooking at Antera.",
+        "og:type": "restaurant",
+        "og:url": "https://antera.com.au/menu",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 36
+    },
+    {
+      "url": "https://antera.com.au/menu?category=indo-chinese-mains-veg",
+      "route": "/menu?category=indo-chinese-mains-veg",
+      "status": 200,
+      "title": "Indian Menu Riverstone | Curries, Biryani & Grills | Antera",
+      "description": "Browse Antera's menu of starters, flame grills, curries, biryanis, dosa, Indo-Chinese favourites, desserts, signature combos and weekend feasts.",
+      "canonical": "https://antera.com.au/menu",
+      "robots": "noindex, follow",
+      "h1": "Our Menu",
+      "openGraph": {
+        "og:title": "Explore Antera's Full Indian Menu",
+        "og:description": "From spicy starters and flame grills to biryanis, curries, dosas, desserts and grand feasts, discover what is cooking at Antera.",
+        "og:type": "restaurant",
+        "og:url": "https://antera.com.au/menu",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 36
+    },
+    {
+      "url": "https://antera.com.au/menu?category=kababs-tikkas",
+      "route": "/menu?category=kababs-tikkas",
+      "status": 200,
+      "title": "Indian Menu Riverstone | Curries, Biryani & Grills | Antera",
+      "description": "Browse Antera's menu of starters, flame grills, curries, biryanis, dosa, Indo-Chinese favourites, desserts, signature combos and weekend feasts.",
+      "canonical": "https://antera.com.au/menu",
+      "robots": "noindex, follow",
+      "h1": "Our Menu",
+      "openGraph": {
+        "og:title": "Explore Antera's Full Indian Menu",
+        "og:description": "From spicy starters and flame grills to biryanis, curries, dosas, desserts and grand feasts, discover what is cooking at Antera.",
+        "og:type": "restaurant",
+        "og:url": "https://antera.com.au/menu",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 42
+    },
+    {
+      "url": "https://antera.com.au/menu?category=kids-menu",
+      "route": "/menu?category=kids-menu",
+      "status": 200,
+      "title": "Indian Menu Riverstone | Curries, Biryani & Grills | Antera",
+      "description": "Browse Antera's menu of starters, flame grills, curries, biryanis, dosa, Indo-Chinese favourites, desserts, signature combos and weekend feasts.",
+      "canonical": "https://antera.com.au/menu",
+      "robots": "noindex, follow",
+      "h1": "Our Menu",
+      "openGraph": {
+        "og:title": "Explore Antera's Full Indian Menu",
+        "og:description": "From spicy starters and flame grills to biryanis, curries, dosas, desserts and grand feasts, discover what is cooking at Antera.",
+        "og:type": "restaurant",
+        "og:url": "https://antera.com.au/menu",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 38
+    },
+    {
+      "url": "https://antera.com.au/menu?category=mocktails",
+      "route": "/menu?category=mocktails",
+      "status": 200,
+      "title": "Indian Menu Riverstone | Curries, Biryani & Grills | Antera",
+      "description": "Browse Antera's menu of starters, flame grills, curries, biryanis, dosa, Indo-Chinese favourites, desserts, signature combos and weekend feasts.",
+      "canonical": "https://antera.com.au/menu",
+      "robots": "noindex, follow",
+      "h1": "Our Menu",
+      "openGraph": {
+        "og:title": "Explore Antera's Full Indian Menu",
+        "og:description": "From spicy starters and flame grills to biryanis, curries, dosas, desserts and grand feasts, discover what is cooking at Antera.",
+        "og:type": "restaurant",
+        "og:url": "https://antera.com.au/menu",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 38
+    },
+    {
+      "url": "https://antera.com.au/menu?category=non-veg-curries",
+      "route": "/menu?category=non-veg-curries",
+      "status": 200,
+      "title": "Indian Menu Riverstone | Curries, Biryani & Grills | Antera",
+      "description": "Browse Antera's menu of starters, flame grills, curries, biryanis, dosa, Indo-Chinese favourites, desserts, signature combos and weekend feasts.",
+      "canonical": "https://antera.com.au/menu",
+      "robots": "noindex, follow",
+      "h1": "Our Menu",
+      "openGraph": {
+        "og:title": "Explore Antera's Full Indian Menu",
+        "og:description": "From spicy starters and flame grills to biryanis, curries, dosas, desserts and grand feasts, discover what is cooking at Antera.",
+        "og:type": "restaurant",
+        "og:url": "https://antera.com.au/menu",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 50
+    },
+    {
+      "url": "https://antera.com.au/menu?category=non-veg-starters",
+      "route": "/menu?category=non-veg-starters",
+      "status": 200,
+      "title": "Indian Menu Riverstone | Curries, Biryani & Grills | Antera",
+      "description": "Browse Antera's menu of starters, flame grills, curries, biryanis, dosa, Indo-Chinese favourites, desserts, signature combos and weekend feasts.",
+      "canonical": "https://antera.com.au/menu",
+      "robots": "noindex, follow",
+      "h1": "Our Menu",
+      "openGraph": {
+        "og:title": "Explore Antera's Full Indian Menu",
+        "og:description": "From spicy starters and flame grills to biryanis, curries, dosas, desserts and grand feasts, discover what is cooking at Antera.",
+        "og:type": "restaurant",
+        "og:url": "https://antera.com.au/menu",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 41
+    },
+    {
+      "url": "https://antera.com.au/menu?category=rice",
+      "route": "/menu?category=rice",
+      "status": 200,
+      "title": "Indian Menu Riverstone | Curries, Biryani & Grills | Antera",
+      "description": "Browse Antera's menu of starters, flame grills, curries, biryanis, dosa, Indo-Chinese favourites, desserts, signature combos and weekend feasts.",
+      "canonical": "https://antera.com.au/menu",
+      "robots": "noindex, follow",
+      "h1": "Our Menu",
+      "openGraph": {
+        "og:title": "Explore Antera's Full Indian Menu",
+        "og:description": "From spicy starters and flame grills to biryanis, curries, dosas, desserts and grand feasts, discover what is cooking at Antera.",
+        "og:type": "restaurant",
+        "og:url": "https://antera.com.au/menu",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 38
+    },
+    {
+      "url": "https://antera.com.au/menu?category=soups",
+      "route": "/menu?category=soups",
+      "status": 200,
+      "title": "Indian Menu Riverstone | Curries, Biryani & Grills | Antera",
+      "description": "Browse Antera's menu of starters, flame grills, curries, biryanis, dosa, Indo-Chinese favourites, desserts, signature combos and weekend feasts.",
+      "canonical": "https://antera.com.au/menu",
+      "robots": "noindex, follow",
+      "h1": "Our Menu",
+      "openGraph": {
+        "og:title": "Explore Antera's Full Indian Menu",
+        "og:description": "From spicy starters and flame grills to biryanis, curries, dosas, desserts and grand feasts, discover what is cooking at Antera.",
+        "og:type": "restaurant",
+        "og:url": "https://antera.com.au/menu",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 37
+    },
+    {
+      "url": "https://antera.com.au/menu?category=spirits",
+      "route": "/menu?category=spirits",
+      "status": 200,
+      "title": "Indian Menu Riverstone | Curries, Biryani & Grills | Antera",
+      "description": "Browse Antera's menu of starters, flame grills, curries, biryanis, dosa, Indo-Chinese favourites, desserts, signature combos and weekend feasts.",
+      "canonical": "https://antera.com.au/menu",
+      "robots": "noindex, follow",
+      "h1": "Our Menu",
+      "openGraph": {
+        "og:title": "Explore Antera's Full Indian Menu",
+        "og:description": "From spicy starters and flame grills to biryanis, curries, dosas, desserts and grand feasts, discover what is cooking at Antera.",
+        "og:type": "restaurant",
+        "og:url": "https://antera.com.au/menu",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 41
+    },
+    {
+      "url": "https://antera.com.au/menu?category=veg-curries",
+      "route": "/menu?category=veg-curries",
+      "status": 200,
+      "title": "Indian Menu Riverstone | Curries, Biryani & Grills | Antera",
+      "description": "Browse Antera's menu of starters, flame grills, curries, biryanis, dosa, Indo-Chinese favourites, desserts, signature combos and weekend feasts.",
+      "canonical": "https://antera.com.au/menu",
+      "robots": "noindex, follow",
+      "h1": "Our Menu",
+      "openGraph": {
+        "og:title": "Explore Antera's Full Indian Menu",
+        "og:description": "From spicy starters and flame grills to biryanis, curries, dosas, desserts and grand feasts, discover what is cooking at Antera.",
+        "og:type": "restaurant",
+        "og:url": "https://antera.com.au/menu",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 44
+    },
+    {
+      "url": "https://antera.com.au/menu?category=veg-starters",
+      "route": "/menu?category=veg-starters",
+      "status": 200,
+      "title": "Indian Menu Riverstone | Curries, Biryani & Grills | Antera",
+      "description": "Browse Antera's menu of starters, flame grills, curries, biryanis, dosa, Indo-Chinese favourites, desserts, signature combos and weekend feasts.",
+      "canonical": "https://antera.com.au/menu",
+      "robots": "noindex, follow",
+      "h1": "Our Menu",
+      "openGraph": {
+        "og:title": "Explore Antera's Full Indian Menu",
+        "og:description": "From spicy starters and flame grills to biryanis, curries, dosas, desserts and grand feasts, discover what is cooking at Antera.",
+        "og:type": "restaurant",
+        "og:url": "https://antera.com.au/menu",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 41
+    },
+    {
+      "url": "https://antera.com.au/menu?category=weekday-lunch-thali",
+      "route": "/menu?category=weekday-lunch-thali",
+      "status": 200,
+      "title": "Indian Menu Riverstone | Curries, Biryani & Grills | Antera",
+      "description": "Browse Antera's menu of starters, flame grills, curries, biryanis, dosa, Indo-Chinese favourites, desserts, signature combos and weekend feasts.",
+      "canonical": "https://antera.com.au/menu",
+      "robots": "noindex, follow",
+      "h1": "Our Menu",
+      "openGraph": {
+        "og:title": "Explore Antera's Full Indian Menu",
+        "og:description": "From spicy starters and flame grills to biryanis, curries, dosas, desserts and grand feasts, discover what is cooking at Antera.",
+        "og:type": "restaurant",
+        "og:url": "https://antera.com.au/menu",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 36
+    },
+    {
+      "url": "https://antera.com.au/menu?category=wines",
+      "route": "/menu?category=wines",
+      "status": 200,
+      "title": "Indian Menu Riverstone | Curries, Biryani & Grills | Antera",
+      "description": "Browse Antera's menu of starters, flame grills, curries, biryanis, dosa, Indo-Chinese favourites, desserts, signature combos and weekend feasts.",
+      "canonical": "https://antera.com.au/menu",
+      "robots": "noindex, follow",
+      "h1": "Our Menu",
+      "openGraph": {
+        "og:title": "Explore Antera's Full Indian Menu",
+        "og:description": "From spicy starters and flame grills to biryanis, curries, dosas, desserts and grand feasts, discover what is cooking at Antera.",
+        "og:type": "restaurant",
+        "og:url": "https://antera.com.au/menu",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 43
+    },
+    {
+      "url": "https://antera.com.au/menu?filter=best_seller",
+      "route": "/menu?filter=best_seller",
+      "status": 200,
+      "title": "Indian Menu Riverstone | Curries, Biryani & Grills | Antera",
+      "description": "Browse Antera's menu of starters, flame grills, curries, biryanis, dosa, Indo-Chinese favourites, desserts, signature combos and weekend feasts.",
+      "canonical": "https://antera.com.au/menu",
+      "robots": "noindex, follow",
+      "h1": "Our Menu",
+      "openGraph": {
+        "og:title": "Explore Antera's Full Indian Menu",
+        "og:description": "From spicy starters and flame grills to biryanis, curries, dosas, desserts and grand feasts, discover what is cooking at Antera.",
+        "og:type": "restaurant",
+        "og:url": "https://antera.com.au/menu",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 34
+    },
+    {
+      "url": "https://antera.com.au/menu?filter=veg",
+      "route": "/menu?filter=veg",
+      "status": 200,
+      "title": "Indian Menu Riverstone | Curries, Biryani & Grills | Antera",
+      "description": "Browse Antera's menu of starters, flame grills, curries, biryanis, dosa, Indo-Chinese favourites, desserts, signature combos and weekend feasts.",
+      "canonical": "https://antera.com.au/menu",
+      "robots": "noindex, follow",
+      "h1": "Our Menu",
+      "openGraph": {
+        "og:title": "Explore Antera's Full Indian Menu",
+        "og:description": "From spicy starters and flame grills to biryanis, curries, dosas, desserts and grand feasts, discover what is cooking at Antera.",
+        "og:type": "restaurant",
+        "og:url": "https://antera.com.au/menu",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 101
+    },
+    {
+      "url": "https://antera.com.au/menu?filter=spicy",
+      "route": "/menu?filter=spicy",
+      "status": 200,
+      "title": "Indian Menu Riverstone | Curries, Biryani & Grills | Antera",
+      "description": "Browse Antera's menu of starters, flame grills, curries, biryanis, dosa, Indo-Chinese favourites, desserts, signature combos and weekend feasts.",
+      "canonical": "https://antera.com.au/menu",
+      "robots": "noindex, follow",
+      "h1": "Our Menu",
+      "openGraph": {
+        "og:title": "Explore Antera's Full Indian Menu",
+        "og:description": "From spicy starters and flame grills to biryanis, curries, dosas, desserts and grand feasts, discover what is cooking at Antera.",
+        "og:type": "restaurant",
+        "og:url": "https://antera.com.au/menu",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 61
+    },
+    {
+      "url": "https://antera.com.au/blog/?cat=&page=2",
+      "route": "/blog/?cat=&page=2",
+      "status": 200,
+      "title": "Blog | Antera Riverstone",
+      "description": "Stories, food guides and updates from Antera Riverstone.",
+      "canonical": "https://antera.com.au/blog/",
+      "robots": "noindex, follow",
+      "h1": "Our Blog",
+      "openGraph": {
+        "og:title": "Blog | Antera Riverstone",
+        "og:description": "Stories, food guides and updates from Antera Riverstone.",
+        "og:type": "website",
+        "og:url": "https://antera.com.au/blog/",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 37
+    },
+    {
+      "url": "https://antera.com.au/blog/?category=&page=2",
+      "route": "/blog/?category=&page=2",
+      "status": 200,
+      "title": "Blog | Antera Riverstone",
+      "description": "Stories, food guides and updates from Antera Riverstone.",
+      "canonical": "https://antera.com.au/blog/",
+      "robots": "noindex, follow",
+      "h1": "Our Blog",
+      "openGraph": {
+        "og:title": "Blog | Antera Riverstone",
+        "og:description": "Stories, food guides and updates from Antera Riverstone.",
+        "og:type": "website",
+        "og:url": "https://antera.com.au/blog/",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 37
+    },
+    {
+      "url": "https://antera.com.au/about-us",
+      "route": "/about-us",
+      "status": 404,
+      "title": "404 Page Not Found | Antera Restaurant Riverstone",
+      "description": "The page you are looking for does not exist or has been moved. Discover regional Indian feasts, grills, curries and biryanis at Antera Riverstone.",
+      "canonical": "https://antera.com.au/404",
+      "robots": "index, follow",
+      "h1": "Page Not Found",
+      "openGraph": {
+        "og:title": "404 Page Not Found | Antera Restaurant Riverstone",
+        "og:description": "The page you are looking for does not exist or has been moved. Discover regional Indian feasts, grills, curries and biryanis at Antera Riverstone.",
+        "og:type": "restaurant",
+        "og:url": "https://antera.com.au/404",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 34
+    },
+    {
+      "url": "https://antera.com.au/blog",
+      "route": "/blog",
+      "status": 200,
+      "title": "Blog | Antera Riverstone",
+      "description": "Stories, food guides and updates from Antera Riverstone.",
+      "canonical": "https://antera.com.au/blog/",
+      "robots": "index, follow",
+      "h1": "Our Blog",
+      "openGraph": {
+        "og:title": "Blog | Antera Riverstone",
+        "og:description": "Stories, food guides and updates from Antera Riverstone.",
+        "og:type": "website",
+        "og:url": "https://antera.com.au/blog/",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 43
+    },
+    {
+      "url": "https://antera.com.au/blog/?cat=&page=1",
+      "route": "/blog/?cat=&page=1",
+      "status": 200,
+      "title": "Blog | Antera Riverstone",
+      "description": "Stories, food guides and updates from Antera Riverstone.",
+      "canonical": "https://antera.com.au/blog/",
+      "robots": "noindex, follow",
+      "h1": "Our Blog",
+      "openGraph": {
+        "og:title": "Blog | Antera Riverstone",
+        "og:description": "Stories, food guides and updates from Antera Riverstone.",
+        "og:type": "website",
+        "og:url": "https://antera.com.au/blog/",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 43
+    },
+    {
+      "url": "https://antera.com.au/blog?cat=&page=2",
+      "route": "/blog?cat=&page=2",
+      "status": 200,
+      "title": "Blog | Antera Riverstone",
+      "description": "Stories, food guides and updates from Antera Riverstone.",
+      "canonical": "https://antera.com.au/blog/",
+      "robots": "noindex, follow",
+      "h1": "Our Blog",
+      "openGraph": {
+        "og:title": "Blog | Antera Riverstone",
+        "og:description": "Stories, food guides and updates from Antera Riverstone.",
+        "og:type": "website",
+        "og:url": "https://antera.com.au/blog/",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 37
+    },
+    {
+      "url": "https://antera.com.au/blog?category=&page=2",
+      "route": "/blog?category=&page=2",
+      "status": 200,
+      "title": "Blog | Antera Riverstone",
+      "description": "Stories, food guides and updates from Antera Riverstone.",
+      "canonical": "https://antera.com.au/blog/",
+      "robots": "noindex, follow",
+      "h1": "Our Blog",
+      "openGraph": {
+        "og:title": "Blog | Antera Riverstone",
+        "og:description": "Stories, food guides and updates from Antera Riverstone.",
+        "og:type": "website",
+        "og:url": "https://antera.com.au/blog/",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 37
+    },
+    {
+      "url": "https://antera.com.au/blog?cat=&page=1",
+      "route": "/blog?cat=&page=1",
+      "status": 200,
+      "title": "Blog | Antera Riverstone",
+      "description": "Stories, food guides and updates from Antera Riverstone.",
+      "canonical": "https://antera.com.au/blog/",
+      "robots": "noindex, follow",
+      "h1": "Our Blog",
+      "openGraph": {
+        "og:title": "Blog | Antera Riverstone",
+        "og:description": "Stories, food guides and updates from Antera Riverstone.",
+        "og:type": "website",
+        "og:url": "https://antera.com.au/blog/",
+        "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+      },
+      "twitter": {},
+      "jsonLdTypes": [
+        "Restaurant"
+      ],
+      "mediaCount": 43
+    }
+  ]
+}

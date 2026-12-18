@@ -1,0 +1,3351 @@
+{
+  "sourceUrl": "https://antera.com.au/menu",
+  "totalCategories": 24,
+  "totalItems": 137,
+  "categories": [
+    {
+      "id": "cat-veg-starters",
+      "name": "Veg Starters",
+      "description": null,
+      "itemCount": 7,
+      "items": [
+        {
+          "name": "Kabhi Mirchi Bhaji / Kabhi Cut Mirchi",
+          "description": "A vibrant vegetarian starter of Kabhi Mirchi Bhaji / Kabhi Cut Mirchi with a crisp finish and aromatic seasoning. Options: Kabhi Mirchi Bhaji $12.90 | Kabhi Cut Mirchi $12.90",
+          "fullDescriptionNote": "and aromatic seasoning. Options: Kabhi Mirchi Bhaji $12.90 | Kabhi Cut Mirchi $12.90",
+          "dataDescription": "a vibrant vegetarian starter of kabhi mirchi bhaji / kabhi cut mirchi with a crisp finish and aromatic seasoning. options: kabhi mirchi bhaji $12.90 | kabhi cut mirchi $12.90",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$12.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/mirchi_bhaji.jpg",
+          "localImage": "/assets/images/dishes/mirchi_bhaji.jpg",
+          "imageAlt": "Kabhi Mirchi Bhaji / Kabhi Cut Mirchi"
+        },
+        {
+          "name": "Veg Manchurian",
+          "description": "A vibrant vegetarian starter of Veg Manchurian with a crisp finish and aromatic seasoning.",
+          "fullDescriptionNote": null,
+          "dataDescription": "a vibrant vegetarian starter of veg manchurian with a crisp finish and aromatic seasoning.",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$16.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/veg_manchurian.jpg",
+          "localImage": "/assets/images/dishes/veg_manchurian.jpg",
+          "imageAlt": "Veg Manchurian"
+        },
+        {
+          "name": "Gobi - 65 / Chilli / Manchurian",
+          "description": "A vibrant vegetarian starter of Gobi - 65 / Chilli / Manchurian with a crisp finish and ar omatic seasoning. Options: 65 $17.90 | Chilli $17.90 | Manchurian $17.90",
+          "fullDescriptionNote": "omatic seasoning. Options: 65 $17.90 | Chilli $17.90 | Manchurian $17.90",
+          "dataDescription": "a vibrant vegetarian starter of gobi - 65 / chilli / manchurian with a crisp finish and aromatic seasoning. options: 65 $17.90 | chilli $17.90 | manchurian $17.90",
+          "isVeg": true,
+          "isSpicy": true,
+          "isBestSeller": false,
+          "badges": [
+            "VEG",
+            "🌶🌶🌶"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$17.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/gobi_65_chilli.jpg",
+          "localImage": "/assets/images/dishes/gobi_65_chilli.jpg",
+          "imageAlt": "Gobi - 65 / Chilli / Manchurian"
+        },
+        {
+          "name": "Baby Corn - Crispy / 65 / Chilli / Manchurian",
+          "description": "A vibrant vegetarian starter of Baby Corn - Crispy / 65 / Chilli / Manchurian with a crisp finish and aromatic seasoning. Options: Crispy $17.90 | 65 $17.90 | Chilli $17.90 | Manchurian $17.90",
+          "fullDescriptionNote": "finish and aromatic seasoning. Options: Crispy $17.90 | 65 $17.90 | Chilli $17.90 | Manchurian $17.90",
+          "dataDescription": "a vibrant vegetarian starter of baby corn - crispy / 65 / chilli / manchurian with a crisp finish and aromatic seasoning. options: crispy $17.90 | 65 $17.90 | chilli $17.90 | manchurian $17.90",
+          "isVeg": true,
+          "isSpicy": true,
+          "isBestSeller": false,
+          "badges": [
+            "VEG",
+            "🌶🌶🌶"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$17.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/baby_corn_65_chilli.jpg",
+          "localImage": "/assets/images/dishes/baby_corn_65_chilli.jpg",
+          "imageAlt": "Baby Corn - Crispy / 65 / Chilli / Manchurian"
+        },
+        {
+          "name": "Mushroom - Pepper Dry / Chilli",
+          "description": "A vibrant vegetarian starter of Mushroom - Pepper Dry / Chilli with a crisp finish and aro matic seasoning. Options: Pepper Dry $17.90 | Chilli $17.90",
+          "fullDescriptionNote": "matic seasoning. Options: Pepper Dry $17.90 | Chilli $17.90",
+          "dataDescription": "a vibrant vegetarian starter of mushroom - pepper dry / chilli with a crisp finish and aromatic seasoning. options: pepper dry $17.90 | chilli $17.90",
+          "isVeg": true,
+          "isSpicy": true,
+          "isBestSeller": false,
+          "badges": [
+            "VEG",
+            "🌶🌶🌶"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$17.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/mushroom_pepper_dry.jpg",
+          "localImage": "/assets/images/dishes/mushroom_pepper_dry.jpg",
+          "imageAlt": "Mushroom - Pepper Dry / Chilli"
+        },
+        {
+          "name": "Soya - 65 / Chilli",
+          "description": "A vibrant vegetarian starter of Soya - 65 / Chilli with a crisp finish and aromatic season ing. Options: 65 $17.90 | Chilli $17.90",
+          "fullDescriptionNote": "ing. Options: 65 $17.90 | Chilli $17.90",
+          "dataDescription": "a vibrant vegetarian starter of soya - 65 / chilli with a crisp finish and aromatic seasoning. options: 65 $17.90 | chilli $17.90",
+          "isVeg": true,
+          "isSpicy": true,
+          "isBestSeller": false,
+          "badges": [
+            "VEG",
+            "🌶🌶🌶"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$17.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/uploads/products/img_6a633d983b07e8.98866166.jpg",
+          "localImage": "/assets/uploads/products/img_6a633d983b07e8.98866166.jpg",
+          "imageAlt": "Soya - 65 / Chilli"
+        },
+        {
+          "name": "Paneer - 65 / Chilli / Manchurian",
+          "description": "A vibrant vegetarian starter of Paneer - 65 / Chilli / Manchurian with a crisp finish and aromatic seasoning. Options: 65 $18.90 | Chilli $18.90 | Manchurian $18.90",
+          "fullDescriptionNote": "aromatic seasoning. Options: 65 $18.90 | Chilli $18.90 | Manchurian $18.90",
+          "dataDescription": "a vibrant vegetarian starter of paneer - 65 / chilli / manchurian with a crisp finish and aromatic seasoning. options: 65 $18.90 | chilli $18.90 | manchurian $18.90",
+          "isVeg": true,
+          "isSpicy": true,
+          "isBestSeller": false,
+          "badges": [
+            "VEG",
+            "🌶🌶🌶"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$18.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/paneer_65_chilli.jpg",
+          "localImage": "/assets/images/dishes/paneer_65_chilli.jpg",
+          "imageAlt": "Paneer - 65 / Chilli / Manchurian"
+        }
+      ]
+    },
+    {
+      "id": "cat-non-veg-starters",
+      "name": "Non Veg Starters",
+      "description": null,
+      "itemCount": 7,
+      "items": [
+        {
+          "name": "Chichas Chicken Pakodi",
+          "description": "A flavourful non-vegetarian starter featuring Chichas Chicken Pakodi with bold Indian spic es.",
+          "fullDescriptionNote": "es.",
+          "dataDescription": "a flavourful non-vegetarian starter featuring chichas chicken pakodi with bold indian spices.",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$17.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/chicken_pakodi.jpg",
+          "localImage": "/assets/images/dishes/chicken_pakodi.jpg",
+          "imageAlt": "Chichas Chicken Pakodi"
+        },
+        {
+          "name": "Kattappa Chicken Lollypops (6 pcs) (Dry / Wet)",
+          "description": "Kattappa Chicken Lollipops (6 pcs) — $17.90 (Dry) / $18.90 (Wet) Juicy, bone-in chicken lollipops tossed in bold Indian spices. Choose between our crispy dry-style or tossed in a savory wet sauce.",
+          "fullDescriptionNote": "lollipops tossed in bold Indian spices. Choose between our crispy dry-style or tossed in a savory wet sauce.",
+          "dataDescription": "kattappa chicken lollipops (6 pcs) — $17.90 (dry) / $18.90 (wet)\n\njuicy, bone-in chicken lollipops tossed in bold indian spices. choose between our crispy dry-style or tossed in a savory wet sauce.",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular (Dry)",
+              "value": "$17.90"
+            },
+            {
+              "label": "Regular (Wet)",
+              "value": "$18.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/chicken_lollypop.jpg",
+          "localImage": "/assets/images/dishes/chicken_lollypop.jpg",
+          "imageAlt": "Kattappa Chicken Lollypops (6 pcs) (Dry / Wet)"
+        },
+        {
+          "name": "Chicken 65 / Chilli / Manchurian",
+          "description": "A flavourful non-vegetarian starter featuring Chicken 65 / Chilli / Manchurian with bold I ndian spices. Options: 65 $18.90 | Chilli $18.90 | Manchurian $18.90",
+          "fullDescriptionNote": "ndian spices. Options: 65 $18.90 | Chilli $18.90 | Manchurian $18.90",
+          "dataDescription": "a flavourful non-vegetarian starter featuring chicken 65 / chilli / manchurian with bold indian spices. options: 65 $18.90 | chilli $18.90 | manchurian $18.90",
+          "isVeg": false,
+          "isSpicy": true,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG",
+            "🌶🌶🌶"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$18.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/chicken_65_chilli.jpg",
+          "localImage": "/assets/images/dishes/chicken_65_chilli.jpg",
+          "imageAlt": "Chicken 65 / Chilli / Manchurian"
+        },
+        {
+          "name": "Coriander Chicken Fry",
+          "description": "A flavourful non-vegetarian starter featuring Coriander Chicken Fry with bold Indian spice s.",
+          "fullDescriptionNote": "s.",
+          "dataDescription": "a flavourful non-vegetarian starter featuring coriander chicken fry with bold indian spices.",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$18.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/coriander_chicken_fry.jpg",
+          "localImage": "/assets/images/dishes/coriander_chicken_fry.jpg",
+          "imageAlt": "Coriander Chicken Fry"
+        },
+        {
+          "name": "RRR Special Mutton Fry",
+          "description": "A flavourful non-vegetarian starter featuring RRR Special Mutton Fry with bold Indian spic es.",
+          "fullDescriptionNote": "es.",
+          "dataDescription": "a flavourful non-vegetarian starter featuring rrr special mutton fry with bold indian spices.",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$21.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/rrr_mutton_fry.jpg",
+          "localImage": "/assets/images/dishes/rrr_mutton_fry.jpg",
+          "imageAlt": "RRR Special Mutton Fry"
+        },
+        {
+          "name": "Apollo / Chilli / Amritsari Fish",
+          "description": "A flavourful non-vegetarian starter featuring Apollo / Chilli / Amritsari Fish with bold I ndian spices. Options: Apollo $19.90 | Chilli $19.90 | Amritsari $19.90",
+          "fullDescriptionNote": "ndian spices. Options: Apollo $19.90 | Chilli $19.90 | Amritsari $19.90",
+          "dataDescription": "a flavourful non-vegetarian starter featuring apollo / chilli / amritsari fish with bold indian spices. options: apollo $19.90 | chilli $19.90 | amritsari $19.90",
+          "isVeg": false,
+          "isSpicy": true,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG",
+            "🌶🌶🌶"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$19.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/gun_powder_fish_starter.jpg",
+          "localImage": "/assets/images/dishes/gun_powder_fish_starter.jpg",
+          "imageAlt": "Apollo / Chilli / Amritsari Fish"
+        },
+        {
+          "name": "Chilli / Loose Prawns",
+          "description": "A flavourful non-vegetarian starter featuring Chilli / Loose Prawns with bold Indian spice s. Options: Chilli $21.90 | Loose $21.90",
+          "fullDescriptionNote": "s. Options: Chilli $21.90 | Loose $21.90",
+          "dataDescription": "a flavourful non-vegetarian starter featuring chilli / loose prawns with bold indian spices. options: chilli $21.90 | loose $21.90",
+          "isVeg": false,
+          "isSpicy": true,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG",
+            "🌶🌶🌶"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$21.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/chilli_garlic_prawns.jpg",
+          "localImage": "/assets/images/dishes/chilli_garlic_prawns.jpg",
+          "imageAlt": "Chilli / Loose Prawns"
+        }
+      ]
+    },
+    {
+      "id": "cat-kababs-tikkas",
+      "name": "Kababs & Tikkas",
+      "description": null,
+      "itemCount": 8,
+      "items": [
+        {
+          "name": "Tandori Chicken (Full)",
+          "description": "Tandoori Chicken (Full) is a classic Indian dish featuring a whole chicken (typically spli t into 4–8 bone-in pieces) marinated twice for deep flavor and tenderness. Options: Full - 19.90",
+          "fullDescriptionNote": "t into 4–8 bone-in pieces) marinated twice for deep flavor and tenderness. Options: Full - 19.90",
+          "dataDescription": "tandoori chicken (full) is a classic indian dish featuring a whole chicken (typically split into 4–8 bone-in pieces) marinated twice for deep flavor and tenderness. options: full - 19.90",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Full",
+              "value": "$19.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/uploads/products/img_6a854728220fc0.73420666.jpg",
+          "localImage": "/assets/uploads/products/img_6a854728220fc0.73420666.jpg",
+          "imageAlt": "Tandori Chicken (Full)"
+        },
+        {
+          "name": "Malai Soya Chaap",
+          "description": "Tandoor-grilled Malai Soya Chaap finished with a smoky char and fragrant spices. Options: 2 Skewer $17.90 | 3 Skewer $26.90",
+          "fullDescriptionNote": "2 Skewer $17.90 | 3 Skewer $26.90",
+          "dataDescription": "tandoor-grilled malai soya chaap finished with a smoky char and fragrant spices. options: 2 skewer $17.90 | 3 skewer $26.90",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "2 Skewer",
+              "value": "$17.90"
+            },
+            {
+              "label": "3 Skewer",
+              "value": "$26.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/uploads/products/img_6a632dc9d9f9b8.08824620.jpg",
+          "localImage": "/assets/uploads/products/img_6a632dc9d9f9b8.08824620.jpg",
+          "imageAlt": "Malai Soya Chaap"
+        },
+        {
+          "name": "Pushpa's Paneer Tikka",
+          "description": "Tandoor-grilled Pushpa's Paneer Tikka finished with a smoky char and fragrant spices. Opti ons: 2 Skewer $17.90 | 3 Skewer $26.90",
+          "fullDescriptionNote": "ons: 2 Skewer $17.90 | 3 Skewer $26.90",
+          "dataDescription": "tandoor-grilled pushpa's paneer tikka finished with a smoky char and fragrant spices. options: 2 skewer $17.90 | 3 skewer $26.90",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "2 Skewer",
+              "value": "$17.90"
+            },
+            {
+              "label": "3 Skewer",
+              "value": "$26.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/paneer_tikka_grill.jpg",
+          "localImage": "/assets/images/dishes/paneer_tikka_grill.jpg",
+          "imageAlt": "Pushpa's Paneer Tikka"
+        },
+        {
+          "name": "Chatur's Chicken Tikka",
+          "description": "Tandoor-grilled Chatur's Chicken Tikka finished with a smoky char and fragrant spices. Opt ions: 2 Skewer $17.90 | 3 Skewer $26.90",
+          "fullDescriptionNote": "ions: 2 Skewer $17.90 | 3 Skewer $26.90",
+          "dataDescription": "tandoor-grilled chatur's chicken tikka finished with a smoky char and fragrant spices. options: 2 skewer $17.90 | 3 skewer $26.90",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "2 Skewer",
+              "value": "$17.90"
+            },
+            {
+              "label": "3 Skewer",
+              "value": "$26.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/uploads/products/img_6a633dbe2fd4c9.98516119.jpg",
+          "localImage": "/assets/uploads/products/img_6a633dbe2fd4c9.98516119.jpg",
+          "imageAlt": "Chatur's Chicken Tikka"
+        },
+        {
+          "name": "Malai Chicken Kebab",
+          "description": "Tandoor-grilled Malai Chicken Kebab finished with a smoky char and fragrant spices. Option s: 2 Skewer $18.90 | 3 Skewer $27.90",
+          "fullDescriptionNote": "s: 2 Skewer $18.90 | 3 Skewer $27.90",
+          "dataDescription": "tandoor-grilled malai chicken kebab finished with a smoky char and fragrant spices. options: 2 skewer $18.90 | 3 skewer $27.90",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "2 Skewer",
+              "value": "$18.90"
+            },
+            {
+              "label": "3 Skewer",
+              "value": "$27.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/uploads/products/img_6a632e8e2266b0.16573068.jpg",
+          "localImage": "/assets/uploads/products/img_6a632e8e2266b0.16573068.jpg",
+          "imageAlt": "Malai Chicken Kebab"
+        },
+        {
+          "name": "Spicy Antera Signature Kebab",
+          "description": "Tandoor-grilled Spicy Antera Signature Kebab finished with a smoky char and fragrant spice s. Options: 2 Skewer $18.90 | 3 Skewer $27.90",
+          "fullDescriptionNote": "s. Options: 2 Skewer $18.90 | 3 Skewer $27.90",
+          "dataDescription": "tandoor-grilled spicy antera signature kebab finished with a smoky char and fragrant spices. options: 2 skewer $18.90 | 3 skewer $27.90",
+          "isVeg": true,
+          "isSpicy": true,
+          "isBestSeller": false,
+          "badges": [
+            "VEG",
+            "🌶🌶🌶"
+          ],
+          "prices": [
+            {
+              "label": "2 Skewer",
+              "value": "$18.90"
+            },
+            {
+              "label": "3 Skewer",
+              "value": "$27.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/uploads/products/img_6a632f94119509.06099388.jpg",
+          "localImage": "/assets/uploads/products/img_6a632f94119509.06099388.jpg",
+          "imageAlt": "Spicy Antera Signature Kebab"
+        },
+        {
+          "name": "Mutton Seekh Kebab",
+          "description": "Tandoor-grilled Mutton Seekh Kebab finished with a smoky char and fragrant spices. Options : 2 Skewer $19.90 | 3 Skewer $28.90",
+          "fullDescriptionNote": ": 2 Skewer $19.90 | 3 Skewer $28.90",
+          "dataDescription": "tandoor-grilled mutton seekh kebab finished with a smoky char and fragrant spices. options: 2 skewer $19.90 | 3 skewer $28.90",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "2 Skewer",
+              "value": "$19.90"
+            },
+            {
+              "label": "3 Skewer",
+              "value": "$28.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/grilled_mutton_seekh.jpg",
+          "localImage": "/assets/images/dishes/grilled_mutton_seekh.jpg",
+          "imageAlt": "Mutton Seekh Kebab"
+        },
+        {
+          "name": "Badshah Ka Tandoori Chicken",
+          "description": "Tandoor-grilled Badshah Ka Tandoori Chicken finished with a smoky char and fragrant spices . Options: 2 Skewer $16.90 | 3 Skewer $22.90",
+          "fullDescriptionNote": ". Options: 2 Skewer $16.90 | 3 Skewer $22.90",
+          "dataDescription": "tandoor-grilled badshah ka tandoori chicken finished with a smoky char and fragrant spices. options: 2 skewer $16.90 | 3 skewer $22.90",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "2 Skewer",
+              "value": "$16.90"
+            },
+            {
+              "label": "3 Skewer",
+              "value": "$22.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/tandoori_chicken.jpg",
+          "localImage": "/assets/images/dishes/tandoori_chicken.jpg",
+          "imageAlt": "Badshah Ka Tandoori Chicken"
+        }
+      ]
+    },
+    {
+      "id": "cat-soups",
+      "name": "Soups",
+      "description": null,
+      "itemCount": 3,
+      "items": [
+        {
+          "name": "Veg - Manchow / Hot & Sour / Sweet Corn",
+          "description": "A comforting bowl of Veg - Manchow / Hot & Sour / Sweet Corn prepared with warming spices and rich Indian flavours. Options: Manchow - Single $9.90 | Hot & Sour - Single $9.90 | Sweet Corn - Single $9.90 | Manchow - Half $14.90 | Hot & Sour - Half $14.90 | Sweet Corn - Half $14.90",
+          "fullDescriptionNote": "and rich Indian flavours. Options: Manchow - Single $9.90 | Hot & Sour - Single $9.90 | Sweet Corn - Single $9.90 | Manchow - Half $14.90 | Hot & Sour - Half $14.90 | Sweet Corn - Half $14.90",
+          "dataDescription": "a comforting bowl of veg - manchow / hot & sour / sweet corn prepared with warming spices and rich indian flavours. options: manchow - single $9.90 | hot & sour - single $9.90 | sweet corn - single $9.90 | manchow - half $14.90 | hot & sour - half $14.90 | sweet corn - half $14.90",
+          "isVeg": true,
+          "isSpicy": true,
+          "isBestSeller": false,
+          "badges": [
+            "VEG",
+            "🌶🌶🌶"
+          ],
+          "prices": [
+            {
+              "label": "Single",
+              "value": "$9.90"
+            },
+            {
+              "label": "Half",
+              "value": "$14.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/manchow_soup_new.jpg",
+          "localImage": "/assets/images/dishes/manchow_soup_new.jpg",
+          "imageAlt": "Veg - Manchow / Hot & Sour / Sweet Corn"
+        },
+        {
+          "name": "Chicken - Manchow / Hot & Sour / Sweet Corn",
+          "description": "A comforting bowl of Chicken - Manchow / Hot & Sour / Sweet Corn prepared with warming spi ces and rich Indian flavours. Options: Manchow - Single $9.90 | Hot & Sour - Single $9.90 | Sweet Corn - Single $9.90 | Manchow - Half $14.90 | Hot & Sour - Half $14.90 | Sweet Corn - Half $14.90",
+          "fullDescriptionNote": "ces and rich Indian flavours. Options: Manchow - Single $9.90 | Hot & Sour - Single $9.90 | Sweet Corn - Single $9.90 | Manchow - Half $14.90 | Hot & Sour - Half $14.90 | Sweet Corn - Half $14.90",
+          "dataDescription": "a comforting bowl of chicken - manchow / hot & sour / sweet corn prepared with warming spices and rich indian flavours. options: manchow - single $9.90 | hot & sour - single $9.90 | sweet corn - single $9.90 | manchow - half $14.90 | hot & sour - half $14.90 | sweet corn - half $14.90",
+          "isVeg": false,
+          "isSpicy": true,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG",
+            "🌶🌶🌶"
+          ],
+          "prices": [
+            {
+              "label": "Single",
+              "value": "$9.90"
+            },
+            {
+              "label": "Half",
+              "value": "$14.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/chicken_manchow_soup.jpg",
+          "localImage": "/assets/images/dishes/chicken_manchow_soup.jpg",
+          "imageAlt": "Chicken - Manchow / Hot & Sour / Sweet Corn"
+        },
+        {
+          "name": "Mutton Paya Soup",
+          "description": "A comforting bowl of Mutton Paya Soup prepared with warming spices and rich Indian flavour s. Options: Single $12.90 | Half $18.90",
+          "fullDescriptionNote": "s. Options: Single $12.90 | Half $18.90",
+          "dataDescription": "a comforting bowl of mutton paya soup prepared with warming spices and rich indian flavours. options: single $12.90 | half $18.90",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Single",
+              "value": "$12.90"
+            },
+            {
+              "label": "Half",
+              "value": "$18.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/mutton_marag.jpg",
+          "localImage": "/assets/images/dishes/mutton_marag.jpg",
+          "imageAlt": "Mutton Paya Soup"
+        }
+      ]
+    },
+    {
+      "id": "cat-indo-chinese-mains-veg",
+      "name": "Indo Chinese Mains - Veg",
+      "description": null,
+      "itemCount": 2,
+      "items": [
+        {
+          "name": "Fried Rice / Noodles (Veg / Paneer)",
+          "description": "An Indo-Chinese favourite of Fried Rice / Noodles (Veg / Paneer) tossed with aromatic sauc es and wok-style seasoning. Options: Veg Fried Rice $15.90 | Veg Noodles $15.90 | Paneer Fried Rice $17.90 | Paneer Noodles $17.90",
+          "fullDescriptionNote": "es and wok-style seasoning. Options: Veg Fried Rice $15.90 | Veg Noodles $15.90 | Paneer Fried Rice $17.90 | Paneer Noodles $17.90",
+          "dataDescription": "an indo-chinese favourite of fried rice / noodles (veg / paneer) tossed with aromatic sauces and wok-style seasoning. options: veg fried rice $15.90 | veg noodles $15.90 | paneer fried rice $17.90 | paneer noodles $17.90",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$15.90 / $17.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/plain_fried_rice_noodles.jpg",
+          "localImage": "/assets/images/dishes/plain_fried_rice_noodles.jpg",
+          "imageAlt": "Fried Rice / Noodles (Veg / Paneer)"
+        },
+        {
+          "name": "Schezwan Fried Rice / Noodles (Veg / Paneer)",
+          "description": "An Indo-Chinese favourite of Schezwan Fried Rice / Noodles (Veg / Paneer) tossed with arom atic sauces and wok-style seasoning. Options: Veg Schezwan Fried Rice $16.90 | Veg Schezwan Noodles $16.90 | Paneer Schezwan Fried Rice $18.90 | Paneer Schezwan Noodles $18.90",
+          "fullDescriptionNote": "atic sauces and wok-style seasoning. Options: Veg Schezwan Fried Rice $16.90 | Veg Schezwan Noodles $16.90 | Paneer Schezwan Fried Rice $18.90 | Paneer Schezwan Noodles $18.90",
+          "dataDescription": "an indo-chinese favourite of schezwan fried rice / noodles (veg / paneer) tossed with aromatic sauces and wok-style seasoning. options: veg schezwan fried rice $16.90 | veg schezwan noodles $16.90 | paneer schezwan fried rice $18.90 | paneer schezwan noodles $18.90",
+          "isVeg": true,
+          "isSpicy": true,
+          "isBestSeller": false,
+          "badges": [
+            "VEG",
+            "🌶🌶🌶"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$16.90 / $18.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/schezwan_rice_noodles.jpg",
+          "localImage": "/assets/images/dishes/schezwan_rice_noodles.jpg",
+          "imageAlt": "Schezwan Fried Rice / Noodles (Veg / Paneer)"
+        }
+      ]
+    },
+    {
+      "id": "cat-indo-chinese-mains-non-veg",
+      "name": "Indo Chinese Mains - Non Veg",
+      "description": null,
+      "itemCount": 2,
+      "items": [
+        {
+          "name": "Fried Rice / Noodles (Egg / Chicken)",
+          "description": "An Indo-Chinese favourite of Fried Rice / Noodles (Egg / Chicken) tossed with aromatic sau ces and wok-style seasoning. Options: Egg Fried Rice $18.90 | Egg Noodles $18.90 | Chicken Fried Rice $19.90 | Chicken Noodles $19.90",
+          "fullDescriptionNote": "ces and wok-style seasoning. Options: Egg Fried Rice $18.90 | Egg Noodles $18.90 | Chicken Fried Rice $19.90 | Chicken Noodles $19.90",
+          "dataDescription": "an indo-chinese favourite of fried rice / noodles (egg / chicken) tossed with aromatic sauces and wok-style seasoning. options: egg fried rice $18.90 | egg noodles $18.90 | chicken fried rice $19.90 | chicken noodles $19.90",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$18.90 / $19.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/uploads/products/img_6a633eb337f850.98828133.jpg",
+          "localImage": "/assets/uploads/products/img_6a633eb337f850.98828133.jpg",
+          "imageAlt": "Fried Rice / Noodles (Egg / Chicken)"
+        },
+        {
+          "name": "Schezwan Fried Rice / Noodles (Egg / Chicken)",
+          "description": "An Indo-Chinese favourite of Schezwan Fried Rice / Noodles (Egg / Chicken) tossed with aro matic sauces and wok-style seasoning. Options: Egg Schezwan Fried Rice $18.90 | Egg Schezwan Noodles $18.90 | Chicken Schezwan Fried Rice $19.90 | Chicken Schezwan Noodles $19.90",
+          "fullDescriptionNote": "matic sauces and wok-style seasoning. Options: Egg Schezwan Fried Rice $18.90 | Egg Schezwan Noodles $18.90 | Chicken Schezwan Fried Rice $19.90 | Chicken Schezwan Noodles $19.90",
+          "dataDescription": "an indo-chinese favourite of schezwan fried rice / noodles (egg / chicken) tossed with aromatic sauces and wok-style seasoning. options: egg schezwan fried rice $18.90 | egg schezwan noodles $18.90 | chicken schezwan fried rice $19.90 | chicken schezwan noodles $19.90",
+          "isVeg": false,
+          "isSpicy": true,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG",
+            "🌶🌶🌶"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$18.90 / $19.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/uploads/products/img_6a633ed5ec0742.97194934.jpg",
+          "localImage": "/assets/uploads/products/img_6a633ed5ec0742.97194934.jpg",
+          "imageAlt": "Schezwan Fried Rice / Noodles (Egg / Chicken)"
+        }
+      ]
+    },
+    {
+      "id": "cat-dosa-lunch-only",
+      "name": "Dosa (Lunch Only)",
+      "description": null,
+      "itemCount": 4,
+      "items": [
+        {
+          "name": "Dosa - Plain / Ghee",
+          "description": "Freshly prepared South Indian Dosa - Plain / Ghee with a delicate crisp edge and tradition al flavour. Options: Plain $12.90 | Ghee $13.90",
+          "fullDescriptionNote": "al flavour. Options: Plain $12.90 | Ghee $13.90",
+          "dataDescription": "freshly prepared south indian dosa - plain / ghee with a delicate crisp edge and traditional flavour. options: plain $12.90 | ghee $13.90",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$12.90 / $13.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/uploads/products/img_6a6337c6cdc3f2.09269992.jpg",
+          "localImage": "/assets/uploads/products/img_6a6337c6cdc3f2.09269992.jpg",
+          "imageAlt": "Dosa - Plain / Ghee"
+        },
+        {
+          "name": "Dosa - Onion / Masala",
+          "description": "Freshly prepared South Indian Dosa - Onion / Masala with a delicate crisp edge and traditi onal flavour. Options: Onion $14.90 | Masala $15.90",
+          "fullDescriptionNote": "onal flavour. Options: Onion $14.90 | Masala $15.90",
+          "dataDescription": "freshly prepared south indian dosa - onion / masala with a delicate crisp edge and traditional flavour. options: onion $14.90 | masala $15.90",
+          "isVeg": true,
+          "isSpicy": true,
+          "isBestSeller": false,
+          "badges": [
+            "VEG",
+            "🌶🌶🌶"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$14.90 / $15.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/dosa_masala_onion.jpg",
+          "localImage": "/assets/images/dishes/dosa_masala_onion.jpg",
+          "imageAlt": "Dosa - Onion / Masala"
+        },
+        {
+          "name": "Rava Dosa - Plain",
+          "description": "Freshly prepared South Indian Rava Dosa - Plain with a delicate crisp edge and traditional flavour.",
+          "fullDescriptionNote": "flavour.",
+          "dataDescription": "freshly prepared south indian rava dosa - plain with a delicate crisp edge and traditional flavour.",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$13.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/rava_dosa_plain.jpg",
+          "localImage": "/assets/images/dishes/rava_dosa_plain.jpg",
+          "imageAlt": "Rava Dosa - Plain"
+        },
+        {
+          "name": "Rava Dosa - Onion / Masala",
+          "description": "Freshly prepared South Indian Rava Dosa - Onion / Masala with a delicate crisp edge and tr aditional flavour. Options: Onion $14.90 | Masala $14.90",
+          "fullDescriptionNote": "aditional flavour. Options: Onion $14.90 | Masala $14.90",
+          "dataDescription": "freshly prepared south indian rava dosa - onion / masala with a delicate crisp edge and traditional flavour. options: onion $14.90 | masala $14.90",
+          "isVeg": true,
+          "isSpicy": true,
+          "isBestSeller": false,
+          "badges": [
+            "VEG",
+            "🌶🌶🌶"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$14.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/rava_dosa_onion_masala.jpg",
+          "localImage": "/assets/images/dishes/rava_dosa_onion_masala.jpg",
+          "imageAlt": "Rava Dosa - Onion / Masala"
+        }
+      ]
+    },
+    {
+      "id": "cat-kids-menu",
+      "name": "Kids Menu",
+      "description": null,
+      "itemCount": 4,
+      "items": [
+        {
+          "name": "French Fries",
+          "description": "A family-friendly serving of French Fries made for younger guests.",
+          "fullDescriptionNote": null,
+          "dataDescription": "a family-friendly serving of french fries made for younger guests.",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$9.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/french_fries.jpg",
+          "localImage": "/assets/images/dishes/french_fries.jpg",
+          "imageAlt": "French Fries"
+        },
+        {
+          "name": "Chicken Nuggets",
+          "description": "A family-friendly serving of Chicken Nuggets made for younger guests.",
+          "fullDescriptionNote": null,
+          "dataDescription": "a family-friendly serving of chicken nuggets made for younger guests.",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$9.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/chicken_nuggets.jpg",
+          "localImage": "/assets/images/dishes/chicken_nuggets.jpg",
+          "imageAlt": "Chicken Nuggets"
+        },
+        {
+          "name": "Fish Fingers",
+          "description": "A family-friendly serving of Fish Fingers made for younger guests.",
+          "fullDescriptionNote": null,
+          "dataDescription": "a family-friendly serving of fish fingers made for younger guests.",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$12.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/fish_fingers.jpg",
+          "localImage": "/assets/images/dishes/fish_fingers.jpg",
+          "imageAlt": "Fish Fingers"
+        },
+        {
+          "name": "Butter Paneer / Chicken with Plain Rice",
+          "description": "A family-friendly serving of Butter Paneer / Chicken with Plain Rice made for younger gues ts. Options: Butter Paneer with Plain Rice $14.90 | Chicken with Plain Rice $14.90",
+          "fullDescriptionNote": "ts. Options: Butter Paneer with Plain Rice $14.90 | Chicken with Plain Rice $14.90",
+          "dataDescription": "a family-friendly serving of butter paneer / chicken with plain rice made for younger guests. options: butter paneer with plain rice $14.90 | chicken with plain rice $14.90",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$14.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/uploads/products/img_6a6330e88485e4.34178460.jpg",
+          "localImage": "/assets/uploads/products/img_6a6330e88485e4.34178460.jpg",
+          "imageAlt": "Butter Paneer / Chicken with Plain Rice"
+        }
+      ]
+    },
+    {
+      "id": "cat-veg-curries",
+      "name": "Veg Curries",
+      "description": null,
+      "itemCount": 10,
+      "items": [
+        {
+          "name": "Dana Dan Dal Tadka",
+          "description": "A hearty vegetarian curry of Dana Dan Dal Tadka simmered with fragrant Indian spices.",
+          "fullDescriptionNote": null,
+          "dataDescription": "a hearty vegetarian curry of dana dan dal tadka simmered with fragrant indian spices.",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$16.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/dal_of_the_day.jpg",
+          "localImage": "/assets/images/dishes/dal_of_the_day.jpg",
+          "imageAlt": "Dana Dan Dal Tadka"
+        },
+        {
+          "name": "Gundamma Guthi Vankaya - Brinjal",
+          "description": "A hearty vegetarian curry of Gundamma Guthi Vankaya - Brinjal simmered with fragrant India n spices.",
+          "fullDescriptionNote": "n spices.",
+          "dataDescription": "a hearty vegetarian curry of gundamma guthi vankaya - brinjal simmered with fragrant indian spices.",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$18.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/baghara_masala_baingan.jpg",
+          "localImage": "/assets/images/dishes/baghara_masala_baingan.jpg",
+          "imageAlt": "Gundamma Guthi Vankaya - Brinjal"
+        },
+        {
+          "name": "Mumtaz Mushroom Masala",
+          "description": "A hearty vegetarian curry of Mumtaz Mushroom Masala simmered with fragrant Indian spices.",
+          "fullDescriptionNote": null,
+          "dataDescription": "a hearty vegetarian curry of mumtaz mushroom masala simmered with fragrant indian spices.",
+          "isVeg": true,
+          "isSpicy": true,
+          "isBestSeller": false,
+          "badges": [
+            "VEG",
+            "🌶🌶🌶"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$18.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/mushroom_pepper.jpg",
+          "localImage": "/assets/images/dishes/mushroom_pepper.jpg",
+          "imageAlt": "Mumtaz Mushroom Masala"
+        },
+        {
+          "name": "Soya Chaap Masala",
+          "description": "A hearty vegetarian curry of Soya Chaap Masala simmered with fragrant Indian spices.",
+          "fullDescriptionNote": null,
+          "dataDescription": "a hearty vegetarian curry of soya chaap masala simmered with fragrant indian spices.",
+          "isVeg": true,
+          "isSpicy": true,
+          "isBestSeller": false,
+          "badges": [
+            "VEG",
+            "🌶🌶🌶"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$18.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/uploads/products/img_6a6338e8a09499.33251728.jpg",
+          "localImage": "/assets/uploads/products/img_6a6338e8a09499.33251728.jpg",
+          "imageAlt": "Soya Chaap Masala"
+        },
+        {
+          "name": "Melting Butter Paneer",
+          "description": "A hearty vegetarian curry of Melting Butter Paneer simmered with fragrant Indian spices.",
+          "fullDescriptionNote": null,
+          "dataDescription": "a hearty vegetarian curry of melting butter paneer simmered with fragrant indian spices.",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Half Bucket",
+              "value": "$16.90"
+            },
+            {
+              "label": "Full Bucket",
+              "value": "$22.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/paneer_masala.jpg",
+          "localImage": "/assets/images/dishes/paneer_masala.jpg",
+          "imageAlt": "Melting Butter Paneer"
+        },
+        {
+          "name": "Pyaari Palak Paneer / Mushroom",
+          "description": "A hearty vegetarian curry of Pyaari Palak Paneer / Mushroom simmered with fragrant Indian spices. Options: Paneer $19.90 | Mushroom $19.90",
+          "fullDescriptionNote": "spices. Options: Paneer $19.90 | Mushroom $19.90",
+          "dataDescription": "a hearty vegetarian curry of pyaari palak paneer / mushroom simmered with fragrant indian spices. options: paneer $19.90 | mushroom $19.90",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$19.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/palak_paneer.jpg",
+          "localImage": "/assets/images/dishes/palak_paneer.jpg",
+          "imageAlt": "Pyaari Palak Paneer / Mushroom"
+        },
+        {
+          "name": "Methi Malai Paneer",
+          "description": "A hearty vegetarian curry of Methi Malai Paneer simmered with fragrant Indian spices.",
+          "fullDescriptionNote": null,
+          "dataDescription": "a hearty vegetarian curry of methi malai paneer simmered with fragrant indian spices.",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$19.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/methi_malai_chaman_new.jpg",
+          "localImage": "/assets/images/dishes/methi_malai_chaman_new.jpg",
+          "imageAlt": "Methi Malai Paneer"
+        },
+        {
+          "name": "Kadai Paneer / Veg",
+          "description": "A hearty vegetarian curry of Kadai Paneer / Veg simmered with fragrant Indian spices. Opti ons: Paneer $19.90 | Veg $19.90",
+          "fullDescriptionNote": "ons: Paneer $19.90 | Veg $19.90",
+          "dataDescription": "a hearty vegetarian curry of kadai paneer / veg simmered with fragrant indian spices. options: paneer $19.90 | veg $19.90",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$19.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/uploads/products/img_6a63389a1620d7.09146900.jpg",
+          "localImage": "/assets/uploads/products/img_6a63389a1620d7.09146900.jpg",
+          "imageAlt": "Kadai Paneer / Veg"
+        },
+        {
+          "name": "Kaju Paneer Matar",
+          "description": "A hearty vegetarian curry of Kaju Paneer Matar simmered with fragrant Indian spices.",
+          "fullDescriptionNote": null,
+          "dataDescription": "a hearty vegetarian curry of kaju paneer matar simmered with fragrant indian spices.",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$19.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/kaju_paneer_matar.jpg",
+          "localImage": "/assets/images/dishes/kaju_paneer_matar.jpg",
+          "imageAlt": "Kaju Paneer Matar"
+        },
+        {
+          "name": "Dadi Ka Dal Makhani",
+          "description": "A hearty vegetarian curry of Dadi Ka Dal Makhani simmered with fragrant Indian spices.",
+          "fullDescriptionNote": null,
+          "dataDescription": "a hearty vegetarian curry of dadi ka dal makhani simmered with fragrant indian spices.",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$19.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/uploads/products/img_6a63394e466b98.75932444.jpg",
+          "localImage": "/assets/uploads/products/img_6a63394e466b98.75932444.jpg",
+          "imageAlt": "Dadi Ka Dal Makhani"
+        }
+      ]
+    },
+    {
+      "id": "cat-non-veg-curries",
+      "name": "Non Veg Curries",
+      "description": null,
+      "itemCount": 16,
+      "items": [
+        {
+          "name": "Guntur Chicken Curry",
+          "description": "A rich Indian curry featuring Guntur Chicken Curry cooked with layered spices and a balanc ed finish.",
+          "fullDescriptionNote": "ed finish.",
+          "dataDescription": "a rich indian curry featuring guntur chicken curry cooked with layered spices and a balanced finish.",
+          "isVeg": false,
+          "isSpicy": true,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG",
+            "🌶🌶🌶"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$21.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/guntur_karam_kodi.jpg",
+          "localImage": "/assets/images/dishes/guntur_karam_kodi.jpg",
+          "imageAlt": "Guntur Chicken Curry"
+        },
+        {
+          "name": "Shadi ka Lal Chicken",
+          "description": "A rich Indian curry featuring Shadi ka Lal Chicken cooked with layered spices and a balanc ed finish.",
+          "fullDescriptionNote": "ed finish.",
+          "dataDescription": "a rich indian curry featuring shadi ka lal chicken cooked with layered spices and a balanced finish.",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$21.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/uploads/products/img_6a6339f1e27843.50625999.jpg",
+          "localImage": "/assets/uploads/products/img_6a6339f1e27843.50625999.jpg",
+          "imageAlt": "Shadi ka Lal Chicken"
+        },
+        {
+          "name": "Bade Miya Butter Chicken (Indian Style Spicy)",
+          "description": "A rich Indian curry featuring Bade Miya Butter Chicken (Indian Style Spicy) cooked with la yered spices and a balanced finish.",
+          "fullDescriptionNote": "yered spices and a balanced finish.",
+          "dataDescription": "a rich indian curry featuring bade miya butter chicken (indian style spicy) cooked with layered spices and a balanced finish.",
+          "isVeg": false,
+          "isSpicy": true,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG",
+            "🌶🌶🌶"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$21.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/uploads/products/img_6a633bb4e25383.07162815.jpg",
+          "localImage": "/assets/uploads/products/img_6a633bb4e25383.07162815.jpg",
+          "imageAlt": "Bade Miya Butter Chicken (Indian Style Spicy)"
+        },
+        {
+          "name": "Methi Chicken",
+          "description": "A rich Indian curry featuring Methi Chicken cooked with layered spices and a balanced fini sh.",
+          "fullDescriptionNote": "sh.",
+          "dataDescription": "a rich indian curry featuring methi chicken cooked with layered spices and a balanced finish.",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$21.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/uploads/products/img_6a633a88ea2c81.71002775.jpg",
+          "localImage": "/assets/uploads/products/img_6a633a88ea2c81.71002775.jpg",
+          "imageAlt": "Methi Chicken"
+        },
+        {
+          "name": "Golconda Mutton Curry",
+          "description": "A rich Indian curry featuring Golconda Mutton Curry cooked with layered spices and a balan ced finish.",
+          "fullDescriptionNote": "ced finish.",
+          "dataDescription": "a rich indian curry featuring golconda mutton curry cooked with layered spices and a balanced finish.",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$21.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/golconda_mutton_curry.jpg",
+          "localImage": "/assets/images/dishes/golconda_mutton_curry.jpg",
+          "imageAlt": "Golconda Mutton Curry"
+        },
+        {
+          "name": "Kadai Chicken / Goat",
+          "description": "A rich Indian curry featuring Kadai Chicken / Goat cooked with layered spices and a balanc ed finish. Options: Kadai Chicken / Goat : $21.90 / $22.90",
+          "fullDescriptionNote": "ed finish. Options: Kadai Chicken / Goat : $21.90 / $22.90",
+          "dataDescription": "a rich indian curry featuring kadai chicken / goat cooked with layered spices and a balanced finish. options: kadai chicken / goat : $21.90 / $22.90",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Chicken",
+              "value": "$21.90"
+            },
+            {
+              "label": "Goat",
+              "value": "$22.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/mutton_curry.jpg",
+          "localImage": "/assets/images/dishes/mutton_curry.jpg",
+          "imageAlt": "Kadai Chicken / Goat"
+        },
+        {
+          "name": "Matar Keema Masala",
+          "description": "A rich Indian curry featuring Matar Keema Masala cooked with layered spices and a balanced finish.",
+          "fullDescriptionNote": "finish.",
+          "dataDescription": "a rich indian curry featuring matar keema masala cooked with layered spices and a balanced finish.",
+          "isVeg": true,
+          "isSpicy": true,
+          "isBestSeller": false,
+          "badges": [
+            "VEG",
+            "🌶🌶🌶"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$21.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/uploads/products/img_6a633a9b3b7475.08679456.jpg",
+          "localImage": "/assets/uploads/products/img_6a633a9b3b7475.08679456.jpg",
+          "imageAlt": "Matar Keema Masala"
+        },
+        {
+          "name": "Butter Chicken (Mild)",
+          "description": "A rich Indian curry featuring Butter Chicken (Mild) cooked with layered spices and a balan ced finish.",
+          "fullDescriptionNote": "ced finish.",
+          "dataDescription": "a rich indian curry featuring butter chicken (mild) cooked with layered spices and a balanced finish.",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$21.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/uploads/products/img_6a6344a80fc879.43445732.jpg",
+          "localImage": "/assets/uploads/products/img_6a6344a80fc879.43445732.jpg",
+          "imageAlt": "Butter Chicken (Mild)"
+        },
+        {
+          "name": "Chicken Tikka Masala (Medium)",
+          "description": "A rich Indian curry featuring Chicken Tikka Masala (Medium) cooked with layered spices and a balanced finish.",
+          "fullDescriptionNote": "a balanced finish.",
+          "dataDescription": "a rich indian curry featuring chicken tikka masala (medium) cooked with layered spices and a balanced finish.",
+          "isVeg": false,
+          "isSpicy": true,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG",
+            "🌶🌶🌶"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$21.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/uploads/products/img_6a633c427f9eb8.70537184.jpg",
+          "localImage": "/assets/uploads/products/img_6a633c427f9eb8.70537184.jpg",
+          "imageAlt": "Chicken Tikka Masala (Medium)"
+        },
+        {
+          "name": "Korma (Mild) - Veg / Chicken / Goat",
+          "description": "A rich Indian curry featuring Korma (Mild) - Veg / Chicken / Goat cooked with layered spic es and a balanced finish. Options: Veg $16.90 | Chicken $19.90 | Goat $21.90",
+          "fullDescriptionNote": "es and a balanced finish. Options: Veg $16.90 | Chicken $19.90 | Goat $21.90",
+          "dataDescription": "a rich indian curry featuring korma (mild) - veg / chicken / goat cooked with layered spices and a balanced finish. options: veg $16.90 | chicken $19.90 | goat $21.90",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Veg",
+              "value": "$16.90"
+            },
+            {
+              "label": "Chicken",
+              "value": "$19.90"
+            },
+            {
+              "label": "Goat",
+              "value": "$21.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/nawabi_mutton_korma.jpg",
+          "localImage": "/assets/images/dishes/nawabi_mutton_korma.jpg",
+          "imageAlt": "Korma (Mild) - Veg / Chicken / Goat"
+        },
+        {
+          "name": "Madras (Medium) - Chicken / Goat",
+          "description": "A rich Indian curry featuring Madras (Medium) - Chicken / Goat cooked with layered spices and a balanced finish. Options: Chicken $19.90 | Goat $21.90",
+          "fullDescriptionNote": "and a balanced finish. Options: Chicken $19.90 | Goat $21.90",
+          "dataDescription": "a rich indian curry featuring madras (medium) - chicken / goat cooked with layered spices and a balanced finish. options: chicken $19.90 | goat $21.90",
+          "isVeg": false,
+          "isSpicy": true,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG",
+            "🌶🌶🌶"
+          ],
+          "prices": [
+            {
+              "label": "Chicken",
+              "value": "$19.90"
+            },
+            {
+              "label": "Goat",
+              "value": "$21.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/guntur_chicken.jpg",
+          "localImage": "/assets/images/dishes/guntur_chicken.jpg",
+          "imageAlt": "Madras (Medium) - Chicken /  Goat"
+        },
+        {
+          "name": "Vindaloo (Hot) - Chicken / Goat",
+          "description": "A rich Indian curry featuring Vindaloo (Hot) - Chicken / Lamb / Goat cooked with layered s pices and a balanced finish. Options: Chicken $19.90 | Goat $21.90",
+          "fullDescriptionNote": "pices and a balanced finish. Options: Chicken $19.90 | Goat $21.90",
+          "dataDescription": "a rich indian curry featuring vindaloo (hot) - chicken / lamb / goat cooked with layered spices and a balanced finish. options: chicken $19.90 | goat $21.90",
+          "isVeg": false,
+          "isSpicy": true,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG",
+            "🌶🌶🌶"
+          ],
+          "prices": [
+            {
+              "label": "Chicken",
+              "value": "$19.90"
+            },
+            {
+              "label": "Goat",
+              "value": "$21.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/vindaloo.jpg",
+          "localImage": "/assets/images/dishes/vindaloo.jpg",
+          "imageAlt": "Vindaloo (Hot) - Chicken / Goat"
+        },
+        {
+          "name": "Saagwala - Chicken / Goat",
+          "description": "A rich Indian curry featuring Saagwala - Chicken / Goat cooked with layered spices and a b alanced finish. Options: Chicken $19.90 | Goat $21.90",
+          "fullDescriptionNote": "alanced finish. Options: Chicken $19.90 | Goat $21.90",
+          "dataDescription": "a rich indian curry featuring saagwala - chicken / goat cooked with layered spices and a balanced finish. options: chicken $19.90 | goat $21.90",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Chicken",
+              "value": "$19.90"
+            },
+            {
+              "label": "Goat",
+              "value": "$21.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/uploads/products/img_6a633fd0bc70d5.72861689.jpg",
+          "localImage": "/assets/uploads/products/img_6a633fd0bc70d5.72861689.jpg",
+          "imageAlt": "Saagwala - Chicken  / Goat"
+        },
+        {
+          "name": "Nellore Fish Curry",
+          "description": "A rich Indian curry featuring Nellore Fish Curry cooked with layered spices and a balanced finish.",
+          "fullDescriptionNote": "finish.",
+          "dataDescription": "a rich indian curry featuring nellore fish curry cooked with layered spices and a balanced finish.",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$21.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/fish_curry.jpg",
+          "localImage": "/assets/images/dishes/fish_curry.jpg",
+          "imageAlt": "Nellore Fish Curry"
+        },
+        {
+          "name": "Malabar Prawns Curry",
+          "description": "A rich Indian curry featuring Malabar Prawns Curry cooked with layered spices and a balanc ed finish.",
+          "fullDescriptionNote": "ed finish.",
+          "dataDescription": "a rich indian curry featuring malabar prawns curry cooked with layered spices and a balanced finish.",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$22.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/malabar_prawns_curry.jpg",
+          "localImage": "/assets/images/dishes/malabar_prawns_curry.jpg",
+          "imageAlt": "Malabar Prawns Curry"
+        },
+        {
+          "name": "Natu Natu Nalli Mutton (Goat Shanks)",
+          "description": "A rich Indian curry featuring Natu Natu Nalli Mutton (Goat Shanks) cooked with layered spi ces and a balanced finish.",
+          "fullDescriptionNote": "ces and a balanced finish.",
+          "dataDescription": "a rich indian curry featuring natu natu nalli mutton (goat shanks) cooked with layered spices and a balanced finish.",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$23.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/mutton_ghee_roast.jpg",
+          "localImage": "/assets/images/dishes/mutton_ghee_roast.jpg",
+          "imageAlt": "Natu Natu Nalli Mutton (Goat Shanks)"
+        }
+      ]
+    },
+    {
+      "id": "cat-weekday-lunch-thali",
+      "name": "Weekday Lunch Thali",
+      "description": null,
+      "itemCount": 2,
+      "items": [
+        {
+          "name": "Veg Feast (Veg Fry + Veg Curry + Common Items)",
+          "description": "A complete weekday lunch thali featuring Veg Feast (Veg Fry + Veg Curry + Common Items) an d comforting Indian accompaniments. Common Items include Biryani Rice, White Rice, Dal, Roti, Sambar, Chutney, and Raita for a wholesome, satisfying meal.",
+          "fullDescriptionNote": "d comforting Indian accompaniments. Common Items include Biryani Rice, White Rice, Dal, Roti, Sambar, Chutney, and Raita for a wholesome, satisfying meal.",
+          "dataDescription": "a complete weekday lunch thali featuring veg feast (veg fry + veg curry + common items) and comforting indian accompaniments. common items include biryani rice, white rice, dal, roti, sambar, chutney, and raita for a wholesome, satisfying meal.",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$17.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/uploads/products/img_6a63434091d689.65221478.jpg",
+          "localImage": "/assets/uploads/products/img_6a63434091d689.65221478.jpg",
+          "imageAlt": "Veg Feast (Veg Fry + Veg Curry + Common Items)"
+        },
+        {
+          "name": "Chicken & Mutton Feast (Chicken + Mutton + Common Items)",
+          "description": "A complete weekday lunch thali featuring Chicken & Mutton Feast (Chicken + Mutton + Comman Items) and comforting Indian accompaniments. Comman Items include Biryani Rice, White Rice, Dal, Roti, Sambar, Chutney, and Raita for a wholesome, satisfying meal.",
+          "fullDescriptionNote": "Items) and comforting Indian accompaniments. Comman Items include Biryani Rice, White Rice, Dal, Roti, Sambar, Chutney, and Raita for a wholesome, satisfying meal.",
+          "dataDescription": "a complete weekday lunch thali featuring chicken & mutton feast (chicken + mutton + comman items) and comforting indian accompaniments. comman items include biryani rice, white rice, dal, roti, sambar, chutney, and raita for a wholesome, satisfying meal.",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$19.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/uploads/products/img_6a6344ec05a336.52448706.jpg",
+          "localImage": "/assets/uploads/products/img_6a6344ec05a336.52448706.jpg",
+          "imageAlt": "Chicken & Mutton Feast (Chicken + Mutton + Common Items)"
+        }
+      ]
+    },
+    {
+      "id": "cat-antera-signature-combos",
+      "name": "Antera Signature Combos",
+      "description": "Available from 5:00 PM onwards",
+      "itemCount": 3,
+      "items": [
+        {
+          "name": "Chicken 65 + Mutton Dalcha + Sambar + Bilal Rice + Roti + Spiced Raita",
+          "description": "An Antera signature combination of Chicken 65 + Mutton Dalcha + Sambar + Bilal Rice + Roti + Spiced Raita served as a generous, flavour-packed meal.",
+          "fullDescriptionNote": "+ Spiced Raita served as a generous, flavour-packed meal.",
+          "dataDescription": "an antera signature combination of chicken 65 + mutton dalcha + sambar + bilal rice + roti + spiced raita served as a generous, flavour-packed meal.",
+          "isVeg": false,
+          "isSpicy": true,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG",
+            "🌶🌶🌶"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$24.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/uploads/products/img_6a6340f659f115.58314570.jpg",
+          "localImage": "/assets/uploads/products/img_6a6340f659f115.58314570.jpg",
+          "imageAlt": "Chicken 65 + Mutton Dalcha + Sambar + Bilal Rice + Roti + Spiced Raita"
+        },
+        {
+          "name": "Guntur Chicken Curry + Golconda Mutton Curry + Mom's Dal + Bilal Rice + Roti + Spiced Raita",
+          "description": "An Antera signature combination of Guntur Chicken Curry + Golconda Mutton Curry + Mom's Da l + Bilal Rice + Roti + Spiced Raita served as a generous, flavour-packed meal.",
+          "fullDescriptionNote": "l + Bilal Rice + Roti + Spiced Raita served as a generous, flavour-packed meal.",
+          "dataDescription": "an antera signature combination of guntur chicken curry + golconda mutton curry + mom's dal + bilal rice + roti + spiced raita served as a generous, flavour-packed meal.",
+          "isVeg": false,
+          "isSpicy": true,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG",
+            "🌶🌶🌶"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$24.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/uploads/products/img_6a643e5a93e619.00081956.jpg",
+          "localImage": "/assets/uploads/products/img_6a643e5a93e619.00081956.jpg",
+          "imageAlt": "Guntur Chicken Curry + Golconda Mutton Curry + Mom's Dal + Bilal Rice + Roti + Spiced Raita"
+        },
+        {
+          "name": "Chef's Special Paneer + Veg Curry of the Day + Mom's Dal + Bilal Rice + Roti + Spiced Raita",
+          "description": "An Antera signature combination of Chef's Special Paneer + Veg Curry of the Day + Mom's Da l + Bilal Rice + Roti + Spiced Raita served as a generous, flavour-packed meal.",
+          "fullDescriptionNote": "l + Bilal Rice + Roti + Spiced Raita served as a generous, flavour-packed meal.",
+          "dataDescription": "an antera signature combination of chef's special paneer + veg curry of the day + mom's dal + bilal rice + roti + spiced raita served as a generous, flavour-packed meal.",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$24.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/uploads/products/img_6a6346da0c17f0.30696757.jpg",
+          "localImage": "/assets/uploads/products/img_6a6346da0c17f0.30696757.jpg",
+          "imageAlt": "Chef's Special Paneer + Veg Curry of the Day + Mom's Dal + Bilal Rice + Roti + Spiced Raita"
+        }
+      ]
+    },
+    {
+      "id": "cat-biryanis-non-veg",
+      "name": "Biryanis - Non Veg",
+      "description": null,
+      "itemCount": 8,
+      "items": [
+        {
+          "name": "Chicken Dum Maro Dum Biryani",
+          "description": "Fragrant basmati biryani featuring Chicken Dum Maro Dum Biryani layered with aromatic spic es. Options: Regular $19.90 | Family $55.90 | Half Bucket $79.90 | Full Bucket $149.90",
+          "fullDescriptionNote": "es. Options: Regular $19.90 | Family $55.90 | Half Bucket $79.90 | Full Bucket $149.90",
+          "dataDescription": "fragrant basmati biryani featuring chicken dum maro dum biryani layered with aromatic spices. options: regular $19.90 | family $55.90 | half bucket $79.90 | full bucket $149.90",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$19.90"
+            },
+            {
+              "label": "Family",
+              "value": "$55.90"
+            },
+            {
+              "label": "Half Bucket",
+              "value": "$79.90"
+            },
+            {
+              "label": "Full Bucket",
+              "value": "$149.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/chicken_dum_biryani.jpg",
+          "localImage": "/assets/images/dishes/chicken_dum_biryani.jpg",
+          "imageAlt": "Chicken Dum Maro Dum Biryani"
+        },
+        {
+          "name": "Chintamani Chicken Biryani",
+          "description": "Fragrant basmati biryani featuring Chintamani Chicken Biryani layered with aromatic spices . Options: Regular $19.90 | Family $55.90 | Half Bucket $79.90 | Full Bucket $149.90",
+          "fullDescriptionNote": ". Options: Regular $19.90 | Family $55.90 | Half Bucket $79.90 | Full Bucket $149.90",
+          "dataDescription": "fragrant basmati biryani featuring chintamani chicken biryani layered with aromatic spices. options: regular $19.90 | family $55.90 | half bucket $79.90 | full bucket $149.90",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$19.90"
+            },
+            {
+              "label": "Family",
+              "value": "$55.90"
+            },
+            {
+              "label": "Half Bucket",
+              "value": "$79.90"
+            },
+            {
+              "label": "Full Bucket",
+              "value": "$149.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/chicken_biryani.jpg",
+          "localImage": "/assets/images/dishes/chicken_biryani.jpg",
+          "imageAlt": "Chintamani Chicken Biryani"
+        },
+        {
+          "name": "Antera Chicken 65 Biryani",
+          "description": "Fragrant basmati biryani featuring Antera Chicken 65 Biryani layered with aromatic spices. Options: Regular $20.90 | Family $55.90 | Half Bucket $79.90 | Full Bucket $149.90",
+          "fullDescriptionNote": "Options: Regular $20.90 | Family $55.90 | Half Bucket $79.90 | Full Bucket $149.90",
+          "dataDescription": "fragrant basmati biryani featuring antera chicken 65 biryani layered with aromatic spices. options: regular $20.90 | family $55.90 | half bucket $79.90 | full bucket $149.90",
+          "isVeg": false,
+          "isSpicy": true,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG",
+            "🌶🌶🌶"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$20.90"
+            },
+            {
+              "label": "Family",
+              "value": "$55.90"
+            },
+            {
+              "label": "Half Bucket",
+              "value": "$79.90"
+            },
+            {
+              "label": "Full Bucket",
+              "value": "$149.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/chicken_65_biryani_new.jpg",
+          "localImage": "/assets/images/dishes/chicken_65_biryani_new.jpg",
+          "imageAlt": "Antera Chicken 65 Biryani"
+        },
+        {
+          "name": "Ulavacharu / Gongura Chicken Biryani",
+          "description": "Fragrant basmati biryani featuring Ulavacharu / Gongura Chicken Biryani layered with aroma tic spices. Options: Ulavacharu - Regular $21.90 | Gongura - Regular $21.90 | Ulavacharu - Family $55.90 | Gongura - Family $55.90",
+          "fullDescriptionNote": "tic spices. Options: Ulavacharu - Regular $21.90 | Gongura - Regular $21.90 | Ulavacharu - Family $55.90 | Gongura - Family $55.90",
+          "dataDescription": "fragrant basmati biryani featuring ulavacharu / gongura chicken biryani layered with aromatic spices. options: ulavacharu - regular $21.90 | gongura - regular $21.90 | ulavacharu - family $55.90 | gongura - family $55.90",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$21.90"
+            },
+            {
+              "label": "Family",
+              "value": "$55.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/chicken_fry_biryani.jpg",
+          "localImage": "/assets/images/dishes/chicken_fry_biryani.jpg",
+          "imageAlt": "Ulavacharu / Gongura Chicken Biryani"
+        },
+        {
+          "name": "Mutton Dum Biryani",
+          "description": "Fragrant basmati biryani featuring Mutton Dum Biryani layered with aromatic spices. Option s: Regular $20.90 | Family $59.90 | Half Bucket $89.90 | Full Bucket $169.90",
+          "fullDescriptionNote": "s: Regular $20.90 | Family $59.90 | Half Bucket $89.90 | Full Bucket $169.90",
+          "dataDescription": "fragrant basmati biryani featuring mutton dum biryani layered with aromatic spices. options: regular $20.90 | family $59.90 | half bucket $89.90 | full bucket $169.90",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$20.90"
+            },
+            {
+              "label": "Family",
+              "value": "$59.90"
+            },
+            {
+              "label": "Half Bucket",
+              "value": "$89.90"
+            },
+            {
+              "label": "Full Bucket",
+              "value": "$169.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/mutton_biryani.jpg",
+          "localImage": "/assets/images/dishes/mutton_biryani.jpg",
+          "imageAlt": "Mutton Dum Biryani"
+        },
+        {
+          "name": "Mastan Mutton Biryani",
+          "description": "Fragrant basmati biryani featuring Mastan Mutton Biryani layered with aromatic spices. Opt ions: Regular $22.90 | Family $59.90 | Half Bucket $89.90 | Full Bucket $169.90",
+          "fullDescriptionNote": "ions: Regular $22.90 | Family $59.90 | Half Bucket $89.90 | Full Bucket $169.90",
+          "dataDescription": "fragrant basmati biryani featuring mastan mutton biryani layered with aromatic spices. options: regular $22.90 | family $59.90 | half bucket $89.90 | full bucket $169.90",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$22.90"
+            },
+            {
+              "label": "Family",
+              "value": "$59.90"
+            },
+            {
+              "label": "Half Bucket",
+              "value": "$89.90"
+            },
+            {
+              "label": "Full Bucket",
+              "value": "$169.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/mutton_fry_biryani.jpg",
+          "localImage": "/assets/images/dishes/mutton_fry_biryani.jpg",
+          "imageAlt": "Mastan Mutton Biryani"
+        },
+        {
+          "name": "Ulavacharu / Gongura Mutton Biryani",
+          "description": "Fragrant basmati biryani featuring Ulavacharu / Gongura Mutton Biryani layered with aromat ic spices. Options: Ulavacharu - Regular $22.90 | Gongura - Regular $22.90 | Ulavacharu - Family $59.90 | Gongura - Family $59.90",
+          "fullDescriptionNote": "ic spices. Options: Ulavacharu - Regular $22.90 | Gongura - Regular $22.90 | Ulavacharu - Family $59.90 | Gongura - Family $59.90",
+          "dataDescription": "fragrant basmati biryani featuring ulavacharu / gongura mutton biryani layered with aromatic spices. options: ulavacharu - regular $22.90 | gongura - regular $22.90 | ulavacharu - family $59.90 | gongura - family $59.90",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$22.90"
+            },
+            {
+              "label": "Family",
+              "value": "$59.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/mutton_pulao.jpg",
+          "localImage": "/assets/images/dishes/mutton_pulao.jpg",
+          "imageAlt": "Ulavacharu / Gongura Mutton Biryani"
+        },
+        {
+          "name": "Nalli Ghost Biryani",
+          "description": "Fragrant basmati biryani featuring Nalli Ghost Biryani layered with aromatic spices.",
+          "fullDescriptionNote": null,
+          "dataDescription": "fragrant basmati biryani featuring nalli ghost biryani layered with aromatic spices.",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$25.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/nalli_biryani.jpg",
+          "localImage": "/assets/images/dishes/nalli_biryani.jpg",
+          "imageAlt": "Nalli Ghost Biryani"
+        }
+      ]
+    },
+    {
+      "id": "cat-biryanis-veg",
+      "name": "Biryanis - Veg",
+      "description": null,
+      "itemCount": 7,
+      "items": [
+        {
+          "name": "Panner 65 Biryani",
+          "description": "Paneer 65 Biryani is a flavorful fusion dish that combines the spicy, crispy bite of South Indian Paneer 65 with fragrant, slow-cooked biryani rice. Options: Regular $18.90 | Family Pack $49.90 | Half Bucket $74.90 | Full Bucket $144.90",
+          "fullDescriptionNote": "Indian Paneer 65 with fragrant, slow-cooked biryani rice. Options: Regular $18.90 | Family Pack $49.90 | Half Bucket $74.90 | Full Bucket $144.90",
+          "dataDescription": "paneer 65 biryani is a flavorful fusion dish that combines the spicy, crispy bite of south indian paneer 65 with fragrant, slow-cooked biryani rice. options: regular $18.90 | family pack $49.90 | half bucket $74.90 | full bucket $144.90",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$18.90"
+            },
+            {
+              "label": "Family",
+              "value": "$49.90"
+            },
+            {
+              "label": "Half Bucket",
+              "value": "$74.90"
+            },
+            {
+              "label": "Full Bucket",
+              "value": "$144.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/uploads/products/img_6a85466fc3e477.53876241.jpg",
+          "localImage": "/assets/uploads/products/img_6a85466fc3e477.53876241.jpg",
+          "imageAlt": "Panner 65 Biryani"
+        },
+        {
+          "name": "Mix Vegetable Biryani",
+          "description": "Fragrant basmati biryani featuring Mix Vegetable Biryani layered with aromatic spices. Opt ions: Regular $18.90 | Family Pack $49.90 | Half Bucket $74.90 | Full Bucket $144.90",
+          "fullDescriptionNote": "ions: Regular $18.90 | Family Pack $49.90 | Half Bucket $74.90 | Full Bucket $144.90",
+          "dataDescription": "fragrant basmati biryani featuring mix vegetable biryani layered with aromatic spices. options: regular $18.90 | family pack $49.90 | half bucket $74.90 | full bucket $144.90",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$18.90"
+            },
+            {
+              "label": "Family",
+              "value": "$49.90"
+            },
+            {
+              "label": "Half Bucket",
+              "value": "$74.90"
+            },
+            {
+              "label": "Full Bucket",
+              "value": "$144.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/mix_veg_biryani.jpg",
+          "localImage": "/assets/images/dishes/mix_veg_biryani.jpg",
+          "imageAlt": "Mix Vegetable Biryani"
+        },
+        {
+          "name": "Gobi 65 Biryani",
+          "description": "Fragrant basmati biryani featuring Gobi 65 Biryani layered with aromatic spices. Options: Regular $18.90 | Family Pack $49.90 | Half Bucket $74.90 | Full Bucket $144.90",
+          "fullDescriptionNote": "Regular $18.90 | Family Pack $49.90 | Half Bucket $74.90 | Full Bucket $144.90",
+          "dataDescription": "fragrant basmati biryani featuring gobi 65 biryani layered with aromatic spices. options: regular $18.90 | family pack $49.90 | half bucket $74.90 | full bucket $144.90",
+          "isVeg": true,
+          "isSpicy": true,
+          "isBestSeller": false,
+          "badges": [
+            "VEG",
+            "🌶🌶🌶"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$18.90"
+            },
+            {
+              "label": "Family",
+              "value": "$49.90"
+            },
+            {
+              "label": "Half Bucket",
+              "value": "$74.90"
+            },
+            {
+              "label": "Full Bucket",
+              "value": "$144.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/uploads/products/img_6a63471df33cc5.75211400.jpg",
+          "localImage": "/assets/uploads/products/img_6a63471df33cc5.75211400.jpg",
+          "imageAlt": "Gobi 65 Biryani"
+        },
+        {
+          "name": "Guthi Vankaya (Brinjal) Biryani",
+          "description": "Fragrant basmati biryani featuring Guthi Vankaya (Brinjal) Biryani layered with aromatic s pices. Options: Regular $18.90 | Family Pack $49.90 | Half Bucket $74.90 | Full Bucket $144.90",
+          "fullDescriptionNote": "pices. Options: Regular $18.90 | Family Pack $49.90 | Half Bucket $74.90 | Full Bucket $144.90",
+          "dataDescription": "fragrant basmati biryani featuring guthi vankaya (brinjal) biryani layered with aromatic spices. options: regular $18.90 | family pack $49.90 | half bucket $74.90 | full bucket $144.90",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$18.90"
+            },
+            {
+              "label": "Family",
+              "value": "$49.90"
+            },
+            {
+              "label": "Half Bucket",
+              "value": "$74.90"
+            },
+            {
+              "label": "Full Bucket",
+              "value": "$144.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/guthi_vankaya_biryani.jpg",
+          "localImage": "/assets/images/dishes/guthi_vankaya_biryani.jpg",
+          "imageAlt": "Guthi Vankaya (Brinjal) Biryani"
+        },
+        {
+          "name": "Kaju Paneer Biryani",
+          "description": "Fragrant basmati biryani featuring Kaju Paneer Biryani layered with aromatic spices. Optio ns: Regular $18.90 | Family Pack $49.90 | Half Bucket $74.90 | Full Bucket $144.90",
+          "fullDescriptionNote": "ns: Regular $18.90 | Family Pack $49.90 | Half Bucket $74.90 | Full Bucket $144.90",
+          "dataDescription": "fragrant basmati biryani featuring kaju paneer biryani layered with aromatic spices. options: regular $18.90 | family pack $49.90 | half bucket $74.90 | full bucket $144.90",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$18.90"
+            },
+            {
+              "label": "Family",
+              "value": "$49.90"
+            },
+            {
+              "label": "Half Bucket",
+              "value": "$74.90"
+            },
+            {
+              "label": "Full Bucket",
+              "value": "$144.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/paneer_biryani.jpg",
+          "localImage": "/assets/images/dishes/paneer_biryani.jpg",
+          "imageAlt": "Kaju Paneer Biryani"
+        },
+        {
+          "name": "Mushroom Biryani",
+          "description": "Fragrant basmati biryani featuring Mushroom Biryani layered with aromatic spices. Options: Regular $18.90 | Family Pack $49.90",
+          "fullDescriptionNote": "Regular $18.90 | Family Pack $49.90",
+          "dataDescription": "fragrant basmati biryani featuring mushroom biryani layered with aromatic spices. options: regular $18.90 | family pack $49.90",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$18.90"
+            },
+            {
+              "label": "Family",
+              "value": "$49.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/mushroom_biryani.jpg",
+          "localImage": "/assets/images/dishes/mushroom_biryani.jpg",
+          "imageAlt": "Mushroom Biryani"
+        },
+        {
+          "name": "Ulavacharu / Gongura Veg Biryani",
+          "description": "Fragrant basmati biryani featuring Ulavacharu / Gongura Veg Biryani layered with aromatic spices. Options: Ulavacharu - Regular $18.90 | Gongura - Regular $18.90 | Ulavacharu - Family Pack $49.90 | Gongura - Family Pack $49.90",
+          "fullDescriptionNote": "spices. Options: Ulavacharu - Regular $18.90 | Gongura - Regular $18.90 | Ulavacharu - Family Pack $49.90 | Gongura - Family Pack $49.90",
+          "dataDescription": "fragrant basmati biryani featuring ulavacharu / gongura veg biryani layered with aromatic spices. options: ulavacharu - regular $18.90 | gongura - regular $18.90 | ulavacharu - family pack $49.90 | gongura - family pack $49.90",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$18.90"
+            },
+            {
+              "label": "Family",
+              "value": "$49.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/uploads/products/img_6a6330fbb8e967.61245233.jpg",
+          "localImage": "/assets/uploads/products/img_6a6330fbb8e967.61245233.jpg",
+          "imageAlt": "Ulavacharu / Gongura Veg Biryani"
+        }
+      ]
+    },
+    {
+      "id": "cat-breads",
+      "name": "Breads",
+      "description": null,
+      "itemCount": 7,
+      "items": [
+        {
+          "name": "Tandoori Roti",
+          "description": "Freshly prepared Indian bread: Tandoori Roti, ideal with curries and grills.",
+          "fullDescriptionNote": null,
+          "dataDescription": "freshly prepared indian bread: tandoori roti, ideal with curries and grills.",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$3.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/uploads/products/img_6a6348641493a3.67596330.jpg",
+          "localImage": "/assets/uploads/products/img_6a6348641493a3.67596330.jpg",
+          "imageAlt": "Tandoori Roti"
+        },
+        {
+          "name": "Butter Roti",
+          "description": "Freshly prepared Indian bread: Butter Roti, ideal with curries and grills.",
+          "fullDescriptionNote": null,
+          "dataDescription": "freshly prepared indian bread: butter roti, ideal with curries and grills.",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$4.50"
+            }
+          ],
+          "image": "https://antera.com.au/assets/uploads/products/img_6a6347884c37f0.75714718.jpg",
+          "localImage": "/assets/uploads/products/img_6a6347884c37f0.75714718.jpg",
+          "imageAlt": "Butter Roti"
+        },
+        {
+          "name": "Plain Naan",
+          "description": "Freshly prepared Indian bread: Plain Naan, ideal with curries and grills.",
+          "fullDescriptionNote": null,
+          "dataDescription": "freshly prepared indian bread: plain naan, ideal with curries and grills.",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$4.50"
+            }
+          ],
+          "image": "https://antera.com.au/assets/uploads/products/img_6a63489b743666.89870400.jpg",
+          "localImage": "/assets/uploads/products/img_6a63489b743666.89870400.jpg",
+          "imageAlt": "Plain Naan"
+        },
+        {
+          "name": "Butter Naan",
+          "description": "Freshly prepared Indian bread: Butter Naan, ideal with curries and grills.",
+          "fullDescriptionNote": null,
+          "dataDescription": "freshly prepared indian bread: butter naan, ideal with curries and grills.",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$3.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/butter_naan.jpg",
+          "localImage": "/assets/images/dishes/butter_naan.jpg",
+          "imageAlt": "Butter Naan"
+        },
+        {
+          "name": "Garlic Naan",
+          "description": "Freshly prepared Indian bread: Garlic Naan, ideal with curries and grills.",
+          "fullDescriptionNote": null,
+          "dataDescription": "freshly prepared indian bread: garlic naan, ideal with curries and grills.",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$4.50"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/garlic_naan.jpg",
+          "localImage": "/assets/images/dishes/garlic_naan.jpg",
+          "imageAlt": "Garlic Naan"
+        },
+        {
+          "name": "Cheese Naan",
+          "description": "Freshly prepared Indian bread: Cheese Naan, ideal with curries and grills.",
+          "fullDescriptionNote": null,
+          "dataDescription": "freshly prepared indian bread: cheese naan, ideal with curries and grills.",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$4.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/cheese_naan.jpg",
+          "localImage": "/assets/images/dishes/cheese_naan.jpg",
+          "imageAlt": "Cheese Naan"
+        },
+        {
+          "name": "Cheese N Garlic",
+          "description": "Freshly prepared Indian bread: Cheese N Garlic, ideal with curries and grills.",
+          "fullDescriptionNote": null,
+          "dataDescription": "freshly prepared indian bread: cheese n garlic, ideal with curries and grills.",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$5.50"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/cheese_garlic_naan.jpg",
+          "localImage": "/assets/images/dishes/cheese_garlic_naan.jpg",
+          "imageAlt": "Cheese N Garlic"
+        }
+      ]
+    },
+    {
+      "id": "cat-rice",
+      "name": "Rice",
+      "description": null,
+      "itemCount": 4,
+      "items": [
+        {
+          "name": "Plain Rice",
+          "description": "A fragrant rice accompaniment of Plain Rice prepared to complement curries and main dishes .",
+          "fullDescriptionNote": ".",
+          "dataDescription": "a fragrant rice accompaniment of plain rice prepared to complement curries and main dishes.",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$4.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/plain_basmati_rice_new.jpg",
+          "localImage": "/assets/images/dishes/plain_basmati_rice_new.jpg",
+          "imageAlt": "Plain Rice"
+        },
+        {
+          "name": "Jeera Rice",
+          "description": "A fragrant rice accompaniment of Jeera Rice prepared to complement curries and main dishes .",
+          "fullDescriptionNote": ".",
+          "dataDescription": "a fragrant rice accompaniment of jeera rice prepared to complement curries and main dishes.",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$7.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/jeera_baghara_rice.jpg",
+          "localImage": "/assets/images/dishes/jeera_baghara_rice.jpg",
+          "imageAlt": "Jeera Rice"
+        },
+        {
+          "name": "Bhagara Rice",
+          "description": "A fragrant rice accompaniment of Bhagara Rice prepared to complement curries and main dish es.",
+          "fullDescriptionNote": "es.",
+          "dataDescription": "a fragrant rice accompaniment of bhagara rice prepared to complement curries and main dishes.",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$8.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/zaffrani_bhagara_rice.jpg",
+          "localImage": "/assets/images/dishes/zaffrani_bhagara_rice.jpg",
+          "imageAlt": "Bhagara Rice"
+        },
+        {
+          "name": "Sambar Rice",
+          "description": "A fragrant rice accompaniment of Sambar Rice prepared to complement curries and main dishe s.",
+          "fullDescriptionNote": "s.",
+          "dataDescription": "a fragrant rice accompaniment of sambar rice prepared to complement curries and main dishes.",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$12.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/ghee_sambhar_rice.jpg",
+          "localImage": "/assets/images/dishes/ghee_sambhar_rice.jpg",
+          "imageAlt": "Sambar Rice"
+        }
+      ]
+    },
+    {
+      "id": "cat-antera-grand-feast",
+      "name": "Antera Grand Feast",
+      "description": "Available Saturday & Sunday — Till 4:00 PM",
+      "itemCount": 3,
+      "items": [
+        {
+          "name": "Veg Feast (Veg Fry + Veg Curry + Common Items)",
+          "description": "A complete weekend lunch thali featuring an unlimited Veg Feast (Veg Fry + Veg Curry + Com mon Items) and comforting Indian accompaniments.Common Items include Biryani Rice, White Rice, Dal, Roti, Sambar, Chutney, and Raita for a hearty, satisfying feast.",
+          "fullDescriptionNote": "mon Items) and comforting Indian accompaniments.Common Items include Biryani Rice, White Rice, Dal, Roti, Sambar, Chutney, and Raita for a hearty, satisfying feast.",
+          "dataDescription": "a complete weekend lunch thali featuring an unlimited veg feast (veg fry + veg curry + common items) and comforting indian accompaniments.common items include biryani rice, white rice, dal, roti, sambar, chutney, and raita for a hearty, satisfying feast.",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$24.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/grand_feast.jpg",
+          "localImage": "/assets/images/dishes/grand_feast.jpg",
+          "imageAlt": "Veg Feast (Veg Fry + Veg Curry + Common Items)"
+        },
+        {
+          "name": "Chicken & Mutton Feast (Chicken + Mutton + Common Items)",
+          "description": "A complete weekend lunch thali featuring an unlimited Chicken & Mutton Feast (Chicken + Mu tton + Comman Items) and comforting Indian accompaniments.Comman Items include Biryani Rice, White Rice, Dal, Roti, Sambar, Chutney, and Raita for a hearty, satisfying feast.",
+          "fullDescriptionNote": "tton + Comman Items) and comforting Indian accompaniments.Comman Items include Biryani Rice, White Rice, Dal, Roti, Sambar, Chutney, and Raita for a hearty, satisfying feast.",
+          "dataDescription": "a complete weekend lunch thali featuring an unlimited chicken & mutton feast (chicken + mutton + comman items) and comforting indian accompaniments.comman items include biryani rice, white rice, dal, roti, sambar, chutney, and raita for a hearty, satisfying feast.",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$25.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/uploads/products/img_6a634c1cc13158.93990074.jpg",
+          "localImage": "/assets/uploads/products/img_6a634c1cc13158.93990074.jpg",
+          "imageAlt": "Chicken & Mutton Feast (Chicken + Mutton + Common Items)"
+        },
+        {
+          "name": "Bahubali Feast (Fish + Prawns + Chicken + Mutton + Common Items)",
+          "description": "A complete weekend lunch thali featuring an unlimited Bahubali Feast (Fish + Prawns + Chic ken + Mutton + Comman Items) and comforting Indian accompaniments.Comman Items include Biryani Rice, White Rice, Dal, Roti, Sambar, Chutney, and Raita for a hearty, satisfying feast.",
+          "fullDescriptionNote": "ken + Mutton + Comman Items) and comforting Indian accompaniments.Comman Items include Biryani Rice, White Rice, Dal, Roti, Sambar, Chutney, and Raita for a hearty, satisfying feast.",
+          "dataDescription": "a complete weekend lunch thali featuring an unlimited bahubali feast (fish + prawns + chicken + mutton + comman items) and comforting indian accompaniments.comman items include biryani rice, white rice, dal, roti, sambar, chutney, and raita for a hearty, satisfying feast.",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$29.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/bahubali_bhojanam_land_sea.jpg",
+          "localImage": "/assets/images/dishes/bahubali_bhojanam_land_sea.jpg",
+          "imageAlt": "Bahubali Feast (Fish + Prawns + Chicken + Mutton + Common Items)"
+        }
+      ]
+    },
+    {
+      "id": "cat-desserts",
+      "name": "Desserts",
+      "description": null,
+      "itemCount": 6,
+      "items": [
+        {
+          "name": "Rasmalai",
+          "description": "A sweet Indian dessert featuring Rasmalai with a rich and memorable finish. Options: Optio n 1 $3.90 | Option 2 $6.90",
+          "fullDescriptionNote": "n 1 $3.90 | Option 2 $6.90",
+          "dataDescription": "a sweet indian dessert featuring rasmalai with a rich and memorable finish. options: option 1 $3.90 | option 2 $6.90",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$3.90"
+            },
+            {
+              "label": "Option",
+              "value": "$6.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/rasmalai_new.jpg",
+          "localImage": "/assets/images/dishes/rasmalai_new.jpg",
+          "imageAlt": "Rasmalai"
+        },
+        {
+          "name": "Kulfi (Mango / Pistachio)",
+          "description": "A sweet Indian dessert featuring Kulfi (Mango / Pistachio) with a rich and memorable finis h. Options: Mango $6.90 | Pistachio $6.90",
+          "fullDescriptionNote": "h. Options: Mango $6.90 | Pistachio $6.90",
+          "dataDescription": "a sweet indian dessert featuring kulfi (mango / pistachio) with a rich and memorable finish. options: mango $6.90 | pistachio $6.90",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$6.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/uploads/products/img_6a63470ad1f129.27369642.jpg",
+          "localImage": "/assets/uploads/products/img_6a63470ad1f129.27369642.jpg",
+          "imageAlt": "Kulfi (Mango / Pistachio)"
+        },
+        {
+          "name": "Gulab Jamun (2 pcs)",
+          "description": "A sweet Indian dessert featuring Gulab Jamun (2 pcs) with a rich and memorable finish.",
+          "fullDescriptionNote": null,
+          "dataDescription": "a sweet indian dessert featuring gulab jamun (2 pcs) with a rich and memorable finish.",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$6.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/gulab_jamun_new.jpg",
+          "localImage": "/assets/images/dishes/gulab_jamun_new.jpg",
+          "imageAlt": "Gulab Jamun (2 pcs)"
+        },
+        {
+          "name": "Gulab Jamun Ka Ghosla",
+          "description": "A sweet Indian dessert featuring Gulab Jamun Ka Ghosla with a rich and memorable finish.",
+          "fullDescriptionNote": null,
+          "dataDescription": "a sweet indian dessert featuring gulab jamun ka ghosla with a rich and memorable finish.",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$6.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/gulab_jamun_ghosla.jpg",
+          "localImage": "/assets/images/dishes/gulab_jamun_ghosla.jpg",
+          "imageAlt": "Gulab Jamun Ka Ghosla"
+        },
+        {
+          "name": "Double Ka Meetha",
+          "description": "A sweet Indian dessert featuring Double Ka Meetha with a rich and memorable finish.",
+          "fullDescriptionNote": null,
+          "dataDescription": "a sweet indian dessert featuring double ka meetha with a rich and memorable finish.",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$6.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/double_ka_meetha.jpg",
+          "localImage": "/assets/images/dishes/double_ka_meetha.jpg",
+          "imageAlt": "Double Ka Meetha"
+        },
+        {
+          "name": "Special Dessert of the Week",
+          "description": "A sweet Indian dessert featuring Special Dessert of the Week with a rich and memorable fin ish.",
+          "fullDescriptionNote": "ish.",
+          "dataDescription": "a sweet indian dessert featuring special dessert of the week with a rich and memorable finish.",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$6.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/kaddu_kheer.jpg",
+          "localImage": "/assets/images/dishes/kaddu_kheer.jpg",
+          "imageAlt": "Special Dessert of the Week"
+        }
+      ]
+    },
+    {
+      "id": "cat-beverages",
+      "name": "Beverages",
+      "description": null,
+      "itemCount": 7,
+      "items": [
+        {
+          "name": "Sparkling Water",
+          "description": "A refreshing beverage selection of Sparkling Water to enjoy with your meal.",
+          "fullDescriptionNote": null,
+          "dataDescription": "a refreshing beverage selection of sparkling water to enjoy with your meal.",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$5.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/sparkling_water.jpg",
+          "localImage": "/assets/images/dishes/sparkling_water.jpg",
+          "imageAlt": "Sparkling Water"
+        },
+        {
+          "name": "Coke / Sprite / Thumpsup / Limca",
+          "description": "A refreshing beverage selection of Coke / Sprite / Thumpsup / Limca to enjoy with your mea l. Options: Coke $3.90 | Sprite $3.90 | Thumpsup $3.90 | Limca $3.90",
+          "fullDescriptionNote": "l. Options: Coke $3.90 | Sprite $3.90 | Thumpsup $3.90 | Limca $3.90",
+          "dataDescription": "a refreshing beverage selection of coke / sprite / thumpsup / limca to enjoy with your meal. options: coke $3.90 | sprite $3.90 | thumpsup $3.90 | limca $3.90",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$3.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/soft_drinks.jpg",
+          "localImage": "/assets/images/dishes/soft_drinks.jpg",
+          "imageAlt": "Coke / Sprite / Thumpsup / Limca"
+        },
+        {
+          "name": "Nimbu Pani / Nimbu Soda",
+          "description": "A refreshing beverage selection of Nimbu Pani / Nimbu Soda to enjoy with your meal. Option s: Nimbu Pani $6.90 | Nimbu Soda $6.90",
+          "fullDescriptionNote": "s: Nimbu Pani $6.90 | Nimbu Soda $6.90",
+          "dataDescription": "a refreshing beverage selection of nimbu pani / nimbu soda to enjoy with your meal. options: nimbu pani $6.90 | nimbu soda $6.90",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$6.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/nimbu_pani.jpg",
+          "localImage": "/assets/images/dishes/nimbu_pani.jpg",
+          "imageAlt": "Nimbu Pani / Nimbu Soda"
+        },
+        {
+          "name": "Goli Soda",
+          "description": "A refreshing beverage selection of Goli Soda to enjoy with your meal.",
+          "fullDescriptionNote": null,
+          "dataDescription": "a refreshing beverage selection of goli soda to enjoy with your meal.",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$5.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/uploads/products/img_6a6367f0541e36.53003391.jpg",
+          "localImage": "/assets/uploads/products/img_6a6367f0541e36.53003391.jpg",
+          "imageAlt": "Goli Soda"
+        },
+        {
+          "name": "Lassi (Mango / Salt)",
+          "description": "A refreshing beverage selection of Lassi (Mango / Salt) to enjoy with your meal. Options: Mango $5.90 | Salt $5.90",
+          "fullDescriptionNote": "Mango $5.90 | Salt $5.90",
+          "dataDescription": "a refreshing beverage selection of lassi (mango / salt) to enjoy with your meal. options: mango $5.90 | salt $5.90",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$5.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/mango_lassi_new.jpg",
+          "localImage": "/assets/images/dishes/mango_lassi_new.jpg",
+          "imageAlt": "Lassi (Mango / Salt)"
+        },
+        {
+          "name": "Lemon Lime Bitters",
+          "description": "A refreshing beverage selection of Lemon Lime Bitters to enjoy with your meal.",
+          "fullDescriptionNote": null,
+          "dataDescription": "a refreshing beverage selection of lemon lime bitters to enjoy with your meal.",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$6.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/lemon_lime_bitters.jpg",
+          "localImage": "/assets/images/dishes/lemon_lime_bitters.jpg",
+          "imageAlt": "Lemon Lime Bitters"
+        },
+        {
+          "name": "Non Alcoholic Beer",
+          "description": "A refreshing beverage selection of Non Alcoholic Beer to enjoy with your meal.",
+          "fullDescriptionNote": null,
+          "dataDescription": "a refreshing beverage selection of non alcoholic beer to enjoy with your meal.",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$7.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/non_alcoholic_beer.jpg",
+          "localImage": "/assets/images/dishes/non_alcoholic_beer.jpg",
+          "imageAlt": "Non Alcoholic Beer"
+        }
+      ]
+    },
+    {
+      "id": "cat-mocktails",
+      "name": "Mocktails",
+      "description": null,
+      "itemCount": 4,
+      "items": [
+        {
+          "name": "Jahangeer Ka Jal Jeera",
+          "description": "A vibrant non-alcoholic mocktail featuring Jahangeer Ka Jal Jeera with a refreshing finish .",
+          "fullDescriptionNote": ".",
+          "dataDescription": "a vibrant non-alcoholic mocktail featuring jahangeer ka jal jeera with a refreshing finish.",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$9.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/jal_jeera.jpg",
+          "localImage": "/assets/images/dishes/jal_jeera.jpg",
+          "imageAlt": "Jahangeer Ka Jal Jeera"
+        },
+        {
+          "name": "Last Bench Pina Colada",
+          "description": "A vibrant non-alcoholic mocktail featuring Last Bench Pina Colada with a refreshing finish .",
+          "fullDescriptionNote": ".",
+          "dataDescription": "a vibrant non-alcoholic mocktail featuring last bench pina colada with a refreshing finish.",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$9.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/last_bench_pina_colada.jpg",
+          "localImage": "/assets/images/dishes/last_bench_pina_colada.jpg",
+          "imageAlt": "Last Bench Pina Colada"
+        },
+        {
+          "name": "Cross Breed Mojito",
+          "description": "A vibrant non-alcoholic mocktail featuring Cross Breed Mojito with a refreshing finish.",
+          "fullDescriptionNote": null,
+          "dataDescription": "a vibrant non-alcoholic mocktail featuring cross breed mojito with a refreshing finish.",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$9.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/cross_breed_mojito.jpg",
+          "localImage": "/assets/images/dishes/cross_breed_mojito.jpg",
+          "imageAlt": "Cross Breed Mojito"
+        },
+        {
+          "name": "Passion Pandey Punch",
+          "description": "A vibrant non-alcoholic mocktail featuring Passion Pandey Punch with a refreshing finish.",
+          "fullDescriptionNote": null,
+          "dataDescription": "a vibrant non-alcoholic mocktail featuring passion pandey punch with a refreshing finish.",
+          "isVeg": true,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$9.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/passion_punch.jpg",
+          "localImage": "/assets/images/dishes/passion_punch.jpg",
+          "imageAlt": "Passion Pandey Punch"
+        }
+      ]
+    },
+    {
+      "id": "cat-cocktails",
+      "name": "Cocktails",
+      "description": null,
+      "itemCount": 4,
+      "items": [
+        {
+          "name": "Cosmopolitan",
+          "description": "A classic cocktail featuring Cosmopolitan blended for a smooth, refreshing serve.",
+          "fullDescriptionNote": null,
+          "dataDescription": "a classic cocktail featuring cosmopolitan blended for a smooth, refreshing serve.",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$12.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/uploads/products/img_6a63453165dda3.53570902.jpg",
+          "localImage": "/assets/uploads/products/img_6a63453165dda3.53570902.jpg",
+          "imageAlt": "Cosmopolitan"
+        },
+        {
+          "name": "Blue Lagoon",
+          "description": "A classic cocktail featuring Blue Lagoon blended for a smooth, refreshing serve.",
+          "fullDescriptionNote": null,
+          "dataDescription": "a classic cocktail featuring blue lagoon blended for a smooth, refreshing serve.",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$12.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/lychee_cocktail.jpg",
+          "localImage": "/assets/images/dishes/lychee_cocktail.jpg",
+          "imageAlt": "Blue Lagoon"
+        },
+        {
+          "name": "Mojito",
+          "description": "A classic cocktail featuring Mojito blended for a smooth, refreshing serve.",
+          "fullDescriptionNote": null,
+          "dataDescription": "a classic cocktail featuring mojito blended for a smooth, refreshing serve.",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$12.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/mojito.jpg",
+          "localImage": "/assets/images/dishes/mojito.jpg",
+          "imageAlt": "Mojito"
+        },
+        {
+          "name": "Pina Colada",
+          "description": "A classic cocktail featuring Pina Colada blended for a smooth, refreshing serve.",
+          "fullDescriptionNote": null,
+          "dataDescription": "a classic cocktail featuring pina colada blended for a smooth, refreshing serve.",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$12.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/pina_colada.jpg",
+          "localImage": "/assets/images/dishes/pina_colada.jpg",
+          "imageAlt": "Pina Colada"
+        }
+      ]
+    },
+    {
+      "id": "cat-beers",
+      "name": "Beers",
+      "description": null,
+      "itemCount": 3,
+      "items": [
+        {
+          "name": "Light Beer",
+          "description": "A chilled beer selection featuring Light Beer for a relaxed dining experience.",
+          "fullDescriptionNote": null,
+          "dataDescription": "a chilled beer selection featuring light beer for a relaxed dining experience.",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$6.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/light_beer.jpg",
+          "localImage": "/assets/images/dishes/light_beer.jpg",
+          "imageAlt": "Light Beer"
+        },
+        {
+          "name": "Corona / Kingfisher / Budweiser / Aashi",
+          "description": "A chilled beer selection featuring Corona / Kingfisher / Budweiser / Aashi for a relaxed d ining experience. Options: Corona $7.90 | Kingfisher $7.90 | Budweiser $7.90 | Aashi $7.90",
+          "fullDescriptionNote": "ining experience. Options: Corona $7.90 | Kingfisher $7.90 | Budweiser $7.90 | Aashi $7.90",
+          "dataDescription": "a chilled beer selection featuring corona / kingfisher / budweiser / aashi for a relaxed dining experience. options: corona $7.90 | kingfisher $7.90 | budweiser $7.90 | aashi $7.90",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$7.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/beer_bottles.jpg",
+          "localImage": "/assets/images/dishes/beer_bottles.jpg",
+          "imageAlt": "Corona / Kingfisher / Budweiser / Aashi"
+        },
+        {
+          "name": "Beer Bucket (5 Beers) + Veg / Non-Veg Kebab",
+          "description": "A chilled beer selection featuring Beer Bucket (5 Beers) + Veg / Non-Veg Kebab for a relax ed dining experience. Options: Veg Kebab $30.00 | Non-Veg Kebab $30.00",
+          "fullDescriptionNote": "ed dining experience. Options: Veg Kebab $30.00 | Non-Veg Kebab $30.00",
+          "dataDescription": "a chilled beer selection featuring beer bucket (5 beers) + veg / non-veg kebab for a relaxed dining experience. options: veg kebab $30.00 | non-veg kebab $30.00",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$30.00"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/beer_bucket.jpg",
+          "localImage": "/assets/images/dishes/beer_bucket.jpg",
+          "imageAlt": "Beer Bucket (5 Beers) + Veg / Non-Veg Kebab"
+        }
+      ]
+    },
+    {
+      "id": "cat-spirits",
+      "name": "Spirits",
+      "description": null,
+      "itemCount": 7,
+      "items": [
+        {
+          "name": "Chivas",
+          "description": "A premium spirit pour of Chivas selected for a smooth and refined serve.",
+          "fullDescriptionNote": null,
+          "dataDescription": "a premium spirit pour of chivas selected for a smooth and refined serve.",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$7.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/chivas.jpg",
+          "localImage": "/assets/images/dishes/chivas.jpg",
+          "imageAlt": "Chivas"
+        },
+        {
+          "name": "Black Label",
+          "description": "A premium spirit pour of Black Label selected for a smooth and refined serve.",
+          "fullDescriptionNote": null,
+          "dataDescription": "a premium spirit pour of black label selected for a smooth and refined serve.",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$7.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/black_label.jpg",
+          "localImage": "/assets/images/dishes/black_label.jpg",
+          "imageAlt": "Black Label"
+        },
+        {
+          "name": "Glenfiddich",
+          "description": "A premium spirit pour of Glenfiddich selected for a smooth and refined serve.",
+          "fullDescriptionNote": null,
+          "dataDescription": "a premium spirit pour of glenfiddich selected for a smooth and refined serve.",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$8.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/glenfiddich.jpg",
+          "localImage": "/assets/images/dishes/glenfiddich.jpg",
+          "imageAlt": "Glenfiddich"
+        },
+        {
+          "name": "Gold Label",
+          "description": "A premium spirit pour of Gold Label selected for a smooth and refined serve.",
+          "fullDescriptionNote": null,
+          "dataDescription": "a premium spirit pour of gold label selected for a smooth and refined serve.",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$10.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/gold_label.jpg",
+          "localImage": "/assets/images/dishes/gold_label.jpg",
+          "imageAlt": "Gold Label"
+        },
+        {
+          "name": "Smirnoff Vodka",
+          "description": "A premium spirit pour of Smirnoff Vodka selected for a smooth and refined serve.",
+          "fullDescriptionNote": null,
+          "dataDescription": "a premium spirit pour of smirnoff vodka selected for a smooth and refined serve.",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$7.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/smirnoff_vodka.jpg",
+          "localImage": "/assets/images/dishes/smirnoff_vodka.jpg",
+          "imageAlt": "Smirnoff Vodka"
+        },
+        {
+          "name": "Gordons Gin",
+          "description": "A premium spirit pour of Gordons Gin selected for a smooth and refined serve.",
+          "fullDescriptionNote": null,
+          "dataDescription": "a premium spirit pour of gordons gin selected for a smooth and refined serve.",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$7.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/gordons_gin.jpg",
+          "localImage": "/assets/images/dishes/gordons_gin.jpg",
+          "imageAlt": "Gordons Gin"
+        },
+        {
+          "name": "Bacardi Rum",
+          "description": "A premium spirit pour of Bacardi Rum selected for a smooth and refined serve.",
+          "fullDescriptionNote": null,
+          "dataDescription": "a premium spirit pour of bacardi rum selected for a smooth and refined serve.",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Regular",
+              "value": "$7.90"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/bacardi_rum.jpg",
+          "localImage": "/assets/images/dishes/bacardi_rum.jpg",
+          "imageAlt": "Bacardi Rum"
+        }
+      ]
+    },
+    {
+      "id": "cat-wines",
+      "name": "Wines",
+      "description": null,
+      "itemCount": 9,
+      "items": [
+        {
+          "name": "Chain of Fire Brut Cuvee / South East Australia",
+          "description": "A carefully selected wine offering of Chain of Fire Brut Cuvee / South East Australia with a balanced finish. Options: Glass $6.50 | Bottle $25.00",
+          "fullDescriptionNote": "a balanced finish. Options: Glass $6.50 | Bottle $25.00",
+          "dataDescription": "a carefully selected wine offering of chain of fire brut cuvee / south east australia with a balanced finish. options: glass $6.50 | bottle $25.00",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Glass",
+              "value": "$6.50"
+            },
+            {
+              "label": "Bottle",
+              "value": "$25.00"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/brut_cuvee.jpg",
+          "localImage": "/assets/images/dishes/brut_cuvee.jpg",
+          "imageAlt": "Chain of Fire Brut Cuvee / South East Australia"
+        },
+        {
+          "name": "Wildflower Prosecco / South East Australia",
+          "description": "A carefully selected wine offering of Wildflower Prosecco / South East Australia with a ba lanced finish. Options: Glass $7.50 | Bottle $32.00",
+          "fullDescriptionNote": "lanced finish. Options: Glass $7.50 | Bottle $32.00",
+          "dataDescription": "a carefully selected wine offering of wildflower prosecco / south east australia with a balanced finish. options: glass $7.50 | bottle $32.00",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Glass",
+              "value": "$7.50"
+            },
+            {
+              "label": "Bottle",
+              "value": "$32.00"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/wildflower_prosecco.jpg",
+          "localImage": "/assets/images/dishes/wildflower_prosecco.jpg",
+          "imageAlt": "Wildflower Prosecco / South East Australia"
+        },
+        {
+          "name": "Chain of Fire Sauvignon Blanc Semion",
+          "description": "A carefully selected wine offering of Chain of Fire Sauvignon Blanc Semion with a balanced finish. Options: Glass $6.50 | Bottle $25.00",
+          "fullDescriptionNote": "finish. Options: Glass $6.50 | Bottle $25.00",
+          "dataDescription": "a carefully selected wine offering of chain of fire sauvignon blanc semion with a balanced finish. options: glass $6.50 | bottle $25.00",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Glass",
+              "value": "$6.50"
+            },
+            {
+              "label": "Bottle",
+              "value": "$25.00"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/sauvignon_blanc.jpg",
+          "localImage": "/assets/images/dishes/sauvignon_blanc.jpg",
+          "imageAlt": "Chain of Fire Sauvignon Blanc Semion"
+        },
+        {
+          "name": "Fiore Moscato",
+          "description": "A carefully selected wine offering of Fiore Moscato with a balanced finish. Options: Glass $7.50 | Bottle $32.00",
+          "fullDescriptionNote": "$7.50 | Bottle $32.00",
+          "dataDescription": "a carefully selected wine offering of fiore moscato with a balanced finish. options: glass $7.50 | bottle $32.00",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Glass",
+              "value": "$7.50"
+            },
+            {
+              "label": "Bottle",
+              "value": "$32.00"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/fiore_moscato.jpg",
+          "localImage": "/assets/images/dishes/fiore_moscato.jpg",
+          "imageAlt": "Fiore Moscato"
+        },
+        {
+          "name": "Pikoura Sauvignon Blanc",
+          "description": "A carefully selected wine offering of Pikoura Sauvignon Blanc with a balanced finish. Opti ons: Glass $7.50 | Bottle $32.00",
+          "fullDescriptionNote": "ons: Glass $7.50 | Bottle $32.00",
+          "dataDescription": "a carefully selected wine offering of pikoura sauvignon blanc with a balanced finish. options: glass $7.50 | bottle $32.00",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Glass",
+              "value": "$7.50"
+            },
+            {
+              "label": "Bottle",
+              "value": "$32.00"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/pikoura_sauvignon.jpg",
+          "localImage": "/assets/images/dishes/pikoura_sauvignon.jpg",
+          "imageAlt": "Pikoura Sauvignon Blanc"
+        },
+        {
+          "name": "Luna Rose Rosado",
+          "description": "A carefully selected wine offering of Luna Rose Rosado with a balanced finish. Options: Gl ass $7.50 | Bottle $32.00",
+          "fullDescriptionNote": "ass $7.50 | Bottle $32.00",
+          "dataDescription": "a carefully selected wine offering of luna rose rosado with a balanced finish. options: glass $7.50 | bottle $32.00",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Glass",
+              "value": "$7.50"
+            },
+            {
+              "label": "Bottle",
+              "value": "$32.00"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/luna_rose.jpg",
+          "localImage": "/assets/images/dishes/luna_rose.jpg",
+          "imageAlt": "Luna Rose Rosado"
+        },
+        {
+          "name": "Mirabeau Belle Anne Rose",
+          "description": "A carefully selected wine offering of Mirabeau Belle Anne Rose with a balanced finish. Opt ions: Glass $7.50 | Bottle $32.00",
+          "fullDescriptionNote": "ions: Glass $7.50 | Bottle $32.00",
+          "dataDescription": "a carefully selected wine offering of mirabeau belle anne rose with a balanced finish. options: glass $7.50 | bottle $32.00",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Glass",
+              "value": "$7.50"
+            },
+            {
+              "label": "Bottle",
+              "value": "$32.00"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/mirabeau_rose.jpg",
+          "localImage": "/assets/images/dishes/mirabeau_rose.jpg",
+          "imageAlt": "Mirabeau Belle Anne Rose"
+        },
+        {
+          "name": "Chain of Fire Shiraz",
+          "description": "A carefully selected wine offering of Chain of Fire Shiraz with a balanced finish. Options : Glass $6.50 | Bottle $25.00",
+          "fullDescriptionNote": ": Glass $6.50 | Bottle $25.00",
+          "dataDescription": "a carefully selected wine offering of chain of fire shiraz with a balanced finish. options: glass $6.50 | bottle $25.00",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Glass",
+              "value": "$6.50"
+            },
+            {
+              "label": "Bottle",
+              "value": "$25.00"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/chain_fire_shiraz.jpg",
+          "localImage": "/assets/images/dishes/chain_fire_shiraz.jpg",
+          "imageAlt": "Chain of Fire Shiraz"
+        },
+        {
+          "name": "Alte Pino Noir Orange",
+          "description": "A carefully selected wine offering of Alte Pino Noir Orange with a balanced finish. Option s: Glass $7.50 | Bottle $32.00",
+          "fullDescriptionNote": "s: Glass $7.50 | Bottle $32.00",
+          "dataDescription": "a carefully selected wine offering of alte pino noir orange with a balanced finish. options: glass $7.50 | bottle $32.00",
+          "isVeg": false,
+          "isSpicy": false,
+          "isBestSeller": false,
+          "badges": [
+            "NON-VEG"
+          ],
+          "prices": [
+            {
+              "label": "Glass",
+              "value": "$7.50"
+            },
+            {
+              "label": "Bottle",
+              "value": "$32.00"
+            }
+          ],
+          "image": "https://antera.com.au/assets/images/dishes/pinot_noir_orange.jpg",
+          "localImage": "/assets/images/dishes/pinot_noir_orange.jpg",
+          "imageAlt": "Alte Pino Noir Orange"
+        }
+      ]
+    }
+  ]
+}

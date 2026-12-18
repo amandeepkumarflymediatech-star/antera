@@ -1,0 +1,1488 @@
+{
+  "url": "https://antera.com.au/gallery",
+  "route": "/gallery",
+  "pathname": "/gallery",
+  "query": {},
+  "status": 200,
+  "finalUrl": "https://antera.com.au/gallery",
+  "redirected": false,
+  "rawHtmlFile": "raw-html/gallery.html",
+  "seo": {
+    "title": "Indian Food Gallery Riverstone | Antera Restaurant",
+    "description": "View Antera's colourful dishes, biryanis, grills, desserts, grand platters, stylish interiors and memorable celebration moments in Riverstone.",
+    "keywords": null,
+    "robots": "index, follow",
+    "author": null,
+    "viewport": "width=device-width, initial-scale=1.0",
+    "canonical": "https://antera.com.au/gallery",
+    "openGraph": {
+      "og:title": "A Visual Feast at Antera",
+      "og:description": "See colourful dishes, grand platters, restaurant ambience and celebration moments captured at Antera Riverstone.",
+      "og:type": "restaurant",
+      "og:url": "https://antera.com.au/gallery",
+      "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+    },
+    "twitter": {},
+    "icons": [
+      {
+        "rel": "icon",
+        "type": "image/png",
+        "sizes": null,
+        "href": "/assets/images/logo.png"
+      }
+    ],
+    "alternates": [],
+    "otherMeta": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "@id": "https://antera.com.au/#restaurant",
+        "name": "Antera Riverstone",
+        "url": "https://antera.com.au/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://antera.com.au/assets/images/logo.png"
+        },
+        "description": "Antera Riverstone is an Indian restaurant in Riverstone, NSW, serving authentic Indian cuisine for lunch, dinner, family dining, celebrations and catered events.",
+        "telephone": "+61 2 8605 2666",
+        "email": "anterariv@gmail.com",
+        "servesCuisine": "Indian",
+        "menu": "https://antera.com.au/menu",
+        "acceptsReservations": true,
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "50 Garfield Road East",
+          "addressLocality": "Riverstone",
+          "addressRegion": "NSW",
+          "postalCode": "2765",
+          "addressCountry": "AU"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "https://schema.org/Monday",
+              "https://schema.org/Tuesday",
+              "https://schema.org/Wednesday",
+              "https://schema.org/Thursday",
+              "https://schema.org/Friday"
+            ],
+            "opens": "12:00",
+            "closes": "22:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "https://schema.org/Saturday",
+              "https://schema.org/Sunday"
+            ],
+            "opens": "11:00",
+            "closes": "23:59"
+          }
+        ],
+        "potentialAction": {
+          "@type": "ReserveAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://antera.com.au/reservation",
+            "inLanguage": "en-AU",
+            "actionPlatform": [
+              "https://schema.org/DesktopWebPlatform",
+              "https://schema.org/MobileWebPlatform"
+            ]
+          },
+          "result": {
+            "@type": "FoodEstablishmentReservation",
+            "name": "Reserve a table at Antera Riverstone"
+          }
+        }
+      }
+    ]
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "id": null,
+      "className": null,
+      "text": "Our Gallery"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": null,
+      "text": "Moments at Antera"
+    }
+  ],
+  "sections": [
+    {
+      "tag": "section",
+      "id": null,
+      "className": "section-pad",
+      "headings": [
+        {
+          "tag": "h2",
+          "text": "Moments at Antera"
+        }
+      ],
+      "paragraphs": [
+        "A Feast for the Eyes"
+      ],
+      "listItems": [],
+      "ctas": [
+        {
+          "tag": "button",
+          "text": "All",
+          "href": null,
+          "className": "filter-btn active gallery-filter-btn"
+        },
+        {
+          "tag": "button",
+          "text": "Food",
+          "href": null,
+          "className": "filter-btn gallery-filter-btn"
+        },
+        {
+          "tag": "button",
+          "text": "Ambience",
+          "href": null,
+          "className": "filter-btn gallery-filter-btn"
+        },
+        {
+          "tag": "button",
+          "text": "Events",
+          "href": null,
+          "className": "filter-btn gallery-filter-btn"
+        },
+        {
+          "tag": "button",
+          "text": "Team",
+          "href": null,
+          "className": "filter-btn gallery-filter-btn"
+        }
+      ],
+      "text": "A Feast for the Eyes Moments at Antera All Food Ambience Events Team"
+    }
+  ],
+  "mainText": "Home Menu Veg Starters Non Veg Starters Kababs & Tikkas Soups Indo Chinese Mains - Veg Indo Chinese Mains - Non Veg Dosa (Lunch Only) Kids Menu Veg Curries Non Veg Curries Weekday Lunch Thali Antera Signature Combos Biryanis - Non Veg Biryanis - Veg Breads Rice Antera Grand Feast Desserts Beverages Mocktails Cocktails Beers Spirits Wines Our Story Gallery Catering & Events Function Centre Franchise Contact 📅 Reserve Table Visual Feast Our Gallery Home›Gallery A Feast for the Eyes Moments at Antera All Food Ambience Events Team Floating Buttons Container --> Online Order Download Menu × ← →",
+  "forms": [
+    {
+      "id": null,
+      "className": "newsletter-form",
+      "action": "/ajax/subscribe.php",
+      "method": "POST",
+      "fields": [
+        {
+          "tag": "input",
+          "type": "hidden",
+          "name": "csrf_token",
+          "id": null,
+          "placeholder": null,
+          "required": false,
+          "value": "1d74ade2b9d9a66287052f803ef8f92e6339f20e71315caa265851b468d1e046"
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "website_url_hp",
+          "id": null,
+          "placeholder": null,
+          "required": false,
+          "value": null
+        },
+        {
+          "tag": "input",
+          "type": "hidden",
+          "name": "form_start_time",
+          "id": null,
+          "placeholder": null,
+          "required": false,
+          "value": "1797578995"
+        },
+        {
+          "tag": "input",
+          "type": "email",
+          "name": "email",
+          "id": null,
+          "placeholder": "Your email address",
+          "required": true,
+          "value": null
+        },
+        {
+          "tag": "button",
+          "type": "submit",
+          "name": null,
+          "id": null,
+          "placeholder": null,
+          "required": false,
+          "value": null,
+          "text": "Join"
+        }
+      ]
+    }
+  ],
+  "links": {
+    "internal": [
+      "https://antera.com.au/",
+      "https://antera.com.au/about",
+      "https://antera.com.au/assets/images/menu/Latest-menu.pdf",
+      "https://antera.com.au/blog/",
+      "https://antera.com.au/catering",
+      "https://antera.com.au/contact",
+      "https://antera.com.au/franchise",
+      "https://antera.com.au/function-centre",
+      "https://antera.com.au/gallery",
+      "https://antera.com.au/menu",
+      "https://antera.com.au/menu?category=antera-grand-feast",
+      "https://antera.com.au/menu?category=antera-signature-combos",
+      "https://antera.com.au/menu?category=beers",
+      "https://antera.com.au/menu?category=beverages",
+      "https://antera.com.au/menu?category=biryanis-non-veg",
+      "https://antera.com.au/menu?category=biryanis-veg",
+      "https://antera.com.au/menu?category=breads",
+      "https://antera.com.au/menu?category=cocktails",
+      "https://antera.com.au/menu?category=desserts",
+      "https://antera.com.au/menu?category=dosa-lunch-only",
+      "https://antera.com.au/menu?category=indo-chinese-mains-non-veg",
+      "https://antera.com.au/menu?category=indo-chinese-mains-veg",
+      "https://antera.com.au/menu?category=kababs-tikkas",
+      "https://antera.com.au/menu?category=kids-menu",
+      "https://antera.com.au/menu?category=mocktails",
+      "https://antera.com.au/menu?category=non-veg-curries",
+      "https://antera.com.au/menu?category=non-veg-starters",
+      "https://antera.com.au/menu?category=rice",
+      "https://antera.com.au/menu?category=soups",
+      "https://antera.com.au/menu?category=spirits",
+      "https://antera.com.au/menu?category=veg-curries",
+      "https://antera.com.au/menu?category=veg-starters",
+      "https://antera.com.au/menu?category=weekday-lunch-thali",
+      "https://antera.com.au/menu?category=wines",
+      "https://antera.com.au/reservation"
+    ],
+    "external": [
+      "https://flymediatech.com/",
+      "https://orderonline-antera.twirll.com/order-online/menu",
+      "https://wa.me/61481552666",
+      "https://www.facebook.com/people/Antera-Riverstone/61578949727535/",
+      "https://www.instagram.com/anterariverstone/",
+      "https://www.tiktok.com/@antera.riverstone"
+    ],
+    "tel": [
+      "tel:+61481552666",
+      "tel:0286052666"
+    ],
+    "mailto": [
+      "mailto:anterariv@gmail.com"
+    ]
+  },
+  "media": [
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/logo.png",
+      "localPath": "/assets/images/logo.png",
+      "alt": "Antera",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_biryani.jpg",
+      "localPath": "/assets/images/dishes/chicken_biryani.jpg",
+      "alt": "Category Preview",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/dahi_puri.jpg",
+      "localPath": "/assets/images/dishes/dahi_puri.jpg",
+      "alt": "Dahi Puri",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/dahi_bhalla.jpg",
+      "localPath": "/assets/images/dishes/dahi_bhalla.jpg",
+      "alt": "Dahi Bhalla",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/samosa_chat.jpg",
+      "localPath": "/assets/images/dishes/samosa_chat.jpg",
+      "alt": "Samosa Chaat",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/pav_bhaji.jpg",
+      "localPath": "/assets/images/dishes/pav_bhaji.jpg",
+      "alt": "Pav Bhaji",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/veg_manchurian.jpg",
+      "localPath": "/assets/images/dishes/veg_manchurian.jpg",
+      "alt": "Veg Manchurian",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/gobi_65.jpg",
+      "localPath": "/assets/images/dishes/gobi_65.jpg",
+      "alt": "Gobi 65",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/baby_corn_crispy.jpg",
+      "localPath": "/assets/images/dishes/baby_corn_crispy.jpg",
+      "alt": "Baby Corn Crispy",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/mushroom_pepper.jpg",
+      "localPath": "/assets/images/dishes/mushroom_pepper.jpg",
+      "alt": "Mushroom Pepper Dry",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/paneer_65.jpg",
+      "localPath": "/assets/images/dishes/paneer_65.jpg",
+      "alt": "Paneer 65",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_pakodi.jpg",
+      "localPath": "/assets/images/dishes/chicken_pakodi.jpg",
+      "alt": "Chicken Pakodi",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_lollypop.jpg",
+      "localPath": "/assets/images/dishes/chicken_lollypop.jpg",
+      "alt": "Chicken Lollypop",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_65.jpg",
+      "localPath": "/assets/images/dishes/chicken_65.jpg",
+      "alt": "Chicken 65",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/coriander_chicken_fry.jpg",
+      "localPath": "/assets/images/dishes/coriander_chicken_fry.jpg",
+      "alt": "Coriander Chicken Fry",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/gun_powder_fish_starter.jpg",
+      "localPath": "/assets/images/dishes/gun_powder_fish_starter.jpg",
+      "alt": "Gun Powder Crunchy Fish",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/mutton_fry.jpg",
+      "localPath": "/assets/images/dishes/mutton_fry.jpg",
+      "alt": "Mutton Fry",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/grilled_prawns.jpg",
+      "localPath": "/assets/images/dishes/grilled_prawns.jpg",
+      "alt": "Grilled Prawns",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_starter_drink.jpg",
+      "localPath": "/assets/images/dishes/chicken_starter_drink.jpg",
+      "alt": "Chicken Starter with Drink",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/malai_broccoli_grill.jpg",
+      "localPath": "/assets/images/dishes/malai_broccoli_grill.jpg",
+      "alt": "Malai Broccoli Grill",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/paneer_shashlik.jpg",
+      "localPath": "/assets/images/dishes/paneer_shashlik.jpg",
+      "alt": "Paneer Shashlik",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/paneer_tikka_grill.jpg",
+      "localPath": "/assets/images/dishes/paneer_tikka_grill.jpg",
+      "alt": "Paneer Tikka Grill",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/tandoori_chicken.jpg",
+      "localPath": "/assets/images/dishes/tandoori_chicken.jpg",
+      "alt": "Tandoori Chicken",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/tandoori_chicken_hero.jpg",
+      "localPath": "/assets/images/dishes/tandoori_chicken_hero.jpg",
+      "alt": "Tandoori Chicken Hero",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/gulnar_chicken_grill.jpg",
+      "localPath": "/assets/images/dishes/gulnar_chicken_grill.jpg",
+      "alt": "Gulnar Chicken Grill",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/mutton_seekh.jpg",
+      "localPath": "/assets/images/dishes/mutton_seekh.jpg",
+      "alt": "Mutton Seekh",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/bhurani_mutton_grill.jpg",
+      "localPath": "/assets/images/dishes/bhurani_mutton_grill.jpg",
+      "alt": "Bhurani Mutton Grill",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/grill_platter.jpg",
+      "localPath": "/assets/images/dishes/grill_platter.jpg",
+      "alt": "Grill Platter",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/methi_mushroom.jpg",
+      "localPath": "/assets/images/dishes/methi_mushroom.jpg",
+      "alt": "Methi Mushroom Matar",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/baghara_baingan.jpg",
+      "localPath": "/assets/images/dishes/baghara_baingan.jpg",
+      "alt": "Baghara Baingan",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/pindi_chana.jpg",
+      "localPath": "/assets/images/dishes/pindi_chana.jpg",
+      "alt": "Pindi Chana",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/malai_kofte.jpg",
+      "localPath": "/assets/images/dishes/malai_kofte.jpg",
+      "alt": "Malai Kofte",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/paneer_masala.jpg",
+      "localPath": "/assets/images/dishes/paneer_masala.jpg",
+      "alt": "Paneer Masala",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/saag_paneer.jpg",
+      "localPath": "/assets/images/dishes/saag_paneer.jpg",
+      "alt": "Saag Paneer",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/methi_malai_chaman.jpg",
+      "localPath": "/assets/images/dishes/methi_malai_chaman.jpg",
+      "alt": "Methi Malai Chaman",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/guntur_chicken.jpg",
+      "localPath": "/assets/images/dishes/guntur_chicken.jpg",
+      "alt": "Guntur Karam Kodi",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_korma.jpg",
+      "localPath": "/assets/images/dishes/chicken_korma.jpg",
+      "alt": "Chicken Korma",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/royal_zaffrani_chicken.jpg",
+      "localPath": "/assets/images/dishes/royal_zaffrani_chicken.jpg",
+      "alt": "Royal Zaffrani Chicken",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/mutton_ghee_roast.jpg",
+      "localPath": "/assets/images/dishes/mutton_ghee_roast.jpg",
+      "alt": "Mutton Ghee Roast",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/mutton_curry.jpg",
+      "localPath": "/assets/images/dishes/mutton_curry.jpg",
+      "alt": "Mutton Curry",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/nawabi_mutton_korma.jpg",
+      "localPath": "/assets/images/dishes/nawabi_mutton_korma.jpg",
+      "alt": "Nawabi Mutton Korma",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/fish_curry.jpg",
+      "localPath": "/assets/images/dishes/fish_curry.jpg",
+      "alt": "Fish Curry",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/prawns_curry.jpg",
+      "localPath": "/assets/images/dishes/prawns_curry.jpg",
+      "alt": "Prawns Curry",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/palak_paneer.jpg",
+      "localPath": "/assets/images/dishes/palak_paneer.jpg",
+      "alt": "Palak Paneer",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/mix_veg_biryani.jpg",
+      "localPath": "/assets/images/dishes/mix_veg_biryani.jpg",
+      "alt": "Mix Veg Biryani",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/vankaya_biryani.jpg",
+      "localPath": "/assets/images/dishes/vankaya_biryani.jpg",
+      "alt": "Vankaya Biryani",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/jackfruit_biryani.jpg",
+      "localPath": "/assets/images/dishes/jackfruit_biryani.jpg",
+      "alt": "Jackfruit Biryani",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/paneer_biryani.jpg",
+      "localPath": "/assets/images/dishes/paneer_biryani.jpg",
+      "alt": "Paneer Biryani",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_fry_biryani.jpg",
+      "localPath": "/assets/images/dishes/chicken_fry_biryani.jpg",
+      "alt": "Chicken Fry Biryani",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_65_biryani.jpg",
+      "localPath": "/assets/images/dishes/chicken_65_biryani.jpg",
+      "alt": "Chicken 65 Biryani",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/mutton_biryani.jpg",
+      "localPath": "/assets/images/dishes/mutton_biryani.jpg",
+      "alt": "Mutton Biryani",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/mutton_fry_biryani.jpg",
+      "localPath": "/assets/images/dishes/mutton_fry_biryani.jpg",
+      "alt": "Mutton Fry Biryani",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_pulao.jpg",
+      "localPath": "/assets/images/dishes/chicken_pulao.jpg",
+      "alt": "Chicken Pulao",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/mutton_pulao.jpg",
+      "localPath": "/assets/images/dishes/mutton_pulao.jpg",
+      "alt": "Mutton Pulao",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/nalli_biryani.jpg",
+      "localPath": "/assets/images/dishes/nalli_biryani.jpg",
+      "alt": "Nalli Biryani",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/nellore_prawns_biryani.jpg",
+      "localPath": "/assets/images/dishes/nellore_prawns_biryani.jpg",
+      "alt": "Nellore Prawns Biryani",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/idli.jpg",
+      "localPath": "/assets/images/dishes/idli.jpg",
+      "alt": "Idli",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/masala_dosa.jpg",
+      "localPath": "/assets/images/dishes/masala_dosa.jpg",
+      "alt": "Masala Dosa",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/rava_dosa.jpg",
+      "localPath": "/assets/images/dishes/rava_dosa.jpg",
+      "alt": "Rava Dosa",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/poori_aloo.jpg",
+      "localPath": "/assets/images/dishes/poori_aloo.jpg",
+      "alt": "Poori Aloo",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/poori_chicken.jpg",
+      "localPath": "/assets/images/dishes/poori_chicken.jpg",
+      "alt": "Poori Chicken",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/dosa_chicken_curry.jpg",
+      "localPath": "/assets/images/dishes/dosa_chicken_curry.jpg",
+      "alt": "Dosa Chicken Curry",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/plain_fried_rice.jpg",
+      "localPath": "/assets/images/dishes/plain_fried_rice.jpg",
+      "alt": "Plain Fried Rice",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/schezwan_rice.jpg",
+      "localPath": "/assets/images/dishes/schezwan_rice.jpg",
+      "alt": "Schezwan Rice",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/triple_schezwan.jpg",
+      "localPath": "/assets/images/dishes/triple_schezwan.jpg",
+      "alt": "Triple Schezwan",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/chinese_chopsuey.jpg",
+      "localPath": "/assets/images/dishes/chinese_chopsuey.jpg",
+      "alt": "Chinese Chopsuey",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/malabar_roti.jpg",
+      "localPath": "/assets/images/dishes/malabar_roti.jpg",
+      "alt": "Malabar Roti",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/garlic_naan.jpg",
+      "localPath": "/assets/images/dishes/garlic_naan.jpg",
+      "alt": "Garlic Naan",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/cheese_naan.jpg",
+      "localPath": "/assets/images/dishes/cheese_naan.jpg",
+      "alt": "Cheese Naan",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/plain_roti.jpg",
+      "localPath": "/assets/images/dishes/plain_roti.jpg",
+      "alt": "Plain Roti",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/plain_basmati_rice.jpg",
+      "localPath": "/assets/images/dishes/plain_basmati_rice.jpg",
+      "alt": "Plain Basmati Rice",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/jeera_rice.jpg",
+      "localPath": "/assets/images/dishes/jeera_rice.jpg",
+      "alt": "Jeera Rice",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/dal_of_the_day.jpg",
+      "localPath": "/assets/images/dishes/dal_of_the_day.jpg",
+      "alt": "Dal of the Day",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/grand_feast.jpg",
+      "localPath": "/assets/images/dishes/grand_feast.jpg",
+      "alt": "Grand Feast",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/bahubali_nonveg.jpg",
+      "localPath": "/assets/images/dishes/bahubali_nonveg.jpg",
+      "alt": "Bahubali Non-Veg Feast",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/bahubali_land_sea.jpg",
+      "localPath": "/assets/images/dishes/bahubali_land_sea.jpg",
+      "alt": "Bahubali Land & Sea",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/feast_full_platter.jpg",
+      "localPath": "/assets/images/dishes/feast_full_platter.jpg",
+      "alt": "Feast Full Platter",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/feast_thali_mutton.jpg",
+      "localPath": "/assets/images/dishes/feast_thali_mutton.jpg",
+      "alt": "Feast Thali with Mutton",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/feast_thali_fish.jpg",
+      "localPath": "/assets/images/dishes/feast_thali_fish.jpg",
+      "alt": "Feast Thali with Fish",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/ghee_sambhar_rice.jpg",
+      "localPath": "/assets/images/dishes/ghee_sambhar_rice.jpg",
+      "alt": "Ghee Sambhar Rice",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/seafood.jpg",
+      "localPath": "/assets/images/dishes/seafood.jpg",
+      "alt": "Seafood Platter",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/mango_lassi.jpg",
+      "localPath": "/assets/images/dishes/mango_lassi.jpg",
+      "alt": "Mango Lassi",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/masala_chai.jpg",
+      "localPath": "/assets/images/dishes/masala_chai.jpg",
+      "alt": "Masala Chai",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/jal_jeera.jpg",
+      "localPath": "/assets/images/dishes/jal_jeera.jpg",
+      "alt": "Jal Jeera",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/lychee_cocktail.jpg",
+      "localPath": "/assets/images/dishes/lychee_cocktail.jpg",
+      "alt": "Lychee Cocktail",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/long_island_cocktail.jpg",
+      "localPath": "/assets/images/dishes/long_island_cocktail.jpg",
+      "alt": "Long Island Cocktail",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/gulab_jamun.jpg",
+      "localPath": "/assets/images/dishes/gulab_jamun.jpg",
+      "alt": "Gulab Jamun",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/rasmalai.jpg",
+      "localPath": "/assets/images/dishes/rasmalai.jpg",
+      "alt": "Rasmalai",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/gulab_jamun_ghosla.jpg",
+      "localPath": "/assets/images/dishes/gulab_jamun_ghosla.jpg",
+      "alt": "Gulab Jamun Ka Ghosla",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/kaddu_kheer.jpg",
+      "localPath": "/assets/images/dishes/kaddu_kheer.jpg",
+      "alt": "Kaddu Ka Kheer",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/double_ka_meetha.jpg",
+      "localPath": "/assets/images/dishes/double_ka_meetha.jpg",
+      "alt": "Double Ka Meetha",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/khubani_meetha.jpg",
+      "localPath": "/assets/images/dishes/khubani_meetha.jpg",
+      "alt": "Khubani Ka Meetha",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/sweet_corn_soup.jpg",
+      "localPath": "/assets/images/dishes/sweet_corn_soup.jpg",
+      "alt": "Sweet Corn Soup",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/manchow_soup.jpg",
+      "localPath": "/assets/images/dishes/manchow_soup.jpg",
+      "alt": "Manchow Soup",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/mutton_marag.jpg",
+      "localPath": "/assets/images/dishes/mutton_marag.jpg",
+      "alt": "Mutton Marag Soup",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/hero/hero_exterior.jpg",
+      "localPath": "/assets/images/hero/hero_exterior.jpg",
+      "alt": "Antera Exterior",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/hero/hero_feast.jpg",
+      "localPath": "/assets/images/hero/hero_feast.jpg",
+      "alt": "Grand Feast Spread",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/bg/spices_hero.jpg",
+      "localPath": "/assets/images/bg/spices_hero.jpg",
+      "alt": "Spices & Ingredients",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/bg/ingredients.jpg",
+      "localPath": "/assets/images/bg/ingredients.jpg",
+      "alt": "Fresh Ingredients",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/svg/handi.png",
+      "localPath": "/assets/svg/handi.png",
+      "alt": "",
+      "title": null,
+      "width": "120",
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/svg/mandala.png",
+      "localPath": "/assets/svg/mandala.png",
+      "alt": "",
+      "title": null,
+      "width": "200",
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/svg/saffron.png",
+      "localPath": "/assets/svg/saffron.png",
+      "alt": "",
+      "title": null,
+      "width": "80",
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/gobi_65_chilli.jpg",
+      "localPath": "/assets/images/dishes/gobi_65_chilli.jpg",
+      "alt": "Veg Starters"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_65_chilli.jpg",
+      "localPath": "/assets/images/dishes/chicken_65_chilli.jpg",
+      "alt": "Non Veg Starters"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/tandoori_chicken.jpg",
+      "localPath": "/assets/images/dishes/tandoori_chicken.jpg",
+      "alt": "Kababs & Tikkas"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/manchow_soup_new.jpg",
+      "localPath": "/assets/images/dishes/manchow_soup_new.jpg",
+      "alt": "Soups"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/veg_manchurian.jpg",
+      "localPath": "/assets/images/dishes/veg_manchurian.jpg",
+      "alt": "Indo Chinese Mains - Veg"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_chilli.jpg",
+      "localPath": "/assets/images/dishes/chicken_chilli.jpg",
+      "alt": "Indo Chinese Mains - Non Veg"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/dosa_varieties.jpg",
+      "localPath": "/assets/images/dishes/dosa_varieties.jpg",
+      "alt": "Dosa (Lunch Only)"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_nuggets.jpg",
+      "localPath": "/assets/images/dishes/chicken_nuggets.jpg",
+      "alt": "Kids Menu"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/palak_paneer.jpg",
+      "localPath": "/assets/images/dishes/palak_paneer.jpg",
+      "alt": "Veg Curries"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/mutton_curry.jpg",
+      "localPath": "/assets/images/dishes/mutton_curry.jpg",
+      "alt": "Non Veg Curries"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/feast_thali_mutton.jpg",
+      "localPath": "/assets/images/dishes/feast_thali_mutton.jpg",
+      "alt": "Weekday Lunch Thali"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/combo_pakodi_korma.jpg",
+      "localPath": "/assets/images/dishes/combo_pakodi_korma.jpg",
+      "alt": "Antera Signature Combos"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_biryani.jpg",
+      "localPath": "/assets/images/dishes/chicken_biryani.jpg",
+      "alt": "Biryanis - Non Veg"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/mix_veg_biryani.jpg",
+      "localPath": "/assets/images/dishes/mix_veg_biryani.jpg",
+      "alt": "Biryanis - Veg"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/garlic_naan.jpg",
+      "localPath": "/assets/images/dishes/garlic_naan.jpg",
+      "alt": "Breads"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/jeera_rice.jpg",
+      "localPath": "/assets/images/dishes/jeera_rice.jpg",
+      "alt": "Rice"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/grand_feast.jpg",
+      "localPath": "/assets/images/dishes/grand_feast.jpg",
+      "alt": "Antera Grand Feast"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/gulab_jamun.jpg",
+      "localPath": "/assets/images/dishes/gulab_jamun.jpg",
+      "alt": "Desserts"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/mango_lassi.jpg",
+      "localPath": "/assets/images/dishes/mango_lassi.jpg",
+      "alt": "Beverages"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/lychee_cocktail.jpg",
+      "localPath": "/assets/images/dishes/lychee_cocktail.jpg",
+      "alt": "Mocktails"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/long_island_cocktail.jpg",
+      "localPath": "/assets/images/dishes/long_island_cocktail.jpg",
+      "alt": "Cocktails"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/beer_bottles.jpg",
+      "localPath": "/assets/images/dishes/beer_bottles.jpg",
+      "alt": "Beers"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chivas.jpg",
+      "localPath": "/assets/images/dishes/chivas.jpg",
+      "alt": "Spirits"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/brut_cuvee.jpg",
+      "localPath": "/assets/images/dishes/brut_cuvee.jpg",
+      "alt": "Wines"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/nalli_biryani.jpg",
+      "localPath": "/assets/images/dishes/nalli_biryani.jpg",
+      "alt": "Best Sellers"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/paneer_masala.jpg",
+      "localPath": "/assets/images/dishes/paneer_masala.jpg",
+      "alt": "Vegetarian"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/guntur_chicken.jpg",
+      "localPath": "/assets/images/dishes/guntur_chicken.jpg",
+      "alt": "Spicy Picks"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/mutton_biryani.jpg",
+      "localPath": "/assets/images/dishes/mutton_biryani.jpg",
+      "alt": "Signature Combos"
+    },
+    {
+      "type": "pdf",
+      "url": "https://antera.com.au/assets/images/menu/Latest-menu.pdf",
+      "localPath": "/assets/images/menu/Latest-menu.pdf",
+      "label": "Download Menu"
+    },
+    {
+      "type": "css-inline-url",
+      "url": "https://antera.com.au/assets/images/dishes/seafood.jpg",
+      "localPath": "/assets/images/dishes/seafood.jpg"
+    }
+  ],
+  "stylesheets": [
+    "/assets/css/style.css",
+    "/assets/css/animations.css",
+    "/assets/css/banner.css"
+  ],
+  "scripts": [
+    "https://www.googletagmanager.com/gtag/js?id=G-J8919308CE",
+    "/assets/js/main.js"
+  ]
+}

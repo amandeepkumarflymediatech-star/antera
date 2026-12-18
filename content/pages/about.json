@@ -1,0 +1,806 @@
+{
+  "url": "https://antera.com.au/about",
+  "route": "/about",
+  "pathname": "/about",
+  "query": {},
+  "status": 200,
+  "finalUrl": "https://antera.com.au/about",
+  "redirected": false,
+  "rawHtmlFile": "raw-html/about.html",
+  "seo": {
+    "title": "About Antera Riverstone | Rich Indian Dishes in Sydney | Our Story",
+    "description": "Antera Riverstone is the home of rich Indian dishes in Sydney. Discover our story, heritage, handcrafted regional Indian cuisine, and warm hospitality.",
+    "keywords": null,
+    "robots": "index, follow",
+    "author": null,
+    "viewport": "width=device-width, initial-scale=1.0",
+    "canonical": "https://antera.com.au/about",
+    "openGraph": {
+      "og:title": "Antera Riverstone: The Home Of Rich Indian Dishes in Sydney",
+      "og:description": "Take time to understand why we do what we do every day. Authentic regional Indian flavours, spices, and cultural dining in Sydney.",
+      "og:type": "restaurant",
+      "og:url": "https://antera.com.au/about",
+      "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+    },
+    "twitter": {},
+    "icons": [
+      {
+        "rel": "icon",
+        "type": "image/png",
+        "sizes": null,
+        "href": "/assets/images/logo.png"
+      }
+    ],
+    "alternates": [],
+    "otherMeta": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "@id": "https://antera.com.au/#restaurant",
+        "name": "Antera Riverstone",
+        "url": "https://antera.com.au/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://antera.com.au/assets/images/logo.png"
+        },
+        "description": "Antera Riverstone is an Indian restaurant in Riverstone, NSW, serving authentic Indian cuisine for lunch, dinner, family dining, celebrations and catered events.",
+        "telephone": "+61 2 8605 2666",
+        "email": "anterariv@gmail.com",
+        "servesCuisine": "Indian",
+        "menu": "https://antera.com.au/menu",
+        "acceptsReservations": true,
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "50 Garfield Road East",
+          "addressLocality": "Riverstone",
+          "addressRegion": "NSW",
+          "postalCode": "2765",
+          "addressCountry": "AU"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "https://schema.org/Monday",
+              "https://schema.org/Tuesday",
+              "https://schema.org/Wednesday",
+              "https://schema.org/Thursday",
+              "https://schema.org/Friday"
+            ],
+            "opens": "12:00",
+            "closes": "22:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "https://schema.org/Saturday",
+              "https://schema.org/Sunday"
+            ],
+            "opens": "11:00",
+            "closes": "23:59"
+          }
+        ],
+        "potentialAction": {
+          "@type": "ReserveAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://antera.com.au/reservation",
+            "inLanguage": "en-AU",
+            "actionPlatform": [
+              "https://schema.org/DesktopWebPlatform",
+              "https://schema.org/MobileWebPlatform"
+            ]
+          },
+          "result": {
+            "@type": "FoodEstablishmentReservation",
+            "name": "Reserve a table at Antera Riverstone"
+          }
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Do you have time restrictions for bookings?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can make a reservation from around 12 pm to 10 pm on weekdays and from around 11 am to 12 pm on weekends."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the reservation process at Antera Riverstone?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can book a reservation on our website and fill in all your details; we will save a table for you."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Antera Riverstone do deliveries?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, we provide deliveries. You can check out our website."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are you able to prepare a table for around 10 people or more?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It is possible for you to make a reservation for more than 10 people; you can send the details on our website."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is the menu mainly for Indian dishes?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, the menu mainly offers Indian food."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "id": null,
+      "className": null,
+      "text": "Antera Riverstone: The Home Of Rich Indian Dishes in Sydney"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": null,
+      "text": "The Essence of True Authenticity"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": null,
+      "text": "Celebrating the Richness of India"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": null,
+      "text": "What keeps us inspired every day"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": null,
+      "text": "What you should expect from Antera Riverstone"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": null,
+      "text": "The Antera Difference"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": null,
+      "text": "100% Halal"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": null,
+      "text": "Expert Chefs"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": null,
+      "text": "Bold Spices"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": null,
+      "text": "Award-Worthy"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": null,
+      "text": "Event Catering"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": null,
+      "text": "Riverstone, Sydney"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": null,
+      "text": "Questions About Antera Riverstone"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": null,
+      "text": "Come Experience Antera"
+    }
+  ],
+  "sections": [
+    {
+      "tag": "section",
+      "id": null,
+      "className": "section-pad",
+      "headings": [
+        {
+          "tag": "h2",
+          "text": "The Essence of True Authenticity"
+        }
+      ],
+      "paragraphs": [
+        "Take time to understand why we do what we do every day.",
+        "The beauty of Indian food is to be explored and savored by different races. The fusion of a range of aromatic spices and the art of using a range of different cooking skills that have been practiced for centuries by Indians and passed down to generations is the essence of true authenticity that Antera Riverstone envisions offering to every individual who decides to dine with us. It is established as an Indian restaurant chain in Sydney, Australia, where you can embrace the ambiance, the food and the culture.",
+        "Our everyday speciality is offering you the taste of Indian food, presented in a distinct range of both veg and non-veg classic dishes. Our menu is set for you to explore starters, main courses, as well as desserts, with a range of international beverages, intentionally made for all types of people, especially if you love exploring food.",
+        "The Antera Riverstone ambiance offers you a timeless environment to relax, sip a glass of your choice, and allow every bite of your selected Indian dish to fill you with satisfaction and excitement."
+      ],
+      "listItems": [],
+      "ctas": [],
+      "text": "Take time to understand why we do what we do every day. The Essence of True Authenticity The beauty of Indian food is to be explored and savored by different races. The fusion of a range of aromatic spices and the art of using a range of different cooking skills that have been practiced for centuries by Indians and passed down to generations is the essence of true authenticity that Antera Riverstone envisions offering to every individual who decides to dine with us. It is established as an Indian restaurant chain in Sydney, Australia, where you can embrace the ambiance, the food and the culture. Our everyday speciality is offering you the taste of Indian food, presented in a distinct range of both veg and non-veg classic dishes. Our menu is set for you to explore starters, main courses, as well as desserts, with a range of international beverages, intentionally made for all types of people, especially if you love exploring food. The Antera Riverstone ambiance offers you a timeless environment to relax, sip a glass of your choice, and allow every bite of your selected Indian dish to fill you with satisfaction and excitement."
+    },
+    {
+      "tag": "section",
+      "id": null,
+      "className": "section-pad",
+      "headings": [
+        {
+          "tag": "h2",
+          "text": "Celebrating the Richness of India"
+        }
+      ],
+      "paragraphs": [
+        "Who We Are",
+        "Antera is an authentic Indian restaurant chain in Sydney, Australia, celebrating the richness of regional India with grand feasts, signature combos and festive dining experiences.",
+        "At Antera, we believe dining is more than a meal; it is an experience. Located in the heart of Sydney at Riverstone, our restaurant brings together the rich culinary traditions of India with stylish dining, vibrant decor and attentive service.",
+        "Each dish is prepared with fresh ingredients, bold spices and the care you would expect in a home kitchen. Whether you are here for a relaxed lunch, a family dinner or a special celebration, Antera invites you to savour the moment."
+      ],
+      "listItems": [],
+      "ctas": [],
+      "text": "Who We Are Celebrating the Richness of India Antera is an authentic Indian restaurant chain in Sydney, Australia, celebrating the richness of regional India with grand feasts, signature combos and festive dining experiences. At Antera, we believe dining is more than a meal; it is an experience. Located in the heart of Sydney at Riverstone, our restaurant brings together the rich culinary traditions of India with stylish dining, vibrant decor and attentive service. Each dish is prepared with fresh ingredients, bold spices and the care you would expect in a home kitchen. Whether you are here for a relaxed lunch, a family dinner or a special celebration, Antera invites you to savour the moment."
+    },
+    {
+      "tag": "section",
+      "id": null,
+      "className": "section-pad",
+      "headings": [
+        {
+          "tag": "h2",
+          "text": "What keeps us inspired every day"
+        },
+        {
+          "tag": "h3",
+          "text": "What you should expect from Antera Riverstone"
+        }
+      ],
+      "paragraphs": [
+        "Our Driving Force",
+        "People can communicate through food; Antera Riverstone tells its story by sharing the rich culture of India through every dish. The dishes we offer allow every individual to travel and experience a distinct taste that is out of their norm. As such, we open the restaurant every day with the excitement to share a story of culture, to share our passion for food and appreciation for authenticity.",
+        "We are able to attain this goal with a team of chefs who have mastered the art of using a range of Indian spices and have learnt the Indian culinary art so that every dish is cooked to an Indian standard and presented in the Indian way. The menu is curated to give you a range of options, including for children and those with dietary choices. Our waiters are there to ensure that the dish you select is cooked based on how you would like to enjoy it. You can be ready to have a taste of food that offers excitement in your mouth."
+      ],
+      "listItems": [],
+      "ctas": [],
+      "text": "Our Driving Force What keeps us inspired every day People can communicate through food; Antera Riverstone tells its story by sharing the rich culture of India through every dish. The dishes we offer allow every individual to travel and experience a distinct taste that is out of their norm. As such, we open the restaurant every day with the excitement to share a story of culture, to share our passion for food and appreciation for authenticity. We are able to attain this goal with a team of chefs who have mastered the art of using a range of Indian spices and have learnt the Indian culinary art so that every dish is cooked to an Indian standard and presented in the Indian way. The menu is curated to give you a range of options, including for children and those with dietary choices. Our waiters are there to ensure that the dish you select is cooked based on how you would like to enjoy it. You can be ready to have a taste of food that offers excitement in your mouth. What you should expect from Antera Riverstone An opportunity to taste a range of dishes from our menu A time to experience something different about Indian food The atmosphere that slows you down to savor the moment An experience that allows you to learn about Indian food."
+    },
+    {
+      "tag": "section",
+      "id": null,
+      "className": "section-pad",
+      "headings": [],
+      "paragraphs": [],
+      "listItems": [],
+      "ctas": [],
+      "text": "1Sydney Location 80+Authentic Dishes 5000+Happy Guests 3Years of Excellence"
+    },
+    {
+      "tag": "section",
+      "id": null,
+      "className": "section-pad",
+      "headings": [
+        {
+          "tag": "h2",
+          "text": "The Antera Difference"
+        },
+        {
+          "tag": "h3",
+          "text": "100% Halal"
+        },
+        {
+          "tag": "h3",
+          "text": "Expert Chefs"
+        },
+        {
+          "tag": "h3",
+          "text": "Bold Spices"
+        },
+        {
+          "tag": "h3",
+          "text": "Award-Worthy"
+        },
+        {
+          "tag": "h3",
+          "text": "Event Catering"
+        },
+        {
+          "tag": "h3",
+          "text": "Riverstone, Sydney"
+        }
+      ],
+      "paragraphs": [
+        "What Sets Us Apart",
+        "All our meats are certified Halal, prepared with care and respect for our guests' dietary needs.",
+        "Our chefs bring decades of regional Indian culinary expertise from across the subcontinent.",
+        "We grind our own spice blends fresh daily - no shortcuts, only authentic flavours.",
+        "Consistently rated as one of Sydney's best Indian restaurants by our loyal guests.",
+        "From intimate gatherings to weddings for 500 - we make every event delicious.",
+        "Bringing Antera's magic to the heart of Riverstone."
+      ],
+      "listItems": [],
+      "ctas": [],
+      "text": "What Sets Us Apart The Antera Difference 100% Halal All our meats are certified Halal, prepared with care and respect for our guests' dietary needs. Expert Chefs Our chefs bring decades of regional Indian culinary expertise from across the subcontinent. Bold Spices We grind our own spice blends fresh daily - no shortcuts, only authentic flavours. Award-Worthy Consistently rated as one of Sydney's best Indian restaurants by our loyal guests. Event Catering From intimate gatherings to weddings for 500 - we make every event delicious. Riverstone, Sydney Bringing Antera's magic to the heart of Riverstone."
+    },
+    {
+      "tag": "section",
+      "id": null,
+      "className": "section-pad",
+      "headings": [
+        {
+          "tag": "h2",
+          "text": "Questions About Antera Riverstone"
+        }
+      ],
+      "paragraphs": [
+        "Frequently Asked Questions"
+      ],
+      "listItems": [],
+      "ctas": [
+        {
+          "tag": "button",
+          "text": "Do you have time restrictions for bookings?",
+          "href": null,
+          "className": "about-faq-btn"
+        },
+        {
+          "tag": "button",
+          "text": "What is the reservation process at Antera Riverstone?",
+          "href": null,
+          "className": "about-faq-btn"
+        },
+        {
+          "tag": "button",
+          "text": "Does Antera Riverstone do deliveries?",
+          "href": null,
+          "className": "about-faq-btn"
+        },
+        {
+          "tag": "button",
+          "text": "Are you able to prepare a table for around 10 people or more?",
+          "href": null,
+          "className": "about-faq-btn"
+        },
+        {
+          "tag": "button",
+          "text": "Is the menu mainly for Indian dishes?",
+          "href": null,
+          "className": "about-faq-btn"
+        }
+      ],
+      "text": "Frequently Asked Questions Questions About Antera Riverstone Do you have time restrictions for bookings? You can make a reservation from around 12 pm to 10 pm on weekdays and from around 11 am to 12 pm on weekends. What is the reservation process at Antera Riverstone? You can book a reservation on our website and fill in all your details; we will save a table for you. Does Antera Riverstone do deliveries? Yes, we provide deliveries. You can check out our website. Are you able to prepare a table for around 10 people or more? It is possible for you to make a reservation for more than 10 people; you can send the details on our website. Is the menu mainly for Indian dishes? Yes, the menu mainly offers Indian food."
+    },
+    {
+      "tag": "section",
+      "id": null,
+      "className": "section-pad",
+      "headings": [
+        {
+          "tag": "h2",
+          "text": "Come Experience Antera"
+        }
+      ],
+      "paragraphs": [
+        "We'd love to have you. Reserve your table today and let us take you on a culinary journey through regional India."
+      ],
+      "listItems": [],
+      "ctas": [
+        {
+          "tag": "a",
+          "text": "Reserve a Table",
+          "href": "/reservation",
+          "className": "btn btn-primary"
+        },
+        {
+          "tag": "a",
+          "text": "View Our Menu",
+          "href": "/menu",
+          "className": "btn btn-outline"
+        }
+      ],
+      "text": "Come Experience Antera We'd love to have you. Reserve your table today and let us take you on a culinary journey through regional India. Reserve a Table View Our Menu"
+    }
+  ],
+  "mainText": "Home Menu Veg Starters Non Veg Starters Kababs & Tikkas Soups Indo Chinese Mains - Veg Indo Chinese Mains - Non Veg Dosa (Lunch Only) Kids Menu Veg Curries Non Veg Curries Weekday Lunch Thali Antera Signature Combos Biryanis - Non Veg Biryanis - Veg Breads Rice Antera Grand Feast Desserts Beverages Mocktails Cocktails Beers Spirits Wines Our Story Gallery Catering & Events Function Centre Franchise Contact 📅 Reserve Table Our Heritage & Passion Antera Riverstone: The Home Of Rich Indian Dishes in Sydney Home›About Us Take time to understand why we do what we do every day. The Essence of True Authenticity The beauty of Indian food is to be explored and savored by different races. The fusion of a range of aromatic spices and the art of using a range of different cooking skills that have been practiced for centuries by Indians and passed down to generations is the essence of true authenticity that Antera Riverstone envisions offering to every individual who decides to dine with us. It is established as an Indian restaurant chain in Sydney, Australia, where you can embrace the ambiance, the food and the culture. Our everyday speciality is offering you the taste of Indian food, presented in a distinct range of both veg and non-veg classic dishes. Our menu is set for you to explore starters, main courses, as well as desserts, with a range of international beverages, intentionally made for all types of people, especially if you love exploring food. The Antera Riverstone ambiance offers you a timeless environment to relax, sip a glass of your choice, and allow every bite of your selected Indian dish to fill you with satisfaction and excitement. Who We Are Celebrating the Richness of India Antera is an authentic Indian restaurant chain in Sydney, Australia, celebrating the richness of regional India with grand feasts, signature combos and festive dining experiences. At Antera, we believe dining is more than a meal; it is an experience. Located in the heart of Sydney at Riverstone, our restaurant brings together the rich culinary traditions of India with stylish dining, vibrant decor and attentive service. Each dish is prepared with fresh ingredients, bold spices and the care you would expect in a home kitchen. Whether you are here for a relaxed lunch, a family dinner or a special celebration, Antera invites you to savour the moment. Our Driving Force What keeps us inspired every day People can communicate through food; Antera Riverstone tells its story by sharing the rich culture of India through every dish. The dishes we offer allow every individual to travel and experience a distinct taste that is out of their norm. As such, we open the restaurant every day with the excitement to share a story of culture, to share our passion for food and appreciation for authenticity. We are able to attain this goal with a team of chefs who have mastered the art of using a range of Indian spices and have learnt the Indian culinary art so that every dish is cooked to an Indian standard and presented in the Indian way. The menu is curated to give you a range of options, including for children and those with dietary choices. Our waiters are there to ensure that the dish you select is cooked based on how you would like to enjoy it. You can be ready to have a taste of food that offers excitement in your mouth. What you should expect from Antera Riverstone An opportunity to taste a range of dishes from our menu A time to experience something different about Indian food The atmosphere that slows you down to savor the moment An experience that allows you to learn about Indian food. 1Sydney Location 80+Authentic Dishes 5000+Happy Guests 3Years of Excellence What Sets Us Apart The Antera Difference 100% Halal All our meats are certified Halal, prepared with care and respect for our guests' dietary needs. Expert Chefs Our chefs bring decades of regional Indian culinary expertise from across the subcontinent. Bold Spices We grind our own spice blends fresh daily - no shortcuts, only authentic flavours. Award-Worthy Consistently rated as one of Sydney's best Indian restaurants by our loyal guests. Event Catering From intimate gatherings to weddings for 500 - we make every event delicious. Riverstone, Sydney Bringing Antera's magic to the heart of Riverstone. Frequently Asked Questions Questions About Antera Riverstone Do you have time restrictions for bookings? You can make a reservation from around 12 pm to 10 pm on weekdays and from around 11 am to 12 pm on weekends. What is the reservation process at Antera Riverstone? You can book a reservation on our website and fill in all your details; we will save a table for you. Does Antera Riverstone do deliveries? Yes, we provide deliveries. You can check out our website. Are you able to prepare a table for around 10 people or more? It is possible for you to make a reservation for more than 10 people; you can send the details on our website. Is the menu mainly for Indian dishes? Yes, the menu mainly offers Indian food. Come Experience Antera We'd love to have you. Reserve your table today and let us take you on a culinary journey through regional India. Reserve a Table View Our Menu Floating Buttons Container --> Online Order Download Menu × ← →",
+  "forms": [
+    {
+      "id": null,
+      "className": "newsletter-form",
+      "action": "/ajax/subscribe.php",
+      "method": "POST",
+      "fields": [
+        {
+          "tag": "input",
+          "type": "hidden",
+          "name": "csrf_token",
+          "id": null,
+          "placeholder": null,
+          "required": false,
+          "value": "8b47054216bbb4e00ce2223105c21c76fd43750bb0acca45069e5245d613036d"
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "website_url_hp",
+          "id": null,
+          "placeholder": null,
+          "required": false,
+          "value": null
+        },
+        {
+          "tag": "input",
+          "type": "hidden",
+          "name": "form_start_time",
+          "id": null,
+          "placeholder": null,
+          "required": false,
+          "value": "1797578994"
+        },
+        {
+          "tag": "input",
+          "type": "email",
+          "name": "email",
+          "id": null,
+          "placeholder": "Your email address",
+          "required": true,
+          "value": null
+        },
+        {
+          "tag": "button",
+          "type": "submit",
+          "name": null,
+          "id": null,
+          "placeholder": null,
+          "required": false,
+          "value": null,
+          "text": "Join"
+        }
+      ]
+    }
+  ],
+  "links": {
+    "internal": [
+      "https://antera.com.au/",
+      "https://antera.com.au/about",
+      "https://antera.com.au/assets/images/menu/Latest-menu.pdf",
+      "https://antera.com.au/blog/",
+      "https://antera.com.au/catering",
+      "https://antera.com.au/contact",
+      "https://antera.com.au/franchise",
+      "https://antera.com.au/function-centre",
+      "https://antera.com.au/gallery",
+      "https://antera.com.au/menu",
+      "https://antera.com.au/menu?category=antera-grand-feast",
+      "https://antera.com.au/menu?category=antera-signature-combos",
+      "https://antera.com.au/menu?category=beers",
+      "https://antera.com.au/menu?category=beverages",
+      "https://antera.com.au/menu?category=biryanis-non-veg",
+      "https://antera.com.au/menu?category=biryanis-veg",
+      "https://antera.com.au/menu?category=breads",
+      "https://antera.com.au/menu?category=cocktails",
+      "https://antera.com.au/menu?category=desserts",
+      "https://antera.com.au/menu?category=dosa-lunch-only",
+      "https://antera.com.au/menu?category=indo-chinese-mains-non-veg",
+      "https://antera.com.au/menu?category=indo-chinese-mains-veg",
+      "https://antera.com.au/menu?category=kababs-tikkas",
+      "https://antera.com.au/menu?category=kids-menu",
+      "https://antera.com.au/menu?category=mocktails",
+      "https://antera.com.au/menu?category=non-veg-curries",
+      "https://antera.com.au/menu?category=non-veg-starters",
+      "https://antera.com.au/menu?category=rice",
+      "https://antera.com.au/menu?category=soups",
+      "https://antera.com.au/menu?category=spirits",
+      "https://antera.com.au/menu?category=veg-curries",
+      "https://antera.com.au/menu?category=veg-starters",
+      "https://antera.com.au/menu?category=weekday-lunch-thali",
+      "https://antera.com.au/menu?category=wines",
+      "https://antera.com.au/reservation"
+    ],
+    "external": [
+      "https://flymediatech.com/",
+      "https://orderonline-antera.twirll.com/order-online/menu",
+      "https://wa.me/61481552666",
+      "https://www.facebook.com/people/Antera-Riverstone/61578949727535/",
+      "https://www.instagram.com/anterariverstone/",
+      "https://www.tiktok.com/@antera.riverstone"
+    ],
+    "tel": [
+      "tel:+61481552666",
+      "tel:0286052666"
+    ],
+    "mailto": [
+      "mailto:anterariv@gmail.com"
+    ]
+  },
+  "media": [
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/logo.png",
+      "localPath": "/assets/images/logo.png",
+      "alt": "Antera",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_biryani.jpg",
+      "localPath": "/assets/images/dishes/chicken_biryani.jpg",
+      "alt": "Category Preview",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/bg/ingredients.jpg",
+      "localPath": "/assets/images/bg/ingredients.jpg",
+      "alt": "Fresh spices and ingredients at Antera Riverstone",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/grill_platter.jpg",
+      "localPath": "/assets/images/dishes/grill_platter.jpg",
+      "alt": "Antera Grills and Signature Dishes",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/svg/mandala.png",
+      "localPath": "/assets/svg/mandala.png",
+      "alt": "",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/svg/handi.png",
+      "localPath": "/assets/svg/handi.png",
+      "alt": "",
+      "title": null,
+      "width": "120",
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/svg/saffron.png",
+      "localPath": "/assets/svg/saffron.png",
+      "alt": "",
+      "title": null,
+      "width": "80",
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/gobi_65_chilli.jpg",
+      "localPath": "/assets/images/dishes/gobi_65_chilli.jpg",
+      "alt": "Veg Starters"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_65_chilli.jpg",
+      "localPath": "/assets/images/dishes/chicken_65_chilli.jpg",
+      "alt": "Non Veg Starters"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/tandoori_chicken.jpg",
+      "localPath": "/assets/images/dishes/tandoori_chicken.jpg",
+      "alt": "Kababs & Tikkas"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/manchow_soup_new.jpg",
+      "localPath": "/assets/images/dishes/manchow_soup_new.jpg",
+      "alt": "Soups"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/veg_manchurian.jpg",
+      "localPath": "/assets/images/dishes/veg_manchurian.jpg",
+      "alt": "Indo Chinese Mains - Veg"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_chilli.jpg",
+      "localPath": "/assets/images/dishes/chicken_chilli.jpg",
+      "alt": "Indo Chinese Mains - Non Veg"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/dosa_varieties.jpg",
+      "localPath": "/assets/images/dishes/dosa_varieties.jpg",
+      "alt": "Dosa (Lunch Only)"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_nuggets.jpg",
+      "localPath": "/assets/images/dishes/chicken_nuggets.jpg",
+      "alt": "Kids Menu"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/palak_paneer.jpg",
+      "localPath": "/assets/images/dishes/palak_paneer.jpg",
+      "alt": "Veg Curries"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/mutton_curry.jpg",
+      "localPath": "/assets/images/dishes/mutton_curry.jpg",
+      "alt": "Non Veg Curries"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/feast_thali_mutton.jpg",
+      "localPath": "/assets/images/dishes/feast_thali_mutton.jpg",
+      "alt": "Weekday Lunch Thali"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/combo_pakodi_korma.jpg",
+      "localPath": "/assets/images/dishes/combo_pakodi_korma.jpg",
+      "alt": "Antera Signature Combos"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_biryani.jpg",
+      "localPath": "/assets/images/dishes/chicken_biryani.jpg",
+      "alt": "Biryanis - Non Veg"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/mix_veg_biryani.jpg",
+      "localPath": "/assets/images/dishes/mix_veg_biryani.jpg",
+      "alt": "Biryanis - Veg"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/garlic_naan.jpg",
+      "localPath": "/assets/images/dishes/garlic_naan.jpg",
+      "alt": "Breads"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/jeera_rice.jpg",
+      "localPath": "/assets/images/dishes/jeera_rice.jpg",
+      "alt": "Rice"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/grand_feast.jpg",
+      "localPath": "/assets/images/dishes/grand_feast.jpg",
+      "alt": "Antera Grand Feast"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/gulab_jamun.jpg",
+      "localPath": "/assets/images/dishes/gulab_jamun.jpg",
+      "alt": "Desserts"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/mango_lassi.jpg",
+      "localPath": "/assets/images/dishes/mango_lassi.jpg",
+      "alt": "Beverages"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/lychee_cocktail.jpg",
+      "localPath": "/assets/images/dishes/lychee_cocktail.jpg",
+      "alt": "Mocktails"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/long_island_cocktail.jpg",
+      "localPath": "/assets/images/dishes/long_island_cocktail.jpg",
+      "alt": "Cocktails"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/beer_bottles.jpg",
+      "localPath": "/assets/images/dishes/beer_bottles.jpg",
+      "alt": "Beers"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chivas.jpg",
+      "localPath": "/assets/images/dishes/chivas.jpg",
+      "alt": "Spirits"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/brut_cuvee.jpg",
+      "localPath": "/assets/images/dishes/brut_cuvee.jpg",
+      "alt": "Wines"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/nalli_biryani.jpg",
+      "localPath": "/assets/images/dishes/nalli_biryani.jpg",
+      "alt": "Best Sellers"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/paneer_masala.jpg",
+      "localPath": "/assets/images/dishes/paneer_masala.jpg",
+      "alt": "Vegetarian"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/guntur_chicken.jpg",
+      "localPath": "/assets/images/dishes/guntur_chicken.jpg",
+      "alt": "Spicy Picks"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/mutton_biryani.jpg",
+      "localPath": "/assets/images/dishes/mutton_biryani.jpg",
+      "alt": "Signature Combos"
+    },
+    {
+      "type": "pdf",
+      "url": "https://antera.com.au/assets/images/menu/Latest-menu.pdf",
+      "localPath": "/assets/images/menu/Latest-menu.pdf",
+      "label": "Download Menu"
+    },
+    {
+      "type": "css-inline-url",
+      "url": "https://antera.com.au/assets/images/bg/spices_hero.jpg",
+      "localPath": "/assets/images/bg/spices_hero.jpg"
+    }
+  ],
+  "stylesheets": [
+    "/assets/css/style.css",
+    "/assets/css/animations.css",
+    "/assets/css/banner.css"
+  ],
+  "scripts": [
+    "https://www.googletagmanager.com/gtag/js?id=G-J8919308CE",
+    "/assets/js/main.js"
+  ]
+}

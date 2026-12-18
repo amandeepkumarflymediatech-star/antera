@@ -1,0 +1,681 @@
+{
+  "url": "https://antera.com.au/blog/indian-desserts-beyond-gulab-jamun-a-guide-to-textures-flavours-and-festive-sweets",
+  "route": "/blog/indian-desserts-beyond-gulab-jamun-a-guide-to-textures-flavours-and-festive-sweets",
+  "pathname": "/blog/indian-desserts-beyond-gulab-jamun-a-guide-to-textures-flavours-and-festive-sweets",
+  "query": {},
+  "status": 200,
+  "finalUrl": "https://antera.com.au/blog/indian-desserts-beyond-gulab-jamun-a-guide-to-textures-flavours-and-festive-sweets",
+  "redirected": false,
+  "rawHtmlFile": "raw-html/blog/indian-desserts-beyond-gulab-jamun-a-guide-to-textures-flavours-and-festive-sweets.html",
+  "seo": {
+    "title": "Indian Desserts Beyond Gulab Jamun: Wedding & Festive Sweets | Antera",
+    "description": "Explore Indian desserts beyond gulab jamun, including kulfi, shahi tukda, phirni, halwa and modern festive variations for weddings and celebrations.",
+    "keywords": null,
+    "robots": "noindex, follow",
+    "author": null,
+    "viewport": "width=device-width, initial-scale=1.0",
+    "canonical": "https://antera.com.au/blog/indian-desserts-beyond-gulab-jamun-a-guide-to-textures-flavours-and-festive-sweets",
+    "openGraph": {
+      "og:title": "Indian Dessert Ideas With Different Textures, Flavours and Traditions",
+      "og:description": "Discover a mix of classic and contemporary Indian sweets suited to weddings, parties and festive menus, from creamy puddings to chilled kulfi.",
+      "og:type": "article",
+      "og:url": "https://antera.com.au/blog/indian-desserts-beyond-gulab-jamun-a-guide-to-textures-flavours-and-festive-sweets",
+      "og:image": "/assets/uploads/blog/30d57eed9dfdc8877d324de440fe3b8e.png"
+    },
+    "twitter": {},
+    "icons": [
+      {
+        "rel": "icon",
+        "type": "image/png",
+        "sizes": null,
+        "href": "/assets/images/logo.png"
+      }
+    ],
+    "alternates": [],
+    "otherMeta": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "@id": "https://antera.com.au/#restaurant",
+        "name": "Antera Riverstone",
+        "url": "https://antera.com.au/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://antera.com.au/assets/images/logo.png"
+        },
+        "description": "Antera Riverstone is an Indian restaurant in Riverstone, NSW, serving authentic Indian cuisine for lunch, dinner, family dining, celebrations and catered events.",
+        "telephone": "+61 2 8605 2666",
+        "email": "anterariv@gmail.com",
+        "servesCuisine": "Indian",
+        "menu": "https://antera.com.au/menu",
+        "acceptsReservations": true,
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "50 Garfield Road East",
+          "addressLocality": "Riverstone",
+          "addressRegion": "NSW",
+          "postalCode": "2765",
+          "addressCountry": "AU"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "https://schema.org/Monday",
+              "https://schema.org/Tuesday",
+              "https://schema.org/Wednesday",
+              "https://schema.org/Thursday",
+              "https://schema.org/Friday"
+            ],
+            "opens": "12:00",
+            "closes": "22:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "https://schema.org/Saturday",
+              "https://schema.org/Sunday"
+            ],
+            "opens": "11:00",
+            "closes": "23:59"
+          }
+        ],
+        "potentialAction": {
+          "@type": "ReserveAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://antera.com.au/reservation",
+            "inLanguage": "en-AU",
+            "actionPlatform": [
+              "https://schema.org/DesktopWebPlatform",
+              "https://schema.org/MobileWebPlatform"
+            ]
+          },
+          "result": {
+            "@type": "FoodEstablishmentReservation",
+            "name": "Reserve a table at Antera Riverstone"
+          }
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Indian Desserts Beyond Gulab Jamun: A Guide to Textures, Flavours and Festive Sweets",
+        "description": "Explore Indian desserts beyond gulab jamun, including kulfi, shahi tukda, phirni, halwa and modern festive variations for weddings and celebrations.",
+        "author": {
+          "@type": "Organization",
+          "name": "Antera Restaurant"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Antera Restaurant",
+          "url": "https://antera.com.au"
+        }
+      }
+    ]
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "id": null,
+      "className": "post-hero-title",
+      "text": "Indian Desserts Beyond Gulab Jamun: A Guide to Textures, Flavours and Festive Sweets"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": null,
+      "text": "More from Antera"
+    }
+  ],
+  "sections": [
+    {
+      "tag": "article",
+      "id": null,
+      "className": "blog-post",
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Indian Desserts Beyond Gulab Jamun: A Guide to Textures, Flavours and Festive Sweets"
+        },
+        {
+          "tag": "h2",
+          "text": "More from Antera"
+        }
+      ],
+      "paragraphs": [
+        "Explore Indian desserts beyond gulab jamun, including kulfi, shahi tukda, phirni, halwa and modern festive variations for weddings and celebrations.",
+        "Whether you attend a large wedding or a small party at an Indian celebration, once the dinner is served, you may have noticed that most guests make a beeline for dessert stalls. It is common at Indian parties because who does not love to eat a little sweet amid the festivities, right? You may observe in Indian functions that most people are attracted to gulab jamun among the other sweets.",
+        "Are you interested in exploring something unique, like an Indian dessert guide that gives a creative makeover to the classics?",
+        "Indian festivals are incomplete without the tray of a wide range of colourful and mouthwatering sweets. If you notice the diverse variety of Indian sweet dishes, you surely wonder exactly how many sweets actually exist in India.",
+        "In this blog, you may get to know Indian dessert guides and dive into special wedding desserts that may go beyond the usual classic Gulab jamun. These sweets mix up nostalgia and a sense of indulgence that today’s couples and guests truly appreciate.",
+        "Mango Shortcake",
+        "You may have heard many times about strawberry shortcakes, but now meet mangocake, a dessert that is perfect for summer weddings when an ample amount of mangoes are in season. This dish is a mixture of the fruity sweetness of Indian mangoes and elegant layers of Western, buttery shortcake.",
+        "Gulkand Kulfi",
+        "Gulkand kulfi is another summer dish that is made with rose petals that infuse the traditional kulfi with a magnificent aroma. This chilled dessert with rose preserve is elegant enough for weddings or Indian parties to get attention from all corners. The rose present in the kulfi gives it a royal touch while keeping the dessert light and refreshing.",
+        "Shahi Tukda",
+        "Shahi tukda is a Mughlai delight that is made by soaking crispy bread in cardamom flavoured Rabdi. Shahi tukda has been a wedding staple dessert for generations and represents the royal feast. The contrast between the crispy bread and creamy rabri makes the textural experience that welcomes guests to want more.",
+        "Qubaani Ka Meetha",
+        "This is also called Khubani ka meetha, which is made of dried apricots and originated in Hyderabad, India. This traditional dessert represents the influence of Central Asian cuisine on Indian Weddings. Qubani ka meetha is garnished with almonds and apricots; however, traditionally, this dessert was garnished with malai, but today it is sometimes topped with custard or ice cream.",
+        "Rose Phirni Parfait",
+        "Rose Phirni is a rice pudding that is loved by Indian people, and this dessert is a mixture of rice and milk along with fragrant rose petals. To transform this pudding into a parfait, fresh fruits, nuts and crushed biscuits are used. All these things make it a visually stunning dish that is perfect for modern weddings; however, it is served in individual glasses, which makes it more elegant and easy to serve.",
+        "Butterscotch Halwa",
+        "This halwa is a recent addition and is made with brown sugar and butter, and it includes cream and vanilla essence. In this dish, you can get the desi halwa, which is usually made with mawa, ghee and sugar, with the sweetness of butterscotch, while this dish is perfect for winters.",
+        "Paan Truffles",
+        "Basically, this is a cheesecake along with crushed biscuits; however, to make this dish fresh, betel leaves are mixed with rosy gulkand. The inner core of the dish is sweet and flavoured with paan, and the balls are coated with melted chocolate. Moreover, to match the colour of paan leaves, the truffles are coated with white melted chocolate and dyed green. After being dipped, the balls are garnished with crushed saunf and rose petals along with silver nuts to give them that classic meetha paan finish.",
+        "Conclusion",
+        "The functions of Indian families are all about abundance and celebrations, including memorable failovers; then why is the dessert table only decorated with gulab jamun? Various options include floral chilled gulkand kulfi, shahi tukda, and malpua with rabri, and many more.",
+        "In this modern era, wedding desserts strike an amazing balance with creativity, and these thoughtfully presented sweets not only provide visual appeal but also offer guests a wide range of sweets.",
+        "If you are hosting an Indian family wedding in Sydney, you can get an Indian dessert guide in Riverstone, as this will help you know various Indian desserts beyond gulab jamun.",
+        "However, if you have any Indian dessert guide questions in your mind, then you can visit Antera. In our menu, you can get diverse options for dessert, from rice pudding to rasmalai and a special dessert for the week. Just make a reservation to experience different types of desserts at different events or gatherings.",
+        "FAQs",
+        "Do you have Indian wedding sweets for winters?",
+        "Yes, you can contact us for all types of winter desserts, as our chefs are experts in preparing any type of Indian sweets, including gajar ka halwa and gond ka ladoo.",
+        "Why do sweets play a significant role in Indian weddings?",
+        "Indian functions are incomplete without sweets because desserts contribute sweetness and happiness to every Indian function.",
+        "How much mithai do I need to order for my wedding guests?",
+        "You can estimate 150 to 200 grams of mithai per guest at your wedding, and based on this, you can multiply it by the number of guests arriving at your wedding.",
+        "Is it a good idea to add different sweets in wedding gift boxes?",
+        "Yes, you can design gift boxes by adding ladoo and peda with kaju katli, as this gives guests texture contrast with flavour overlap.",
+        "Keep exploring"
+      ],
+      "listItems": [],
+      "ctas": [
+        {
+          "tag": "a",
+          "text": "guests",
+          "href": "https://antera.com.au/about-us",
+          "className": null
+        },
+        {
+          "tag": "a",
+          "text": "Indian dessert",
+          "href": "https://antera.com.au/menu",
+          "className": null
+        },
+        {
+          "tag": "a",
+          "text": "festivals",
+          "href": "https://antera.com.au/blog",
+          "className": null
+        },
+        {
+          "tag": "a",
+          "text": "weddings",
+          "href": "https://antera.com.au/function-centre",
+          "className": null
+        },
+        {
+          "tag": "a",
+          "text": "Antera",
+          "href": "https://antera.com.au/",
+          "className": null
+        },
+        {
+          "tag": "a",
+          "text": "← Back to all blogs",
+          "href": "/blog/",
+          "className": null
+        },
+        {
+          "tag": "a",
+          "text": "Stories Too Much Curry Or Not Enough Naan? How Much Indian Takeout To Order, Depending On The Number Of Members? Nov 13, 2026",
+          "href": "/blog/too-much-curry-or-not-enough-naan-how-much-indian-takeout-to-order-depending-on-the-number-of-members",
+          "className": "post-related-slide"
+        },
+        {
+          "tag": "a",
+          "text": "Stories Ordering Indian Food Guide: How to Order a Balanced Indian Meal for the First Time Oct 24, 2026",
+          "href": "/blog/ordering-indian-food-guide-how-to-order-a-balanced-indian-meal-for-the-first-time",
+          "className": "post-related-slide"
+        },
+        {
+          "tag": "a",
+          "text": "Indian food Indian Wedding Catering: Comprehensive Guide To Indian Wedding Food Dec 7, 2026",
+          "href": "/blog/indian-wedding-catering-comprehensive-guide-to-indian-wedding-food",
+          "className": "post-related-slide"
+        },
+        {
+          "tag": "a",
+          "text": "Indian Food How to Choose Your Spice Level at an Indian Restaurant Without Losing the Flavour Oct 19, 2026",
+          "href": "/blog/how-to-choose-your-spice-level-at-an-indian-restaurant-without-losing-the-flavour",
+          "className": "post-related-slide"
+        },
+        {
+          "tag": "a",
+          "text": "Indian Food How To Order Indian Food For Easy Group Sharing? Sep 23, 2026",
+          "href": "/blog/how-to-order-indian-food-for-easy-group-sharing",
+          "className": "post-related-slide"
+        },
+        {
+          "tag": "button",
+          "text": "←",
+          "href": null,
+          "className": null
+        },
+        {
+          "tag": "button",
+          "text": "→",
+          "href": null,
+          "className": null
+        }
+      ],
+      "text": "Indian Desserts Beyond Gulab Jamun: A Guide to Textures, Flavours and Festive Sweets Nov 10, 2026 · 5 min read · 91 views Explore Indian desserts beyond gulab jamun, including kulfi, shahi tukda, phirni, halwa and modern festive variations for weddings and celebrations. Whether you attend a large wedding or a small party at an Indian celebration, once the dinner is served, you may have noticed that most guests make a beeline for dessert stalls. It is common at Indian parties because who does not love to eat a little sweet amid the festivities, right? You may observe in Indian functions that most people are attracted to gulab jamun among the other sweets. Are you interested in exploring something unique, like an Indian dessert guide that gives a creative makeover to the classics?Indian festivals are incomplete without the tray of a wide range of colourful and mouthwatering sweets. If you notice the diverse variety of Indian sweet dishes, you surely wonder exactly how many sweets actually exist in India. In this blog, you may get to know Indian dessert guides and dive into special wedding desserts that may go beyond the usual classic Gulab jamun. These sweets mix up nostalgia and a sense of indulgence that today’s couples and guests truly appreciate. Mango ShortcakeYou may have heard many times about strawberry shortcakes, but now meet mangocake, a dessert that is perfect for summer weddings when an ample amount of mangoes are in season. This dish is a mixture of the fruity sweetness of Indian mangoes and elegant layers of Western, buttery shortcake. Gulkand KulfiGulkand kulfi is another summer dish that is made with rose petals that infuse the traditional kulfi with a magnificent aroma. This chilled dessert with rose preserve is elegant enough for weddings or Indian parties to get attention from all corners. The rose present in the kulfi gives it a royal touch while keeping the dessert light and refreshing. Shahi TukdaShahi tukda is a Mughlai delight that is made by soaking crispy bread in cardamom flavoured Rabdi. Shahi tukda has been a wedding staple dessert for generations and represents the royal feast. The contrast between the crispy bread and creamy rabri makes the textural experience that welcomes guests to want more. Qubaani Ka MeethaThis is also called Khubani ka meetha, which is made of dried apricots and originated in Hyderabad, India. This traditional dessert represents the influence of Central Asian cuisine on Indian Weddings. Qubani ka meetha is garnished with almonds and apricots; however, traditionally, this dessert was garnished with malai, but today it is sometimes topped with custard or ice cream.Rose Phirni Parfait Rose Phirni is a rice pudding that is loved by Indian people, and this dessert is a mixture of rice and milk along with fragrant rose petals. To transform this pudding into a parfait, fresh fruits, nuts and crushed biscuits are used. All these things make it a visually stunning dish that is perfect for modern weddings; however, it is served in individual glasses, which makes it more elegant and easy to serve. Butterscotch Halwa This halwa is a recent addition and is made with brown sugar and butter, and it includes cream and vanilla essence. In this dish, you can get the desi halwa, which is usually made with mawa, ghee and sugar, with the sweetness of butterscotch, while this dish is perfect for winters. Paan Truffles Basically, this is a cheesecake along with crushed biscuits; however, to make this dish fresh, betel leaves are mixed with rosy gulkand. The inner core of the dish is sweet and flavoured with paan, and the balls are coated with melted chocolate. Moreover, to match the colour of paan leaves, the truffles are coated with white melted chocolate and dyed green. After being dipped, the balls are garnished with crushed saunf and rose petals along with silver nuts to give them that classic meetha paan finish. Conclusion The functions of Indian families are all about abundance and celebrations, including memorable failovers; then why is the dessert table only decorated with gulab jamun? Various options include floral chilled gulkand kulfi, shahi tukda, and malpua with rabri, and many more. In this modern era, wedding desserts strike an amazing balance with creativity, and these thoughtfully presented sweets not only provide visual appeal but also offer guests a wide range of sweets. If you are hosting an Indian family wedding in Sydney, you can get an Indian dessert guide in Riverstone, as this will help you know various Indian desserts beyond gulab jamun. However, if you have any Indian dessert guide questions in your mind, then you can visit Antera. In our menu, you can get diverse options for dessert, from rice pudding to rasmalai and a special dessert for the week. Just make a reservation to experience different types of desserts at different events or gatherings. FAQsDo you have Indian wedding sweets for winters? Yes, you can contact us for all types of winter desserts, as our chefs are experts in preparing any type of Indian sweets, including gajar ka halwa and gond ka ladoo. Why do sweets play a significant role in Indian weddings? Indian functions are incomplete without sweets because desserts contribute sweetness and happiness to every Indian function. How much mithai do I need to order for my wedding guests? You can estimate 150 to 200 grams of mithai per guest at your wedding, and based on this, you can multiply it by the number of guests arriving at your wedding.Is it a good idea to add different sweets in wedding gift boxes? Yes, you can design gift boxes by adding ladoo and peda with kaju katli, as this gives guests texture contrast with flavour overlap. ← Back to all blogs Keep exploring More from Antera Stories Too Much Curry Or Not Enough Naan? How Much Indian Takeout To Order, Depending On The Number Of Members? Nov 13, 2026 Stories Ordering Indian Food Guide: How to Order a Balanced Indian Meal for the First Time Oct 24, 2026 Indian food Indian Wedding Catering: Comprehensive Guide To Indian Wedding Food Dec 7, 2026 Indian Food How to Choose Your Spice Level at an Indian Restaurant Without Losing the Flavour Oct 19, 2026 Indian Food How To Order Indian Food For Easy Group Sharing? Sep 23, 2026 ← 5 stories →"
+    }
+  ],
+  "mainText": "Home Menu Veg Starters Non Veg Starters Kababs & Tikkas Soups Indo Chinese Mains - Veg Indo Chinese Mains - Non Veg Dosa (Lunch Only) Kids Menu Veg Curries Non Veg Curries Weekday Lunch Thali Antera Signature Combos Biryanis - Non Veg Biryanis - Veg Breads Rice Antera Grand Feast Desserts Beverages Mocktails Cocktails Beers Spirits Wines Our Story Gallery Catering & Events Function Centre Franchise Contact 📅 Reserve Table Explore Indian desserts beyond gulab jamun, including kulfi, shahi tukda, phirni, halwa and modern festive variations for weddings and celebrations. Whether you attend a large wedding or a small party at an Indian celebration, once the dinner is served, you may have noticed that most guests make a beeline for dessert stalls. It is common at Indian parties because who does not love to eat a little sweet amid the festivities, right? You may observe in Indian functions that most people are attracted to gulab jamun among the other sweets. Are you interested in exploring something unique, like an Indian dessert guide that gives a creative makeover to the classics?Indian festivals are incomplete without the tray of a wide range of colourful and mouthwatering sweets. If you notice the diverse variety of Indian sweet dishes, you surely wonder exactly how many sweets actually exist in India. In this blog, you may get to know Indian dessert guides and dive into special wedding desserts that may go beyond the usual classic Gulab jamun. These sweets mix up nostalgia and a sense of indulgence that today’s couples and guests truly appreciate. Mango ShortcakeYou may have heard many times about strawberry shortcakes, but now meet mangocake, a dessert that is perfect for summer weddings when an ample amount of mangoes are in season. This dish is a mixture of the fruity sweetness of Indian mangoes and elegant layers of Western, buttery shortcake. Gulkand KulfiGulkand kulfi is another summer dish that is made with rose petals that infuse the traditional kulfi with a magnificent aroma. This chilled dessert with rose preserve is elegant enough for weddings or Indian parties to get attention from all corners. The rose present in the kulfi gives it a royal touch while keeping the dessert light and refreshing. Shahi TukdaShahi tukda is a Mughlai delight that is made by soaking crispy bread in cardamom flavoured Rabdi. Shahi tukda has been a wedding staple dessert for generations and represents the royal feast. The contrast between the crispy bread and creamy rabri makes the textural experience that welcomes guests to want more. Qubaani Ka MeethaThis is also called Khubani ka meetha, which is made of dried apricots and originated in Hyderabad, India. This traditional dessert represents the influence of Central Asian cuisine on Indian Weddings. Qubani ka meetha is garnished with almonds and apricots; however, traditionally, this dessert was garnished with malai, but today it is sometimes topped with custard or ice cream.Rose Phirni Parfait Rose Phirni is a rice pudding that is loved by Indian people, and this dessert is a mixture of rice and milk along with fragrant rose petals. To transform this pudding into a parfait, fresh fruits, nuts and crushed biscuits are used. All these things make it a visually stunning dish that is perfect for modern weddings; however, it is served in individual glasses, which makes it more elegant and easy to serve. Butterscotch Halwa This halwa is a recent addition and is made with brown sugar and butter, and it includes cream and vanilla essence. In this dish, you can get the desi halwa, which is usually made with mawa, ghee and sugar, with the sweetness of butterscotch, while this dish is perfect for winters. Paan Truffles Basically, this is a cheesecake along with crushed biscuits; however, to make this dish fresh, betel leaves are mixed with rosy gulkand. The inner core of the dish is sweet and flavoured with paan, and the balls are coated with melted chocolate. Moreover, to match the colour of paan leaves, the truffles are coated with white melted chocolate and dyed green. After being dipped, the balls are garnished with crushed saunf and rose petals along with silver nuts to give them that classic meetha paan finish. Conclusion The functions of Indian families are all about abundance and celebrations, including memorable failovers; then why is the dessert table only decorated with gulab jamun? Various options include floral chilled gulkand kulfi, shahi tukda, and malpua with rabri, and many more. In this modern era, wedding desserts strike an amazing balance with creativity, and these thoughtfully presented sweets not only provide visual appeal but also offer guests a wide range of sweets. If you are hosting an Indian family wedding in Sydney, you can get an Indian dessert guide in Riverstone, as this will help you know various Indian desserts beyond gulab jamun. However, if you have any Indian dessert guide questions in your mind, then you can visit Antera. In our menu, you can get diverse options for dessert, from rice pudding to rasmalai and a special dessert for the week. Just make a reservation to experience different types of desserts at different events or gatherings. FAQsDo you have Indian wedding sweets for winters? Yes, you can contact us for all types of winter desserts, as our chefs are experts in preparing any type of Indian sweets, including gajar ka halwa and gond ka ladoo. Why do sweets play a significant role in Indian weddings? Indian functions are incomplete without sweets because desserts contribute sweetness and happiness to every Indian function. How much mithai do I need to order for my wedding guests? You can estimate 150 to 200 grams of mithai per guest at your wedding, and based on this, you can multiply it by the number of guests arriving at your wedding.Is it a good idea to add different sweets in wedding gift boxes? Yes, you can design gift boxes by adding ladoo and peda with kaju katli, as this gives guests texture contrast with flavour overlap. ← Back to all blogs Keep exploring More from Antera Stories Too Much Curry Or Not Enough Naan? How Much Indian Takeout To Order, Depending On The Number Of Members? Nov 13, 2026 Stories Ordering Indian Food Guide: How to Order a Balanced Indian Meal for the First Time Oct 24, 2026 Indian food Indian Wedding Catering: Comprehensive Guide To Indian Wedding Food Dec 7, 2026 Indian Food How to Choose Your Spice Level at an Indian Restaurant Without Losing the Flavour Oct 19, 2026 Indian Food How To Order Indian Food For Easy Group Sharing? Sep 23, 2026 ← 5 stories → Floating Buttons Container --> Online Order Download Menu × ← →",
+  "forms": [
+    {
+      "id": null,
+      "className": "newsletter-form",
+      "action": "/ajax/subscribe.php",
+      "method": "POST",
+      "fields": [
+        {
+          "tag": "input",
+          "type": "hidden",
+          "name": "csrf_token",
+          "id": null,
+          "placeholder": null,
+          "required": false,
+          "value": "37ab86ef0163572f06d02112f5c233640b11d23da5b5925cabcda5b643dcfd36"
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "website_url_hp",
+          "id": null,
+          "placeholder": null,
+          "required": false,
+          "value": null
+        },
+        {
+          "tag": "input",
+          "type": "hidden",
+          "name": "form_start_time",
+          "id": null,
+          "placeholder": null,
+          "required": false,
+          "value": "1797579000"
+        },
+        {
+          "tag": "input",
+          "type": "email",
+          "name": "email",
+          "id": null,
+          "placeholder": "Your email address",
+          "required": true,
+          "value": null
+        },
+        {
+          "tag": "button",
+          "type": "submit",
+          "name": null,
+          "id": null,
+          "placeholder": null,
+          "required": false,
+          "value": null,
+          "text": "Join"
+        }
+      ]
+    }
+  ],
+  "links": {
+    "internal": [
+      "https://antera.com.au/",
+      "https://antera.com.au/about",
+      "https://antera.com.au/about-us",
+      "https://antera.com.au/assets/images/menu/Latest-menu.pdf",
+      "https://antera.com.au/blog",
+      "https://antera.com.au/blog/",
+      "https://antera.com.au/blog/how-to-choose-your-spice-level-at-an-indian-restaurant-without-losing-the-flavour",
+      "https://antera.com.au/blog/how-to-order-indian-food-for-easy-group-sharing",
+      "https://antera.com.au/blog/indian-wedding-catering-comprehensive-guide-to-indian-wedding-food",
+      "https://antera.com.au/blog/ordering-indian-food-guide-how-to-order-a-balanced-indian-meal-for-the-first-time",
+      "https://antera.com.au/blog/too-much-curry-or-not-enough-naan-how-much-indian-takeout-to-order-depending-on-the-number-of-members",
+      "https://antera.com.au/catering",
+      "https://antera.com.au/contact",
+      "https://antera.com.au/franchise",
+      "https://antera.com.au/function-centre",
+      "https://antera.com.au/gallery",
+      "https://antera.com.au/menu",
+      "https://antera.com.au/menu?category=antera-grand-feast",
+      "https://antera.com.au/menu?category=antera-signature-combos",
+      "https://antera.com.au/menu?category=beers",
+      "https://antera.com.au/menu?category=beverages",
+      "https://antera.com.au/menu?category=biryanis-non-veg",
+      "https://antera.com.au/menu?category=biryanis-veg",
+      "https://antera.com.au/menu?category=breads",
+      "https://antera.com.au/menu?category=cocktails",
+      "https://antera.com.au/menu?category=desserts",
+      "https://antera.com.au/menu?category=dosa-lunch-only",
+      "https://antera.com.au/menu?category=indo-chinese-mains-non-veg",
+      "https://antera.com.au/menu?category=indo-chinese-mains-veg",
+      "https://antera.com.au/menu?category=kababs-tikkas",
+      "https://antera.com.au/menu?category=kids-menu",
+      "https://antera.com.au/menu?category=mocktails",
+      "https://antera.com.au/menu?category=non-veg-curries",
+      "https://antera.com.au/menu?category=non-veg-starters",
+      "https://antera.com.au/menu?category=rice",
+      "https://antera.com.au/menu?category=soups",
+      "https://antera.com.au/menu?category=spirits",
+      "https://antera.com.au/menu?category=veg-curries",
+      "https://antera.com.au/menu?category=veg-starters",
+      "https://antera.com.au/menu?category=weekday-lunch-thali",
+      "https://antera.com.au/menu?category=wines",
+      "https://antera.com.au/reservation"
+    ],
+    "external": [
+      "https://flymediatech.com/",
+      "https://orderonline-antera.twirll.com/order-online/menu",
+      "https://wa.me/61481552666",
+      "https://www.facebook.com/people/Antera-Riverstone/61578949727535/",
+      "https://www.instagram.com/anterariverstone/",
+      "https://www.tiktok.com/@antera.riverstone"
+    ],
+    "tel": [
+      "tel:+61481552666",
+      "tel:0286052666"
+    ],
+    "mailto": [
+      "mailto:anterariv@gmail.com"
+    ]
+  },
+  "media": [
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/logo.png",
+      "localPath": "/assets/images/logo.png",
+      "alt": "Antera",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_biryani.jpg",
+      "localPath": "/assets/images/dishes/chicken_biryani.jpg",
+      "alt": "Category Preview",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/blog/30d57eed9dfdc8877d324de440fe3b8e.png",
+      "localPath": "/assets/uploads/blog/30d57eed9dfdc8877d324de440fe3b8e.png",
+      "alt": "Indian Desserts Beyond Gulab Jamun: A Guide to Textures, Flavours and Festive Sweets",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/blog/3ba94f5be6bb85c186435a48add72872.png",
+      "localPath": "/assets/uploads/blog/3ba94f5be6bb85c186435a48add72872.png",
+      "alt": "Too Much Curry Or Not Enough Naan? How Much Indian Takeout To Order, Depending On The Number Of Members?",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/blog/53cdf247f37c2dae0a854d4ca4425f0e.png",
+      "localPath": "/assets/uploads/blog/53cdf247f37c2dae0a854d4ca4425f0e.png",
+      "alt": "Ordering Indian Food Guide: How to Order a Balanced Indian Meal for the First Time",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/blog/c103b721c92bbafc8831b5e4de4a8e60.png",
+      "localPath": "/assets/uploads/blog/c103b721c92bbafc8831b5e4de4a8e60.png",
+      "alt": "Indian Wedding Catering: Comprehensive Guide To Indian Wedding Food",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/blog/e711cdb1d5cae9b82775a91c5e85c8eb.png",
+      "localPath": "/assets/uploads/blog/e711cdb1d5cae9b82775a91c5e85c8eb.png",
+      "alt": "How to Choose Your Spice Level at an Indian Restaurant Without Losing the Flavour",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/blog/9b128cc831420cf1d1e90b5114c72770.png",
+      "localPath": "/assets/uploads/blog/9b128cc831420cf1d1e90b5114c72770.png",
+      "alt": "How To Order Indian Food For Easy Group Sharing?",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/svg/handi.png",
+      "localPath": "/assets/svg/handi.png",
+      "alt": "",
+      "title": null,
+      "width": "120",
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/svg/mandala.png",
+      "localPath": "/assets/svg/mandala.png",
+      "alt": "",
+      "title": null,
+      "width": "200",
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/svg/saffron.png",
+      "localPath": "/assets/svg/saffron.png",
+      "alt": "",
+      "title": null,
+      "width": "80",
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/gobi_65_chilli.jpg",
+      "localPath": "/assets/images/dishes/gobi_65_chilli.jpg",
+      "alt": "Veg Starters"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_65_chilli.jpg",
+      "localPath": "/assets/images/dishes/chicken_65_chilli.jpg",
+      "alt": "Non Veg Starters"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/tandoori_chicken.jpg",
+      "localPath": "/assets/images/dishes/tandoori_chicken.jpg",
+      "alt": "Kababs & Tikkas"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/manchow_soup_new.jpg",
+      "localPath": "/assets/images/dishes/manchow_soup_new.jpg",
+      "alt": "Soups"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/veg_manchurian.jpg",
+      "localPath": "/assets/images/dishes/veg_manchurian.jpg",
+      "alt": "Indo Chinese Mains - Veg"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_chilli.jpg",
+      "localPath": "/assets/images/dishes/chicken_chilli.jpg",
+      "alt": "Indo Chinese Mains - Non Veg"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/dosa_varieties.jpg",
+      "localPath": "/assets/images/dishes/dosa_varieties.jpg",
+      "alt": "Dosa (Lunch Only)"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_nuggets.jpg",
+      "localPath": "/assets/images/dishes/chicken_nuggets.jpg",
+      "alt": "Kids Menu"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/palak_paneer.jpg",
+      "localPath": "/assets/images/dishes/palak_paneer.jpg",
+      "alt": "Veg Curries"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/mutton_curry.jpg",
+      "localPath": "/assets/images/dishes/mutton_curry.jpg",
+      "alt": "Non Veg Curries"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/feast_thali_mutton.jpg",
+      "localPath": "/assets/images/dishes/feast_thali_mutton.jpg",
+      "alt": "Weekday Lunch Thali"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/combo_pakodi_korma.jpg",
+      "localPath": "/assets/images/dishes/combo_pakodi_korma.jpg",
+      "alt": "Antera Signature Combos"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_biryani.jpg",
+      "localPath": "/assets/images/dishes/chicken_biryani.jpg",
+      "alt": "Biryanis - Non Veg"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/mix_veg_biryani.jpg",
+      "localPath": "/assets/images/dishes/mix_veg_biryani.jpg",
+      "alt": "Biryanis - Veg"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/garlic_naan.jpg",
+      "localPath": "/assets/images/dishes/garlic_naan.jpg",
+      "alt": "Breads"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/jeera_rice.jpg",
+      "localPath": "/assets/images/dishes/jeera_rice.jpg",
+      "alt": "Rice"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/grand_feast.jpg",
+      "localPath": "/assets/images/dishes/grand_feast.jpg",
+      "alt": "Antera Grand Feast"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/gulab_jamun.jpg",
+      "localPath": "/assets/images/dishes/gulab_jamun.jpg",
+      "alt": "Desserts"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/mango_lassi.jpg",
+      "localPath": "/assets/images/dishes/mango_lassi.jpg",
+      "alt": "Beverages"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/lychee_cocktail.jpg",
+      "localPath": "/assets/images/dishes/lychee_cocktail.jpg",
+      "alt": "Mocktails"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/long_island_cocktail.jpg",
+      "localPath": "/assets/images/dishes/long_island_cocktail.jpg",
+      "alt": "Cocktails"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/beer_bottles.jpg",
+      "localPath": "/assets/images/dishes/beer_bottles.jpg",
+      "alt": "Beers"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chivas.jpg",
+      "localPath": "/assets/images/dishes/chivas.jpg",
+      "alt": "Spirits"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/brut_cuvee.jpg",
+      "localPath": "/assets/images/dishes/brut_cuvee.jpg",
+      "alt": "Wines"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/nalli_biryani.jpg",
+      "localPath": "/assets/images/dishes/nalli_biryani.jpg",
+      "alt": "Best Sellers"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/paneer_masala.jpg",
+      "localPath": "/assets/images/dishes/paneer_masala.jpg",
+      "alt": "Vegetarian"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/guntur_chicken.jpg",
+      "localPath": "/assets/images/dishes/guntur_chicken.jpg",
+      "alt": "Spicy Picks"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/mutton_biryani.jpg",
+      "localPath": "/assets/images/dishes/mutton_biryani.jpg",
+      "alt": "Signature Combos"
+    },
+    {
+      "type": "pdf",
+      "url": "https://antera.com.au/assets/images/menu/Latest-menu.pdf",
+      "localPath": "/assets/images/menu/Latest-menu.pdf",
+      "label": "Download Menu"
+    }
+  ],
+  "stylesheets": [
+    "/assets/css/style.css",
+    "/assets/css/animations.css",
+    "/assets/css/banner.css",
+    "/assets/css/blog.css"
+  ],
+  "scripts": [
+    "https://www.googletagmanager.com/gtag/js?id=G-J8919308CE",
+    "/assets/js/main.js"
+  ]
+}

@@ -1,0 +1,916 @@
+{
+  "url": "https://antera.com.au/menu?category=non-veg-curries",
+  "route": "/menu?category=non-veg-curries",
+  "pathname": "/menu",
+  "query": {
+    "category": "non-veg-curries"
+  },
+  "status": 200,
+  "finalUrl": "https://antera.com.au/menu?category=non-veg-curries",
+  "redirected": false,
+  "rawHtmlFile": "raw-html/menu__category_non-veg-curries.html",
+  "seo": {
+    "title": "Indian Menu Riverstone | Curries, Biryani & Grills | Antera",
+    "description": "Browse Antera's menu of starters, flame grills, curries, biryanis, dosa, Indo-Chinese favourites, desserts, signature combos and weekend feasts.",
+    "keywords": null,
+    "robots": "noindex, follow",
+    "author": null,
+    "viewport": "width=device-width, initial-scale=1.0",
+    "canonical": "https://antera.com.au/menu",
+    "openGraph": {
+      "og:title": "Explore Antera's Full Indian Menu",
+      "og:description": "From spicy starters and flame grills to biryanis, curries, dosas, desserts and grand feasts, discover what is cooking at Antera.",
+      "og:type": "restaurant",
+      "og:url": "https://antera.com.au/menu",
+      "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+    },
+    "twitter": {},
+    "icons": [
+      {
+        "rel": "icon",
+        "type": "image/png",
+        "sizes": null,
+        "href": "/assets/images/logo.png"
+      }
+    ],
+    "alternates": [],
+    "otherMeta": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "@id": "https://antera.com.au/#restaurant",
+        "name": "Antera Riverstone",
+        "url": "https://antera.com.au/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://antera.com.au/assets/images/logo.png"
+        },
+        "description": "Antera Riverstone is an Indian restaurant in Riverstone, NSW, serving authentic Indian cuisine for lunch, dinner, family dining, celebrations and catered events.",
+        "telephone": "+61 2 8605 2666",
+        "email": "anterariv@gmail.com",
+        "servesCuisine": "Indian",
+        "menu": "https://antera.com.au/menu",
+        "acceptsReservations": true,
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "50 Garfield Road East",
+          "addressLocality": "Riverstone",
+          "addressRegion": "NSW",
+          "postalCode": "2765",
+          "addressCountry": "AU"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "https://schema.org/Monday",
+              "https://schema.org/Tuesday",
+              "https://schema.org/Wednesday",
+              "https://schema.org/Thursday",
+              "https://schema.org/Friday"
+            ],
+            "opens": "12:00",
+            "closes": "22:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "https://schema.org/Saturday",
+              "https://schema.org/Sunday"
+            ],
+            "opens": "11:00",
+            "closes": "23:59"
+          }
+        ],
+        "potentialAction": {
+          "@type": "ReserveAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://antera.com.au/reservation",
+            "inLanguage": "en-AU",
+            "actionPlatform": [
+              "https://schema.org/DesktopWebPlatform",
+              "https://schema.org/MobileWebPlatform"
+            ]
+          },
+          "result": {
+            "@type": "FoodEstablishmentReservation",
+            "name": "Reserve a table at Antera Riverstone"
+          }
+        }
+      }
+    ]
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "id": null,
+      "className": null,
+      "text": "Our Menu"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": null,
+      "text": "Non Veg Curries"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Guntur Chicken Curry"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Shadi ka Lal Chicken"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Bade Miya Butter Chicken (Indian Style Spicy)"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Methi Chicken"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Golconda Mutton Curry"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Kadai Chicken / Goat"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Matar Keema Masala"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Butter Chicken (Mild)"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Chicken Tikka Masala (Medium)"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Korma (Mild) - Veg / Chicken / Goat"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Madras (Medium) - Chicken / Goat"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Vindaloo (Hot) - Chicken / Goat"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Saagwala - Chicken / Goat"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Nellore Fish Curry"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Malabar Prawns Curry"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Natu Natu Nalli Mutton (Goat Shanks)"
+    }
+  ],
+  "sections": [
+    {
+      "tag": "section",
+      "id": "cat-non-veg-curries",
+      "className": "menu-category-section",
+      "headings": [
+        {
+          "tag": "h2",
+          "text": "Non Veg Curries"
+        },
+        {
+          "tag": "h3",
+          "text": "Guntur Chicken Curry"
+        },
+        {
+          "tag": "h3",
+          "text": "Shadi ka Lal Chicken"
+        },
+        {
+          "tag": "h3",
+          "text": "Bade Miya Butter Chicken (Indian Style Spicy)"
+        },
+        {
+          "tag": "h3",
+          "text": "Methi Chicken"
+        },
+        {
+          "tag": "h3",
+          "text": "Golconda Mutton Curry"
+        },
+        {
+          "tag": "h3",
+          "text": "Kadai Chicken / Goat"
+        },
+        {
+          "tag": "h3",
+          "text": "Matar Keema Masala"
+        },
+        {
+          "tag": "h3",
+          "text": "Butter Chicken (Mild)"
+        },
+        {
+          "tag": "h3",
+          "text": "Chicken Tikka Masala (Medium)"
+        },
+        {
+          "tag": "h3",
+          "text": "Korma (Mild) - Veg / Chicken / Goat"
+        },
+        {
+          "tag": "h3",
+          "text": "Madras (Medium) - Chicken / Goat"
+        },
+        {
+          "tag": "h3",
+          "text": "Vindaloo (Hot) - Chicken / Goat"
+        },
+        {
+          "tag": "h3",
+          "text": "Saagwala - Chicken / Goat"
+        },
+        {
+          "tag": "h3",
+          "text": "Nellore Fish Curry"
+        },
+        {
+          "tag": "h3",
+          "text": "Malabar Prawns Curry"
+        },
+        {
+          "tag": "h3",
+          "text": "Natu Natu Nalli Mutton (Goat Shanks)"
+        }
+      ],
+      "paragraphs": [
+        "A rich Indian curry featuring Guntur Chicken Curry cooked with layered spices and a balanc View More ed finish.",
+        "A rich Indian curry featuring Shadi ka Lal Chicken cooked with layered spices and a balanc View More ed finish.",
+        "A rich Indian curry featuring Bade Miya Butter Chicken (Indian Style Spicy) cooked with la View More yered spices and a balanced finish.",
+        "A rich Indian curry featuring Methi Chicken cooked with layered spices and a balanced fini View More sh.",
+        "A rich Indian curry featuring Golconda Mutton Curry cooked with layered spices and a balan View More ced finish.",
+        "A rich Indian curry featuring Kadai Chicken / Goat cooked with layered spices and a balanc View More ed finish. Options: Kadai Chicken / Goat : $21.90 / $22.90",
+        "A rich Indian curry featuring Matar Keema Masala cooked with layered spices and a balanced View More finish.",
+        "A rich Indian curry featuring Butter Chicken (Mild) cooked with layered spices and a balan View More ced finish.",
+        "A rich Indian curry featuring Chicken Tikka Masala (Medium) cooked with layered spices and View More a balanced finish.",
+        "A rich Indian curry featuring Korma (Mild) - Veg / Chicken / Goat cooked with layered spic View More es and a balanced finish. Options: Veg $16.90 | Chicken $19.90 | Goat $21.90",
+        "A rich Indian curry featuring Madras (Medium) - Chicken / Goat cooked with layered spices View More and a balanced finish. Options: Chicken $19.90 | Goat $21.90",
+        "A rich Indian curry featuring Vindaloo (Hot) - Chicken / Lamb / Goat cooked with layered s View More pices and a balanced finish. Options: Chicken $19.90 | Goat $21.90",
+        "A rich Indian curry featuring Saagwala - Chicken / Goat cooked with layered spices and a b View More alanced finish. Options: Chicken $19.90 | Goat $21.90",
+        "A rich Indian curry featuring Nellore Fish Curry cooked with layered spices and a balanced View More finish.",
+        "A rich Indian curry featuring Malabar Prawns Curry cooked with layered spices and a balanc View More ed finish.",
+        "A rich Indian curry featuring Natu Natu Nalli Mutton (Goat Shanks) cooked with layered spi View More ces and a balanced finish."
+      ],
+      "listItems": [],
+      "ctas": [
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        },
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        },
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        },
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        },
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        },
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        },
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        },
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        },
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        },
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        },
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        },
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        },
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        },
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        },
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        },
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        }
+      ],
+      "text": "Non Veg Curries NON-VEG 🌶🌶🌶 Guntur Chicken Curry A rich Indian curry featuring Guntur Chicken Curry cooked with layered spices and a balanc View More ed finish. Regular $21.90 NON-VEG Shadi ka Lal Chicken A rich Indian curry featuring Shadi ka Lal Chicken cooked with layered spices and a balanc View More ed finish. Regular $21.90 NON-VEG 🌶🌶🌶 Bade Miya Butter Chicken (Indian Style Spicy) A rich Indian curry featuring Bade Miya Butter Chicken (Indian Style Spicy) cooked with la View More yered spices and a balanced finish. Regular $21.90 NON-VEG Methi Chicken A rich Indian curry featuring Methi Chicken cooked with layered spices and a balanced fini View More sh. Regular $21.90 NON-VEG Golconda Mutton Curry A rich Indian curry featuring Golconda Mutton Curry cooked with layered spices and a balan View More ced finish. Regular $21.90 NON-VEG Kadai Chicken / Goat A rich Indian curry featuring Kadai Chicken / Goat cooked with layered spices and a balanc View More ed finish. Options: Kadai Chicken / Goat : $21.90 / $22.90 Chicken $21.90 Goat $22.90 VEG 🌶🌶🌶 Matar Keema Masala A rich Indian curry featuring Matar Keema Masala cooked with layered spices and a balanced View More finish. Regular $21.90 NON-VEG Butter Chicken (Mild) A rich Indian curry featuring Butter Chicken (Mild) cooked with layered spices and a balan View More ced finish. Regular $21.90 NON-VEG 🌶🌶🌶 Chicken Tikka Masala (Medium) A rich Indian curry featuring Chicken Tikka Masala (Medium) cooked with layered spices and View More a balanced finish. Regular $21.90 NON-VEG Korma (Mild) - Veg / Chicken / Goat A rich Indian curry featuring Korma (Mild) - Veg / Chicken / Goat cooked with layered spic View More es and a balanced finish. Options: Veg $16.90 | Chicken $19.90 | Goat $21.90 Veg $16.90 Chicken $19.90 Goat $21.90 NON-VEG 🌶🌶🌶 Madras (Medium) - Chicken / Goat A rich Indian curry featuring Madras (Medium) - Chicken / Goat cooked with layered spices View More and a balanced finish. Options: Chicken $19.90 | Goat $21.90 Chicken $19.90 Goat $21.90 NON-VEG 🌶🌶🌶 Vindaloo (Hot) - Chicken / Goat A rich Indian curry featuring Vindaloo (Hot) - Chicken / Lamb / Goat cooked with layered s View More pices and a balanced finish. Options: Chicken $19.90 | Goat $21.90 Chicken $19.90 Goat $21.90 NON-VEG Saagwala - Chicken / Goat A rich Indian curry featuring Saagwala - Chicken / Goat cooked with layered spices and a b View More alanced finish. Options: Chicken $19.90 | Goat $21.90 Chicken $19.90 Goat $21.90 NON-VEG Nellore Fish Curry A rich Indian curry featuring Nellore Fish Curry cooked with layered spices and a balanced View More finish. Regular $21.90 NON-VEG Malabar Prawns Curry A rich Indian curry featuring Malabar Prawns Curry cooked with layered spices and a balanc View More ed finish. Regular $22.90 NON-VEG Natu Natu Nalli Mutton (Goat Shanks) A rich Indian curry featuring Natu Natu Nalli Mutton (Goat Shanks) cooked with layered spi View More ces and a balanced finish. Regular $23.90"
+    }
+  ],
+  "mainText": "Home Menu Veg Starters Non Veg Starters Kababs & Tikkas Soups Indo Chinese Mains - Veg Indo Chinese Mains - Non Veg Dosa (Lunch Only) Kids Menu Veg Curries Non Veg Curries Weekday Lunch Thali Antera Signature Combos Biryanis - Non Veg Biryanis - Veg Breads Rice Antera Grand Feast Desserts Beverages Mocktails Cocktails Beers Spirits Wines Our Story Gallery Catering & Events Function Centre Franchise Contact 📅 Reserve Table Explore Our Menu Home › Menu All Items 🌿 Vegetarian 🍖 Non-Veg Categories Veg Starters Non Veg Starters Kababs & Tikkas Soups Indo Chinese Mains - Veg Indo Chinese Mains - Non Veg Dosa (Lunch Only) Kids Menu Veg Curries Non Veg Curries Weekday Lunch Thali Antera Signature Combos Biryanis - Non Veg Biryanis - Veg Breads Rice Antera Grand Feast Desserts Beverages Mocktails Cocktails Beers Spirits Wines Reserve Table Non Veg Curries NON-VEG 🌶🌶🌶 Guntur Chicken Curry A rich Indian curry featuring Guntur Chicken Curry cooked with layered spices and a balanc View More ed finish. Regular $21.90 NON-VEG Shadi ka Lal Chicken A rich Indian curry featuring Shadi ka Lal Chicken cooked with layered spices and a balanc View More ed finish. Regular $21.90 NON-VEG 🌶🌶🌶 Bade Miya Butter Chicken (Indian Style Spicy) A rich Indian curry featuring Bade Miya Butter Chicken (Indian Style Spicy) cooked with la View More yered spices and a balanced finish. Regular $21.90 NON-VEG Methi Chicken A rich Indian curry featuring Methi Chicken cooked with layered spices and a balanced fini View More sh. Regular $21.90 NON-VEG Golconda Mutton Curry A rich Indian curry featuring Golconda Mutton Curry cooked with layered spices and a balan View More ced finish. Regular $21.90 NON-VEG Kadai Chicken / Goat A rich Indian curry featuring Kadai Chicken / Goat cooked with layered spices and a balanc View More ed finish. Options: Kadai Chicken / Goat : $21.90 / $22.90 Chicken $21.90 Goat $22.90 VEG 🌶🌶🌶 Matar Keema Masala A rich Indian curry featuring Matar Keema Masala cooked with layered spices and a balanced View More finish. Regular $21.90 NON-VEG Butter Chicken (Mild) A rich Indian curry featuring Butter Chicken (Mild) cooked with layered spices and a balan View More ced finish. Regular $21.90 NON-VEG 🌶🌶🌶 Chicken Tikka Masala (Medium) A rich Indian curry featuring Chicken Tikka Masala (Medium) cooked with layered spices and View More a balanced finish. Regular $21.90 NON-VEG Korma (Mild) - Veg / Chicken / Goat A rich Indian curry featuring Korma (Mild) - Veg / Chicken / Goat cooked with layered spic View More es and a balanced finish. Options: Veg $16.90 | Chicken $19.90 | Goat $21.90 Veg $16.90 Chicken $19.90 Goat $21.90 NON-VEG 🌶🌶🌶 Madras (Medium) - Chicken / Goat A rich Indian curry featuring Madras (Medium) - Chicken / Goat cooked with layered spices View More and a balanced finish. Options: Chicken $19.90 | Goat $21.90 Chicken $19.90 Goat $21.90 NON-VEG 🌶🌶🌶 Vindaloo (Hot) - Chicken / Goat A rich Indian curry featuring Vindaloo (Hot) - Chicken / Lamb / Goat cooked with layered s View More pices and a balanced finish. Options: Chicken $19.90 | Goat $21.90 Chicken $19.90 Goat $21.90 NON-VEG Saagwala - Chicken / Goat A rich Indian curry featuring Saagwala - Chicken / Goat cooked with layered spices and a b View More alanced finish. Options: Chicken $19.90 | Goat $21.90 Chicken $19.90 Goat $21.90 NON-VEG Nellore Fish Curry A rich Indian curry featuring Nellore Fish Curry cooked with layered spices and a balanced View More finish. Regular $21.90 NON-VEG Malabar Prawns Curry A rich Indian curry featuring Malabar Prawns Curry cooked with layered spices and a balanc View More ed finish. Regular $22.90 NON-VEG Natu Natu Nalli Mutton (Goat Shanks) A rich Indian curry featuring Natu Natu Nalli Mutton (Goat Shanks) cooked with layered spi View More ces and a balanced finish. Regular $23.90 Floating Buttons Container --> Online Order Download Menu × ← →",
+  "forms": [
+    {
+      "id": null,
+      "className": "newsletter-form",
+      "action": "/ajax/subscribe.php",
+      "method": "POST",
+      "fields": [
+        {
+          "tag": "input",
+          "type": "hidden",
+          "name": "csrf_token",
+          "id": null,
+          "placeholder": null,
+          "required": false,
+          "value": "62658597f01bf50535e988ca8f3dcd9e13b81ad5c9ce2da712771f67f36cee0b"
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "website_url_hp",
+          "id": null,
+          "placeholder": null,
+          "required": false,
+          "value": null
+        },
+        {
+          "tag": "input",
+          "type": "hidden",
+          "name": "form_start_time",
+          "id": null,
+          "placeholder": null,
+          "required": false,
+          "value": "1797579008"
+        },
+        {
+          "tag": "input",
+          "type": "email",
+          "name": "email",
+          "id": null,
+          "placeholder": "Your email address",
+          "required": true,
+          "value": null
+        },
+        {
+          "tag": "button",
+          "type": "submit",
+          "name": null,
+          "id": null,
+          "placeholder": null,
+          "required": false,
+          "value": null,
+          "text": "Join"
+        }
+      ]
+    }
+  ],
+  "links": {
+    "internal": [
+      "https://antera.com.au/",
+      "https://antera.com.au/about",
+      "https://antera.com.au/assets/images/menu/Latest-menu.pdf",
+      "https://antera.com.au/blog/",
+      "https://antera.com.au/catering",
+      "https://antera.com.au/contact",
+      "https://antera.com.au/franchise",
+      "https://antera.com.au/function-centre",
+      "https://antera.com.au/gallery",
+      "https://antera.com.au/menu",
+      "https://antera.com.au/menu?category=antera-grand-feast",
+      "https://antera.com.au/menu?category=antera-signature-combos",
+      "https://antera.com.au/menu?category=beers",
+      "https://antera.com.au/menu?category=beverages",
+      "https://antera.com.au/menu?category=biryanis-non-veg",
+      "https://antera.com.au/menu?category=biryanis-veg",
+      "https://antera.com.au/menu?category=breads",
+      "https://antera.com.au/menu?category=cocktails",
+      "https://antera.com.au/menu?category=desserts",
+      "https://antera.com.au/menu?category=dosa-lunch-only",
+      "https://antera.com.au/menu?category=indo-chinese-mains-non-veg",
+      "https://antera.com.au/menu?category=indo-chinese-mains-veg",
+      "https://antera.com.au/menu?category=kababs-tikkas",
+      "https://antera.com.au/menu?category=kids-menu",
+      "https://antera.com.au/menu?category=mocktails",
+      "https://antera.com.au/menu?category=non-veg-curries",
+      "https://antera.com.au/menu?category=non-veg-starters",
+      "https://antera.com.au/menu?category=rice",
+      "https://antera.com.au/menu?category=soups",
+      "https://antera.com.au/menu?category=spirits",
+      "https://antera.com.au/menu?category=veg-curries",
+      "https://antera.com.au/menu?category=veg-starters",
+      "https://antera.com.au/menu?category=weekday-lunch-thali",
+      "https://antera.com.au/menu?category=wines",
+      "https://antera.com.au/reservation"
+    ],
+    "external": [
+      "https://flymediatech.com/",
+      "https://orderonline-antera.twirll.com/order-online/menu",
+      "https://wa.me/61481552666",
+      "https://www.facebook.com/people/Antera-Riverstone/61578949727535/",
+      "https://www.instagram.com/anterariverstone/",
+      "https://www.tiktok.com/@antera.riverstone"
+    ],
+    "tel": [
+      "tel:+61481552666",
+      "tel:0286052666"
+    ],
+    "mailto": [
+      "mailto:anterariv@gmail.com"
+    ]
+  },
+  "media": [
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/logo.png",
+      "localPath": "/assets/images/logo.png",
+      "alt": "Antera",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_biryani.jpg",
+      "localPath": "/assets/images/dishes/chicken_biryani.jpg",
+      "alt": "Category Preview",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/guntur_karam_kodi.jpg",
+      "localPath": "/assets/images/dishes/guntur_karam_kodi.jpg",
+      "alt": "Guntur Chicken Curry",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/products/img_6a6339f1e27843.50625999.jpg",
+      "localPath": "/assets/uploads/products/img_6a6339f1e27843.50625999.jpg",
+      "alt": "Shadi ka Lal Chicken",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/products/img_6a633bb4e25383.07162815.jpg",
+      "localPath": "/assets/uploads/products/img_6a633bb4e25383.07162815.jpg",
+      "alt": "Bade Miya Butter Chicken (Indian Style Spicy)",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/products/img_6a633a88ea2c81.71002775.jpg",
+      "localPath": "/assets/uploads/products/img_6a633a88ea2c81.71002775.jpg",
+      "alt": "Methi Chicken",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/golconda_mutton_curry.jpg",
+      "localPath": "/assets/images/dishes/golconda_mutton_curry.jpg",
+      "alt": "Golconda Mutton Curry",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/mutton_curry.jpg",
+      "localPath": "/assets/images/dishes/mutton_curry.jpg",
+      "alt": "Kadai Chicken / Goat",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/products/img_6a633a9b3b7475.08679456.jpg",
+      "localPath": "/assets/uploads/products/img_6a633a9b3b7475.08679456.jpg",
+      "alt": "Matar Keema Masala",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/products/img_6a6344a80fc879.43445732.jpg",
+      "localPath": "/assets/uploads/products/img_6a6344a80fc879.43445732.jpg",
+      "alt": "Butter Chicken (Mild)",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/products/img_6a633c427f9eb8.70537184.jpg",
+      "localPath": "/assets/uploads/products/img_6a633c427f9eb8.70537184.jpg",
+      "alt": "Chicken Tikka Masala (Medium)",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/nawabi_mutton_korma.jpg",
+      "localPath": "/assets/images/dishes/nawabi_mutton_korma.jpg",
+      "alt": "Korma (Mild) - Veg / Chicken / Goat",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/guntur_chicken.jpg",
+      "localPath": "/assets/images/dishes/guntur_chicken.jpg",
+      "alt": "Madras (Medium) - Chicken /  Goat",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/vindaloo.jpg",
+      "localPath": "/assets/images/dishes/vindaloo.jpg",
+      "alt": "Vindaloo (Hot) - Chicken / Goat",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/products/img_6a633fd0bc70d5.72861689.jpg",
+      "localPath": "/assets/uploads/products/img_6a633fd0bc70d5.72861689.jpg",
+      "alt": "Saagwala - Chicken  / Goat",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/fish_curry.jpg",
+      "localPath": "/assets/images/dishes/fish_curry.jpg",
+      "alt": "Nellore Fish Curry",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/malabar_prawns_curry.jpg",
+      "localPath": "/assets/images/dishes/malabar_prawns_curry.jpg",
+      "alt": "Malabar Prawns Curry",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/mutton_ghee_roast.jpg",
+      "localPath": "/assets/images/dishes/mutton_ghee_roast.jpg",
+      "alt": "Natu Natu Nalli Mutton (Goat Shanks)",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/svg/handi.png",
+      "localPath": "/assets/svg/handi.png",
+      "alt": "",
+      "title": null,
+      "width": "120",
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/svg/mandala.png",
+      "localPath": "/assets/svg/mandala.png",
+      "alt": "",
+      "title": null,
+      "width": "200",
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/svg/saffron.png",
+      "localPath": "/assets/svg/saffron.png",
+      "alt": "",
+      "title": null,
+      "width": "80",
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/gobi_65_chilli.jpg",
+      "localPath": "/assets/images/dishes/gobi_65_chilli.jpg",
+      "alt": "Veg Starters"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_65_chilli.jpg",
+      "localPath": "/assets/images/dishes/chicken_65_chilli.jpg",
+      "alt": "Non Veg Starters"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/tandoori_chicken.jpg",
+      "localPath": "/assets/images/dishes/tandoori_chicken.jpg",
+      "alt": "Kababs & Tikkas"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/manchow_soup_new.jpg",
+      "localPath": "/assets/images/dishes/manchow_soup_new.jpg",
+      "alt": "Soups"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/veg_manchurian.jpg",
+      "localPath": "/assets/images/dishes/veg_manchurian.jpg",
+      "alt": "Indo Chinese Mains - Veg"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_chilli.jpg",
+      "localPath": "/assets/images/dishes/chicken_chilli.jpg",
+      "alt": "Indo Chinese Mains - Non Veg"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/dosa_varieties.jpg",
+      "localPath": "/assets/images/dishes/dosa_varieties.jpg",
+      "alt": "Dosa (Lunch Only)"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_nuggets.jpg",
+      "localPath": "/assets/images/dishes/chicken_nuggets.jpg",
+      "alt": "Kids Menu"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/palak_paneer.jpg",
+      "localPath": "/assets/images/dishes/palak_paneer.jpg",
+      "alt": "Veg Curries"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/mutton_curry.jpg",
+      "localPath": "/assets/images/dishes/mutton_curry.jpg",
+      "alt": "Non Veg Curries"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/feast_thali_mutton.jpg",
+      "localPath": "/assets/images/dishes/feast_thali_mutton.jpg",
+      "alt": "Weekday Lunch Thali"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/combo_pakodi_korma.jpg",
+      "localPath": "/assets/images/dishes/combo_pakodi_korma.jpg",
+      "alt": "Antera Signature Combos"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_biryani.jpg",
+      "localPath": "/assets/images/dishes/chicken_biryani.jpg",
+      "alt": "Biryanis - Non Veg"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/mix_veg_biryani.jpg",
+      "localPath": "/assets/images/dishes/mix_veg_biryani.jpg",
+      "alt": "Biryanis - Veg"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/garlic_naan.jpg",
+      "localPath": "/assets/images/dishes/garlic_naan.jpg",
+      "alt": "Breads"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/jeera_rice.jpg",
+      "localPath": "/assets/images/dishes/jeera_rice.jpg",
+      "alt": "Rice"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/grand_feast.jpg",
+      "localPath": "/assets/images/dishes/grand_feast.jpg",
+      "alt": "Antera Grand Feast"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/gulab_jamun.jpg",
+      "localPath": "/assets/images/dishes/gulab_jamun.jpg",
+      "alt": "Desserts"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/mango_lassi.jpg",
+      "localPath": "/assets/images/dishes/mango_lassi.jpg",
+      "alt": "Beverages"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/lychee_cocktail.jpg",
+      "localPath": "/assets/images/dishes/lychee_cocktail.jpg",
+      "alt": "Mocktails"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/long_island_cocktail.jpg",
+      "localPath": "/assets/images/dishes/long_island_cocktail.jpg",
+      "alt": "Cocktails"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/beer_bottles.jpg",
+      "localPath": "/assets/images/dishes/beer_bottles.jpg",
+      "alt": "Beers"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chivas.jpg",
+      "localPath": "/assets/images/dishes/chivas.jpg",
+      "alt": "Spirits"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/brut_cuvee.jpg",
+      "localPath": "/assets/images/dishes/brut_cuvee.jpg",
+      "alt": "Wines"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/nalli_biryani.jpg",
+      "localPath": "/assets/images/dishes/nalli_biryani.jpg",
+      "alt": "Best Sellers"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/paneer_masala.jpg",
+      "localPath": "/assets/images/dishes/paneer_masala.jpg",
+      "alt": "Vegetarian"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/guntur_chicken.jpg",
+      "localPath": "/assets/images/dishes/guntur_chicken.jpg",
+      "alt": "Spicy Picks"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/mutton_biryani.jpg",
+      "localPath": "/assets/images/dishes/mutton_biryani.jpg",
+      "alt": "Signature Combos"
+    },
+    {
+      "type": "pdf",
+      "url": "https://antera.com.au/assets/images/menu/Latest-menu.pdf",
+      "localPath": "/assets/images/menu/Latest-menu.pdf",
+      "label": "Download Menu"
+    }
+  ],
+  "stylesheets": [
+    "/assets/css/style.css",
+    "/assets/css/animations.css",
+    "/assets/css/banner.css"
+  ],
+  "scripts": [
+    "https://www.googletagmanager.com/gtag/js?id=G-J8919308CE",
+    "/assets/js/main.js"
+  ]
+}

@@ -1,0 +1,492 @@
+[
+  {
+    "src": "/assets/images/dishes/dahi_puri.jpg",
+    "alt": "Dahi Puri",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/dahi_bhalla.jpg",
+    "alt": "Dahi Bhalla",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/samosa_chat.jpg",
+    "alt": "Samosa Chaat",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/pav_bhaji.jpg",
+    "alt": "Pav Bhaji",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/veg_manchurian.jpg",
+    "alt": "Veg Manchurian",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/gobi_65.jpg",
+    "alt": "Gobi 65",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/baby_corn_crispy.jpg",
+    "alt": "Baby Corn Crispy",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/mushroom_pepper.jpg",
+    "alt": "Mushroom Pepper Dry",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/paneer_65.jpg",
+    "alt": "Paneer 65",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/chicken_pakodi.jpg",
+    "alt": "Chicken Pakodi",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/chicken_lollypop.jpg",
+    "alt": "Chicken Lollypop",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/chicken_65.jpg",
+    "alt": "Chicken 65",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/coriander_chicken_fry.jpg",
+    "alt": "Coriander Chicken Fry",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/gun_powder_fish_starter.jpg",
+    "alt": "Gun Powder Crunchy Fish",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/mutton_fry.jpg",
+    "alt": "Mutton Fry",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/grilled_prawns.jpg",
+    "alt": "Grilled Prawns",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/chicken_starter_drink.jpg",
+    "alt": "Chicken Starter with Drink",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/malai_broccoli_grill.jpg",
+    "alt": "Malai Broccoli Grill",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/paneer_shashlik.jpg",
+    "alt": "Paneer Shashlik",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/paneer_tikka_grill.jpg",
+    "alt": "Paneer Tikka Grill",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/tandoori_chicken.jpg",
+    "alt": "Tandoori Chicken",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/tandoori_chicken_hero.jpg",
+    "alt": "Tandoori Chicken Hero",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/gulnar_chicken_grill.jpg",
+    "alt": "Gulnar Chicken Grill",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/mutton_seekh.jpg",
+    "alt": "Mutton Seekh",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/bhurani_mutton_grill.jpg",
+    "alt": "Bhurani Mutton Grill",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/grill_platter.jpg",
+    "alt": "Grill Platter",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/methi_mushroom.jpg",
+    "alt": "Methi Mushroom Matar",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/baghara_baingan.jpg",
+    "alt": "Baghara Baingan",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/pindi_chana.jpg",
+    "alt": "Pindi Chana",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/malai_kofte.jpg",
+    "alt": "Malai Kofte",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/paneer_masala.jpg",
+    "alt": "Paneer Masala",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/saag_paneer.jpg",
+    "alt": "Saag Paneer",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/methi_malai_chaman.jpg",
+    "alt": "Methi Malai Chaman",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/guntur_chicken.jpg",
+    "alt": "Guntur Karam Kodi",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/chicken_korma.jpg",
+    "alt": "Chicken Korma",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/royal_zaffrani_chicken.jpg",
+    "alt": "Royal Zaffrani Chicken",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/mutton_ghee_roast.jpg",
+    "alt": "Mutton Ghee Roast",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/mutton_curry.jpg",
+    "alt": "Mutton Curry",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/nawabi_mutton_korma.jpg",
+    "alt": "Nawabi Mutton Korma",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/fish_curry.jpg",
+    "alt": "Fish Curry",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/prawns_curry.jpg",
+    "alt": "Prawns Curry",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/palak_paneer.jpg",
+    "alt": "Palak Paneer",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/mix_veg_biryani.jpg",
+    "alt": "Mix Veg Biryani",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/vankaya_biryani.jpg",
+    "alt": "Vankaya Biryani",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/jackfruit_biryani.jpg",
+    "alt": "Jackfruit Biryani",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/paneer_biryani.jpg",
+    "alt": "Paneer Biryani",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/chicken_biryani.jpg",
+    "alt": "Chicken Biryani",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/chicken_fry_biryani.jpg",
+    "alt": "Chicken Fry Biryani",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/chicken_65_biryani.jpg",
+    "alt": "Chicken 65 Biryani",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/mutton_biryani.jpg",
+    "alt": "Mutton Biryani",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/mutton_fry_biryani.jpg",
+    "alt": "Mutton Fry Biryani",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/chicken_pulao.jpg",
+    "alt": "Chicken Pulao",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/mutton_pulao.jpg",
+    "alt": "Mutton Pulao",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/nalli_biryani.jpg",
+    "alt": "Nalli Biryani",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/nellore_prawns_biryani.jpg",
+    "alt": "Nellore Prawns Biryani",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/idli.jpg",
+    "alt": "Idli",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/masala_dosa.jpg",
+    "alt": "Masala Dosa",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/rava_dosa.jpg",
+    "alt": "Rava Dosa",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/poori_aloo.jpg",
+    "alt": "Poori Aloo",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/poori_chicken.jpg",
+    "alt": "Poori Chicken",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/dosa_chicken_curry.jpg",
+    "alt": "Dosa Chicken Curry",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/plain_fried_rice.jpg",
+    "alt": "Plain Fried Rice",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/schezwan_rice.jpg",
+    "alt": "Schezwan Rice",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/triple_schezwan.jpg",
+    "alt": "Triple Schezwan",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/chinese_chopsuey.jpg",
+    "alt": "Chinese Chopsuey",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/malabar_roti.jpg",
+    "alt": "Malabar Roti",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/garlic_naan.jpg",
+    "alt": "Garlic Naan",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/cheese_naan.jpg",
+    "alt": "Cheese Naan",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/plain_roti.jpg",
+    "alt": "Plain Roti",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/plain_basmati_rice.jpg",
+    "alt": "Plain Basmati Rice",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/jeera_rice.jpg",
+    "alt": "Jeera Rice",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/dal_of_the_day.jpg",
+    "alt": "Dal of the Day",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/grand_feast.jpg",
+    "alt": "Grand Feast",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/bahubali_nonveg.jpg",
+    "alt": "Bahubali Non-Veg Feast",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/bahubali_land_sea.jpg",
+    "alt": "Bahubali Land & Sea",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/feast_full_platter.jpg",
+    "alt": "Feast Full Platter",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/feast_thali_mutton.jpg",
+    "alt": "Feast Thali with Mutton",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/feast_thali_fish.jpg",
+    "alt": "Feast Thali with Fish",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/ghee_sambhar_rice.jpg",
+    "alt": "Ghee Sambhar Rice",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/seafood.jpg",
+    "alt": "Seafood Platter",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/mango_lassi.jpg",
+    "alt": "Mango Lassi",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/masala_chai.jpg",
+    "alt": "Masala Chai",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/jal_jeera.jpg",
+    "alt": "Jal Jeera",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/lychee_cocktail.jpg",
+    "alt": "Lychee Cocktail",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/long_island_cocktail.jpg",
+    "alt": "Long Island Cocktail",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/gulab_jamun.jpg",
+    "alt": "Gulab Jamun",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/rasmalai.jpg",
+    "alt": "Rasmalai",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/gulab_jamun_ghosla.jpg",
+    "alt": "Gulab Jamun Ka Ghosla",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/kaddu_kheer.jpg",
+    "alt": "Kaddu Ka Kheer",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/double_ka_meetha.jpg",
+    "alt": "Double Ka Meetha",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/khubani_meetha.jpg",
+    "alt": "Khubani Ka Meetha",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/sweet_corn_soup.jpg",
+    "alt": "Sweet Corn Soup",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/manchow_soup.jpg",
+    "alt": "Manchow Soup",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/dishes/mutton_marag.jpg",
+    "alt": "Mutton Marag Soup",
+    "type": "food"
+  },
+  {
+    "src": "/assets/images/hero/hero_exterior.jpg",
+    "alt": "Antera Exterior",
+    "type": "ambience"
+  },
+  {
+    "src": "/assets/images/hero/hero_feast.jpg",
+    "alt": "Grand Feast Spread",
+    "type": "ambience"
+  },
+  {
+    "src": "/assets/images/bg/spices_hero.jpg",
+    "alt": "Spices & Ingredients",
+    "type": "ambience"
+  },
+  {
+    "src": "/assets/images/bg/ingredients.jpg",
+    "alt": "Fresh Ingredients",
+    "type": "ambience"
+  }
+]

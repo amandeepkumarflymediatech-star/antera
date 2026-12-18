@@ -1,0 +1,327 @@
+{
+  "headerLinks": [
+    {
+      "text": "Riverstone: +61 481 552 666",
+      "href": "tel:+61481552666",
+      "className": null
+    },
+    {
+      "text": "02 8605 2666",
+      "href": "tel:0286052666",
+      "className": null
+    },
+    {
+      "text": "",
+      "href": "https://www.instagram.com/anterariverstone/",
+      "className": null
+    },
+    {
+      "text": "",
+      "href": "https://www.facebook.com/people/Antera-Riverstone/61578949727535/",
+      "className": null
+    },
+    {
+      "text": "",
+      "href": "https://www.tiktok.com/@antera.riverstone",
+      "className": null
+    },
+    {
+      "text": "",
+      "href": "",
+      "className": null
+    },
+    {
+      "text": "",
+      "href": "/",
+      "className": null
+    },
+    {
+      "text": "Home",
+      "href": "/",
+      "className": "nav-link active"
+    },
+    {
+      "text": "Menu",
+      "href": "/menu",
+      "className": "nav-link"
+    },
+    {
+      "text": "Our Story",
+      "href": "/about",
+      "className": "nav-link"
+    },
+    {
+      "text": "Our Story",
+      "href": "/about",
+      "className": "nav-dropdown-link"
+    },
+    {
+      "text": "Gallery",
+      "href": "/gallery",
+      "className": "nav-dropdown-link"
+    },
+    {
+      "text": "Events",
+      "href": "/catering",
+      "className": "nav-link"
+    },
+    {
+      "text": "Catering & Events",
+      "href": "/catering",
+      "className": "nav-dropdown-link"
+    },
+    {
+      "text": "Function Centre",
+      "href": "/function-centre",
+      "className": "nav-dropdown-link"
+    },
+    {
+      "text": "Franchise",
+      "href": "/franchise",
+      "className": "nav-link"
+    },
+    {
+      "text": "Contact",
+      "href": "/contact",
+      "className": "nav-link"
+    },
+    {
+      "text": "Reserve Table",
+      "href": "/reservation",
+      "className": "nav-link"
+    },
+    {
+      "text": "ONLINE ORDER",
+      "href": "https://orderonline-antera.twirll.com/order-online/menu",
+      "className": "btn btn-primary btn-sm"
+    }
+  ],
+  "megaMenuCategories": [
+    {
+      "name": "Veg Starters",
+      "image": "/assets/images/dishes/gobi_65_chilli.jpg",
+      "onclick": "window.location='/menu?category=veg-starters'"
+    },
+    {
+      "name": "Non Veg Starters",
+      "image": "/assets/images/dishes/chicken_65_chilli.jpg",
+      "onclick": "window.location='/menu?category=non-veg-starters'"
+    },
+    {
+      "name": "Kababs & Tikkas",
+      "image": "/assets/images/dishes/tandoori_chicken.jpg",
+      "onclick": "window.location='/menu?category=kababs-tikkas'"
+    },
+    {
+      "name": "Soups",
+      "image": "/assets/images/dishes/manchow_soup_new.jpg",
+      "onclick": "window.location='/menu?category=soups'"
+    },
+    {
+      "name": "Indo Chinese Mains - Veg",
+      "image": "/assets/images/dishes/veg_manchurian.jpg",
+      "onclick": "window.location='/menu?category=indo-chinese-mains-veg'"
+    },
+    {
+      "name": "Indo Chinese Mains - Non Veg",
+      "image": "/assets/images/dishes/chicken_chilli.jpg",
+      "onclick": "window.location='/menu?category=indo-chinese-mains-non-veg'"
+    },
+    {
+      "name": "Dosa (Lunch Only)",
+      "image": "/assets/images/dishes/dosa_varieties.jpg",
+      "onclick": "window.location='/menu?category=dosa-lunch-only'"
+    },
+    {
+      "name": "Kids Menu",
+      "image": "/assets/images/dishes/chicken_nuggets.jpg",
+      "onclick": "window.location='/menu?category=kids-menu'"
+    },
+    {
+      "name": "Veg Curries",
+      "image": "/assets/images/dishes/palak_paneer.jpg",
+      "onclick": "window.location='/menu?category=veg-curries'"
+    },
+    {
+      "name": "Non Veg Curries",
+      "image": "/assets/images/dishes/mutton_curry.jpg",
+      "onclick": "window.location='/menu?category=non-veg-curries'"
+    },
+    {
+      "name": "Weekday Lunch Thali",
+      "image": "/assets/images/dishes/feast_thali_mutton.jpg",
+      "onclick": "window.location='/menu?category=weekday-lunch-thali'"
+    },
+    {
+      "name": "Antera Signature Combos",
+      "image": "/assets/images/dishes/combo_pakodi_korma.jpg",
+      "onclick": "window.location='/menu?category=antera-signature-combos'"
+    },
+    {
+      "name": "Biryanis - Non Veg",
+      "image": "/assets/images/dishes/chicken_biryani.jpg",
+      "onclick": "window.location='/menu?category=biryanis-non-veg'"
+    },
+    {
+      "name": "Biryanis - Veg",
+      "image": "/assets/images/dishes/mix_veg_biryani.jpg",
+      "onclick": "window.location='/menu?category=biryanis-veg'"
+    },
+    {
+      "name": "Breads",
+      "image": "/assets/images/dishes/garlic_naan.jpg",
+      "onclick": "window.location='/menu?category=breads'"
+    },
+    {
+      "name": "Rice",
+      "image": "/assets/images/dishes/jeera_rice.jpg",
+      "onclick": "window.location='/menu?category=rice'"
+    },
+    {
+      "name": "Antera Grand Feast",
+      "image": "/assets/images/dishes/grand_feast.jpg",
+      "onclick": "window.location='/menu?category=antera-grand-feast'"
+    },
+    {
+      "name": "Desserts",
+      "image": "/assets/images/dishes/gulab_jamun.jpg",
+      "onclick": "window.location='/menu?category=desserts'"
+    },
+    {
+      "name": "Beverages",
+      "image": "/assets/images/dishes/mango_lassi.jpg",
+      "onclick": "window.location='/menu?category=beverages'"
+    },
+    {
+      "name": "Mocktails",
+      "image": "/assets/images/dishes/lychee_cocktail.jpg",
+      "onclick": "window.location='/menu?category=mocktails'"
+    },
+    {
+      "name": "Cocktails",
+      "image": "/assets/images/dishes/long_island_cocktail.jpg",
+      "onclick": "window.location='/menu?category=cocktails'"
+    },
+    {
+      "name": "Beers",
+      "image": "/assets/images/dishes/beer_bottles.jpg",
+      "onclick": "window.location='/menu?category=beers'"
+    },
+    {
+      "name": "Spirits",
+      "image": "/assets/images/dishes/chivas.jpg",
+      "onclick": "window.location='/menu?category=spirits'"
+    },
+    {
+      "name": "Wines",
+      "image": "/assets/images/dishes/brut_cuvee.jpg",
+      "onclick": "window.location='/menu?category=wines'"
+    },
+    {
+      "name": "Best Sellers",
+      "image": "/assets/images/dishes/nalli_biryani.jpg",
+      "onclick": "window.location='/menu?filter=best_seller'"
+    },
+    {
+      "name": "Vegetarian",
+      "image": "/assets/images/dishes/paneer_masala.jpg",
+      "onclick": "window.location='/menu?filter=veg'"
+    },
+    {
+      "name": "Spicy Picks",
+      "image": "/assets/images/dishes/guntur_chicken.jpg",
+      "onclick": "window.location='/menu?filter=spicy'"
+    },
+    {
+      "name": "Grand Feast",
+      "image": "/assets/images/dishes/grand_feast.jpg",
+      "onclick": "window.location='/menu?category=antera-grand-feast'"
+    },
+    {
+      "name": "Signature Combos",
+      "image": "/assets/images/dishes/mutton_biryani.jpg",
+      "onclick": "window.location='/menu?category=antera-signature-combos'"
+    }
+  ],
+  "footerLinks": [
+    {
+      "text": "",
+      "href": "https://www.instagram.com/anterariverstone/"
+    },
+    {
+      "text": "",
+      "href": "https://www.facebook.com/people/Antera-Riverstone/61578949727535/"
+    },
+    {
+      "text": "",
+      "href": "https://www.tiktok.com/@antera.riverstone"
+    },
+    {
+      "text": "",
+      "href": ""
+    },
+    {
+      "text": "+61 481 552 666",
+      "href": "tel:+61481552666"
+    },
+    {
+      "text": "02 8605 2666",
+      "href": "tel:0286052666"
+    },
+    {
+      "text": "anterariv@gmail.com",
+      "href": "mailto:anterariv@gmail.com"
+    },
+    {
+      "text": "Home",
+      "href": "/"
+    },
+    {
+      "text": "Full Menu",
+      "href": "/menu"
+    },
+    {
+      "text": "Our Story",
+      "href": "/about"
+    },
+    {
+      "text": "Gallery",
+      "href": "/gallery"
+    },
+    {
+      "text": "Blogs",
+      "href": "/blog/"
+    },
+    {
+      "text": "Catering & Events",
+      "href": "/catering"
+    },
+    {
+      "text": "Franchise",
+      "href": "/franchise"
+    },
+    {
+      "text": "Reserve a Table",
+      "href": "/reservation"
+    },
+    {
+      "text": "Contact Us",
+      "href": "/contact"
+    },
+    {
+      "text": "Privacy Policy",
+      "href": "#"
+    },
+    {
+      "text": "Terms & Conditions",
+      "href": "#"
+    },
+    {
+      "text": "Flymedia Technology",
+      "href": "https://flymediatech.com/"
+    }
+  ],
+  "footerText": "Celebrate Every Meal. Authentic Indian restaurant in Sydney, bringing the richness of regional India to Riverstone. Riverstone Antera Riverstone 50 Garfield Rd E, Riverstone NSW 2765 +61 481 552 666 02 8605 2666 anterariv@gmail.com Mon – Fri: 12:00 - 22:00 Opening Hours Mon – Fri12:00 - 22:00Sat – Sun11:00 - 22:00 Kitchen closes 30 minutes before closing time. Quick Links Home Full Menu Our Story Gallery Blogs Catering & Events Franchise Reserve a Table Contact Us Subscribe for special offers & events: Join © 2026 Antera. All Rights Reserved. Made with ❤️ in Sydney. Privacy Policy Terms & Conditions Website Designed & Developed by Flymedia Technology",
+  "whatsappUrl": "https://wa.me/61481552666",
+  "gaMeasurementId": "G-J8919308CE"
+}

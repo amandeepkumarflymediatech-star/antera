@@ -1,0 +1,106 @@
+{
+  "global_header_scripts": "",
+  "global_footer_scripts": "",
+  "business_settings": {
+    "restaurantName": "Antera Riverstone",
+    "tagline": "Celebrate Every Meal",
+    "phonePrimary": "+61 481 552 666",
+    "phoneSecondary": "02 8605 2666",
+    "email": "anterariv@gmail.com",
+    "address": "50 Garfield Rd E, Riverstone NSW 2765",
+    "weekdayHours": "12:00 - 22:00",
+    "weekendHours": "11:00 - 22:00",
+    "hoursNote": "Kitchen closes 30 minutes before closing time.",
+    "onlineOrderUrl": "https://orderonline-antera.twirll.com/order-online/menu",
+    "whatsappUrl": "https://wa.me/61481552666",
+    "instagramUrl": "https://www.instagram.com/anterariverstone/",
+    "facebookUrl": "https://www.facebook.com/people/Antera-Riverstone/61578949727535/",
+    "tiktokUrl": "https://www.tiktok.com/@antera.riverstone",
+    "gaId": "G-J8919308CE"
+  },
+  "crawl_config": {
+    "baseUrl": "https://antera.com.au",
+    "robotsMode": "auto",
+    "robotsCustom": "",
+    "llmsMode": "auto",
+    "llmsCustom": "",
+    "llmsExtraNotes": "",
+    "sitemapIncludeMenuCategories": true,
+    "sitemapIncludeBlogs": true,
+    "sitemapIncludeImages": true,
+    "sitemapExcludedPaths": [],
+    "sitemapExtraUrls": []
+  },
+  "faq_sections": {
+    "home": {
+      "pageKey": "home",
+      "enabled": true,
+      "subtitle": "Got Questions?",
+      "title": "Frequently Asked Questions",
+      "description": ""
+    },
+    "about": {
+      "pageKey": "about",
+      "enabled": true,
+      "subtitle": "Frequently Asked Questions",
+      "title": "Questions About Antera Riverstone",
+      "description": ""
+    },
+    "catering": {
+      "pageKey": "catering",
+      "enabled": true,
+      "subtitle": "Indian Catering in Riverstone",
+      "title": "Frequently Asked Questions",
+      "description": "Common questions about catering in Riverstone, packages, dietary preferences and booking."
+    },
+    "function-centre": {
+      "pageKey": "function-centre",
+      "enabled": true,
+      "subtitle": "Frequently Asked Questions",
+      "title": "Questions About Our Function Centre",
+      "description": ""
+    },
+    "franchise": {
+      "pageKey": "franchise",
+      "enabled": true,
+      "subtitle": "Questions & Answers",
+      "title": "Frequently Asked Questions",
+      "description": "Everything you need to know about opening an Antera Indian restaurant franchise."
+    },
+    "menu": {
+      "pageKey": "menu",
+      "enabled": true,
+      "subtitle": "Dining & Menu Info",
+      "title": "Menu Frequently Asked Questions",
+      "description": ""
+    },
+    "contact": {
+      "pageKey": "contact",
+      "enabled": true,
+      "subtitle": "Visiting Antera",
+      "title": "Frequently Asked Questions",
+      "description": ""
+    },
+    "reservation": {
+      "pageKey": "reservation",
+      "enabled": true,
+      "subtitle": "Booking Info",
+      "title": "Reservation Frequently Asked Questions",
+      "description": ""
+    },
+    "gallery": {
+      "pageKey": "gallery",
+      "enabled": true,
+      "subtitle": "Gallery & Events",
+      "title": "Frequently Asked Questions",
+      "description": ""
+    },
+    "blog": {
+      "pageKey": "blog",
+      "enabled": true,
+      "subtitle": "Culinary Guides",
+      "title": "Frequently Asked Questions",
+      "description": ""
+    }
+  }
+}

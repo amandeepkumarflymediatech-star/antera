@@ -1,0 +1,2511 @@
+{
+  "url": "https://antera.com.au/menu?filter=veg",
+  "route": "/menu?filter=veg",
+  "pathname": "/menu",
+  "query": {
+    "filter": "veg"
+  },
+  "status": 200,
+  "finalUrl": "https://antera.com.au/menu?filter=veg",
+  "redirected": false,
+  "rawHtmlFile": "raw-html/menu__filter_veg.html",
+  "seo": {
+    "title": "Indian Menu Riverstone | Curries, Biryani & Grills | Antera",
+    "description": "Browse Antera's menu of starters, flame grills, curries, biryanis, dosa, Indo-Chinese favourites, desserts, signature combos and weekend feasts.",
+    "keywords": null,
+    "robots": "noindex, follow",
+    "author": null,
+    "viewport": "width=device-width, initial-scale=1.0",
+    "canonical": "https://antera.com.au/menu",
+    "openGraph": {
+      "og:title": "Explore Antera's Full Indian Menu",
+      "og:description": "From spicy starters and flame grills to biryanis, curries, dosas, desserts and grand feasts, discover what is cooking at Antera.",
+      "og:type": "restaurant",
+      "og:url": "https://antera.com.au/menu",
+      "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+    },
+    "twitter": {},
+    "icons": [
+      {
+        "rel": "icon",
+        "type": "image/png",
+        "sizes": null,
+        "href": "/assets/images/logo.png"
+      }
+    ],
+    "alternates": [],
+    "otherMeta": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "@id": "https://antera.com.au/#restaurant",
+        "name": "Antera Riverstone",
+        "url": "https://antera.com.au/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://antera.com.au/assets/images/logo.png"
+        },
+        "description": "Antera Riverstone is an Indian restaurant in Riverstone, NSW, serving authentic Indian cuisine for lunch, dinner, family dining, celebrations and catered events.",
+        "telephone": "+61 2 8605 2666",
+        "email": "anterariv@gmail.com",
+        "servesCuisine": "Indian",
+        "menu": "https://antera.com.au/menu",
+        "acceptsReservations": true,
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "50 Garfield Road East",
+          "addressLocality": "Riverstone",
+          "addressRegion": "NSW",
+          "postalCode": "2765",
+          "addressCountry": "AU"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "https://schema.org/Monday",
+              "https://schema.org/Tuesday",
+              "https://schema.org/Wednesday",
+              "https://schema.org/Thursday",
+              "https://schema.org/Friday"
+            ],
+            "opens": "12:00",
+            "closes": "22:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "https://schema.org/Saturday",
+              "https://schema.org/Sunday"
+            ],
+            "opens": "11:00",
+            "closes": "23:59"
+          }
+        ],
+        "potentialAction": {
+          "@type": "ReserveAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://antera.com.au/reservation",
+            "inLanguage": "en-AU",
+            "actionPlatform": [
+              "https://schema.org/DesktopWebPlatform",
+              "https://schema.org/MobileWebPlatform"
+            ]
+          },
+          "result": {
+            "@type": "FoodEstablishmentReservation",
+            "name": "Reserve a table at Antera Riverstone"
+          }
+        }
+      }
+    ]
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "id": null,
+      "className": null,
+      "text": "Our Menu"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": null,
+      "text": "Veg Starters"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Kabhi Mirchi Bhaji / Kabhi Cut Mirchi"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Veg Manchurian"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Gobi - 65 / Chilli / Manchurian"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Baby Corn - Crispy / 65 / Chilli / Manchurian"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Mushroom - Pepper Dry / Chilli"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Soya - 65 / Chilli"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Paneer - 65 / Chilli / Manchurian"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": null,
+      "text": "Kababs & Tikkas"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Malai Soya Chaap"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Pushpa's Paneer Tikka"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Spicy Antera Signature Kebab"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": null,
+      "text": "Soups"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Veg - Manchow / Hot & Sour / Sweet Corn"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": null,
+      "text": "Indo Chinese Mains - Veg"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Fried Rice / Noodles (Veg / Paneer)"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Schezwan Fried Rice / Noodles (Veg / Paneer)"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": null,
+      "text": "Dosa (Lunch Only)"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Dosa - Plain / Ghee"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Dosa - Onion / Masala"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Rava Dosa - Plain"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Rava Dosa - Onion / Masala"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": null,
+      "text": "Kids Menu"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "French Fries"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": null,
+      "text": "Veg Curries"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Dana Dan Dal Tadka"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Gundamma Guthi Vankaya - Brinjal"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Mumtaz Mushroom Masala"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Soya Chaap Masala"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Melting Butter Paneer"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Pyaari Palak Paneer / Mushroom"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Methi Malai Paneer"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Kadai Paneer / Veg"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Kaju Paneer Matar"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Dadi Ka Dal Makhani"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": null,
+      "text": "Non Veg Curries"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Matar Keema Masala"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": null,
+      "text": "Weekday Lunch Thali"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Veg Feast (Veg Fry + Veg Curry + Common Items)"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": null,
+      "text": "Antera Signature Combos"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Chef's Special Paneer + Veg Curry of the Day + Mom's Dal + Bilal Rice + Roti + Spiced Raita"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": null,
+      "text": "Biryanis - Veg"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Panner 65 Biryani"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Mix Vegetable Biryani"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Gobi 65 Biryani"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Guthi Vankaya (Brinjal) Biryani"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Kaju Paneer Biryani"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Mushroom Biryani"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Ulavacharu / Gongura Veg Biryani"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": null,
+      "text": "Breads"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Tandoori Roti"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Butter Roti"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Plain Naan"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Butter Naan"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Garlic Naan"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Cheese Naan"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Cheese N Garlic"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": null,
+      "text": "Rice"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Plain Rice"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Jeera Rice"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Bhagara Rice"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Sambar Rice"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": null,
+      "text": "Antera Grand Feast"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Veg Feast (Veg Fry + Veg Curry + Common Items)"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": null,
+      "text": "Desserts"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Rasmalai"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Kulfi (Mango / Pistachio)"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Gulab Jamun (2 pcs)"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Gulab Jamun Ka Ghosla"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Double Ka Meetha"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Special Dessert of the Week"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": null,
+      "text": "Beverages"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Sparkling Water"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Coke / Sprite / Thumpsup / Limca"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Nimbu Pani / Nimbu Soda"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Goli Soda"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Lassi (Mango / Salt)"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Lemon Lime Bitters"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Non Alcoholic Beer"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": null,
+      "text": "Mocktails"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Jahangeer Ka Jal Jeera"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Last Bench Pina Colada"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Cross Breed Mojito"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "menu-item-name",
+      "text": "Passion Pandey Punch"
+    }
+  ],
+  "sections": [
+    {
+      "tag": "section",
+      "id": "cat-veg-starters",
+      "className": "menu-category-section",
+      "headings": [
+        {
+          "tag": "h2",
+          "text": "Veg Starters"
+        },
+        {
+          "tag": "h3",
+          "text": "Kabhi Mirchi Bhaji / Kabhi Cut Mirchi"
+        },
+        {
+          "tag": "h3",
+          "text": "Veg Manchurian"
+        },
+        {
+          "tag": "h3",
+          "text": "Gobi - 65 / Chilli / Manchurian"
+        },
+        {
+          "tag": "h3",
+          "text": "Baby Corn - Crispy / 65 / Chilli / Manchurian"
+        },
+        {
+          "tag": "h3",
+          "text": "Mushroom - Pepper Dry / Chilli"
+        },
+        {
+          "tag": "h3",
+          "text": "Soya - 65 / Chilli"
+        },
+        {
+          "tag": "h3",
+          "text": "Paneer - 65 / Chilli / Manchurian"
+        }
+      ],
+      "paragraphs": [
+        "A vibrant vegetarian starter of Kabhi Mirchi Bhaji / Kabhi Cut Mirchi with a crisp finish View More and aromatic seasoning. Options: Kabhi Mirchi Bhaji $12.90 | Kabhi Cut Mirchi $12.90",
+        "A vibrant vegetarian starter of Veg Manchurian with a crisp finish and aromatic seasoning.",
+        "A vibrant vegetarian starter of Gobi - 65 / Chilli / Manchurian with a crisp finish and ar View More omatic seasoning. Options: 65 $17.90 | Chilli $17.90 | Manchurian $17.90",
+        "A vibrant vegetarian starter of Baby Corn - Crispy / 65 / Chilli / Manchurian with a crisp View More finish and aromatic seasoning. Options: Crispy $17.90 | 65 $17.90 | Chilli $17.90 | Manchurian $17.90",
+        "A vibrant vegetarian starter of Mushroom - Pepper Dry / Chilli with a crisp finish and aro View More matic seasoning. Options: Pepper Dry $17.90 | Chilli $17.90",
+        "A vibrant vegetarian starter of Soya - 65 / Chilli with a crisp finish and aromatic season View More ing. Options: 65 $17.90 | Chilli $17.90",
+        "A vibrant vegetarian starter of Paneer - 65 / Chilli / Manchurian with a crisp finish and View More aromatic seasoning. Options: 65 $18.90 | Chilli $18.90 | Manchurian $18.90"
+      ],
+      "listItems": [],
+      "ctas": [
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        },
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        },
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        },
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        },
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        },
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        }
+      ],
+      "text": "Veg Starters VEG Kabhi Mirchi Bhaji / Kabhi Cut Mirchi A vibrant vegetarian starter of Kabhi Mirchi Bhaji / Kabhi Cut Mirchi with a crisp finish View More and aromatic seasoning. Options: Kabhi Mirchi Bhaji $12.90 | Kabhi Cut Mirchi $12.90 Regular $12.90 VEG Veg Manchurian A vibrant vegetarian starter of Veg Manchurian with a crisp finish and aromatic seasoning. Regular $16.90 VEG 🌶🌶🌶 Gobi - 65 / Chilli / Manchurian A vibrant vegetarian starter of Gobi - 65 / Chilli / Manchurian with a crisp finish and ar View More omatic seasoning. Options: 65 $17.90 | Chilli $17.90 | Manchurian $17.90 Regular $17.90 VEG 🌶🌶🌶 Baby Corn - Crispy / 65 / Chilli / Manchurian A vibrant vegetarian starter of Baby Corn - Crispy / 65 / Chilli / Manchurian with a crisp View More finish and aromatic seasoning. Options: Crispy $17.90 | 65 $17.90 | Chilli $17.90 | Manchurian $17.90 Regular $17.90 VEG 🌶🌶🌶 Mushroom - Pepper Dry / Chilli A vibrant vegetarian starter of Mushroom - Pepper Dry / Chilli with a crisp finish and aro View More matic seasoning. Options: Pepper Dry $17.90 | Chilli $17.90 Regular $17.90 VEG 🌶🌶🌶 Soya - 65 / Chilli A vibrant vegetarian starter of Soya - 65 / Chilli with a crisp finish and aromatic season View More ing. Options: 65 $17.90 | Chilli $17.90 Regular $17.90 VEG 🌶🌶🌶 Paneer - 65 / Chilli / Manchurian A vibrant vegetarian starter of Paneer - 65 / Chilli / Manchurian with a crisp finish and View More aromatic seasoning. Options: 65 $18.90 | Chilli $18.90 | Manchurian $18.90 Regular $18.90"
+    },
+    {
+      "tag": "section",
+      "id": "cat-kababs-tikkas",
+      "className": "menu-category-section",
+      "headings": [
+        {
+          "tag": "h2",
+          "text": "Kababs & Tikkas"
+        },
+        {
+          "tag": "h3",
+          "text": "Malai Soya Chaap"
+        },
+        {
+          "tag": "h3",
+          "text": "Pushpa's Paneer Tikka"
+        },
+        {
+          "tag": "h3",
+          "text": "Spicy Antera Signature Kebab"
+        }
+      ],
+      "paragraphs": [
+        "Tandoor-grilled Malai Soya Chaap finished with a smoky char and fragrant spices. Options: View More 2 Skewer $17.90 | 3 Skewer $26.90",
+        "Tandoor-grilled Pushpa's Paneer Tikka finished with a smoky char and fragrant spices. Opti View More ons: 2 Skewer $17.90 | 3 Skewer $26.90",
+        "Tandoor-grilled Spicy Antera Signature Kebab finished with a smoky char and fragrant spice View More s. Options: 2 Skewer $18.90 | 3 Skewer $27.90"
+      ],
+      "listItems": [],
+      "ctas": [
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        },
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        },
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        }
+      ],
+      "text": "Kababs & Tikkas VEG Malai Soya Chaap Tandoor-grilled Malai Soya Chaap finished with a smoky char and fragrant spices. Options: View More 2 Skewer $17.90 | 3 Skewer $26.90 2 Skewer $17.90 3 Skewer $26.90 VEG Pushpa's Paneer Tikka Tandoor-grilled Pushpa's Paneer Tikka finished with a smoky char and fragrant spices. Opti View More ons: 2 Skewer $17.90 | 3 Skewer $26.90 2 Skewer $17.90 3 Skewer $26.90 VEG 🌶🌶🌶 Spicy Antera Signature Kebab Tandoor-grilled Spicy Antera Signature Kebab finished with a smoky char and fragrant spice View More s. Options: 2 Skewer $18.90 | 3 Skewer $27.90 2 Skewer $18.90 3 Skewer $27.90"
+    },
+    {
+      "tag": "section",
+      "id": "cat-soups",
+      "className": "menu-category-section",
+      "headings": [
+        {
+          "tag": "h2",
+          "text": "Soups"
+        },
+        {
+          "tag": "h3",
+          "text": "Veg - Manchow / Hot & Sour / Sweet Corn"
+        }
+      ],
+      "paragraphs": [
+        "A comforting bowl of Veg - Manchow / Hot & Sour / Sweet Corn prepared with warming spices View More and rich Indian flavours. Options: Manchow - Single $9.90 | Hot & Sour - Single $9.90 | Sweet Corn - Single $9.90 | Manchow - Half $14.90 | Hot & Sour - Half $14.90 | Sweet Corn - Half $14.90"
+      ],
+      "listItems": [],
+      "ctas": [
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        }
+      ],
+      "text": "Soups VEG 🌶🌶🌶 Veg - Manchow / Hot & Sour / Sweet Corn A comforting bowl of Veg - Manchow / Hot & Sour / Sweet Corn prepared with warming spices View More and rich Indian flavours. Options: Manchow - Single $9.90 | Hot & Sour - Single $9.90 | Sweet Corn - Single $9.90 | Manchow - Half $14.90 | Hot & Sour - Half $14.90 | Sweet Corn - Half $14.90 Single $9.90 Half $14.90"
+    },
+    {
+      "tag": "section",
+      "id": "cat-indo-chinese-mains-veg",
+      "className": "menu-category-section",
+      "headings": [
+        {
+          "tag": "h2",
+          "text": "Indo Chinese Mains - Veg"
+        },
+        {
+          "tag": "h3",
+          "text": "Fried Rice / Noodles (Veg / Paneer)"
+        },
+        {
+          "tag": "h3",
+          "text": "Schezwan Fried Rice / Noodles (Veg / Paneer)"
+        }
+      ],
+      "paragraphs": [
+        "An Indo-Chinese favourite of Fried Rice / Noodles (Veg / Paneer) tossed with aromatic sauc View More es and wok-style seasoning. Options: Veg Fried Rice $15.90 | Veg Noodles $15.90 | Paneer Fried Rice $17.90 | Paneer Noodles $17.90",
+        "An Indo-Chinese favourite of Schezwan Fried Rice / Noodles (Veg / Paneer) tossed with arom View More atic sauces and wok-style seasoning. Options: Veg Schezwan Fried Rice $16.90 | Veg Schezwan Noodles $16.90 | Paneer Schezwan Fried Rice $18.90 | Paneer Schezwan Noodles $18.90"
+      ],
+      "listItems": [],
+      "ctas": [
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        },
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        }
+      ],
+      "text": "Indo Chinese Mains - Veg VEG Fried Rice / Noodles (Veg / Paneer) An Indo-Chinese favourite of Fried Rice / Noodles (Veg / Paneer) tossed with aromatic sauc View More es and wok-style seasoning. Options: Veg Fried Rice $15.90 | Veg Noodles $15.90 | Paneer Fried Rice $17.90 | Paneer Noodles $17.90 Regular $15.90 / $17.90 VEG 🌶🌶🌶 Schezwan Fried Rice / Noodles (Veg / Paneer) An Indo-Chinese favourite of Schezwan Fried Rice / Noodles (Veg / Paneer) tossed with arom View More atic sauces and wok-style seasoning. Options: Veg Schezwan Fried Rice $16.90 | Veg Schezwan Noodles $16.90 | Paneer Schezwan Fried Rice $18.90 | Paneer Schezwan Noodles $18.90 Regular $16.90 / $18.90"
+    },
+    {
+      "tag": "section",
+      "id": "cat-dosa-lunch-only",
+      "className": "menu-category-section",
+      "headings": [
+        {
+          "tag": "h2",
+          "text": "Dosa (Lunch Only)"
+        },
+        {
+          "tag": "h3",
+          "text": "Dosa - Plain / Ghee"
+        },
+        {
+          "tag": "h3",
+          "text": "Dosa - Onion / Masala"
+        },
+        {
+          "tag": "h3",
+          "text": "Rava Dosa - Plain"
+        },
+        {
+          "tag": "h3",
+          "text": "Rava Dosa - Onion / Masala"
+        }
+      ],
+      "paragraphs": [
+        "Freshly prepared South Indian Dosa - Plain / Ghee with a delicate crisp edge and tradition View More al flavour. Options: Plain $12.90 | Ghee $13.90",
+        "Freshly prepared South Indian Dosa - Onion / Masala with a delicate crisp edge and traditi View More onal flavour. Options: Onion $14.90 | Masala $15.90",
+        "Freshly prepared South Indian Rava Dosa - Plain with a delicate crisp edge and traditional View More flavour.",
+        "Freshly prepared South Indian Rava Dosa - Onion / Masala with a delicate crisp edge and tr View More aditional flavour. Options: Onion $14.90 | Masala $14.90"
+      ],
+      "listItems": [],
+      "ctas": [
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        },
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        },
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        },
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        }
+      ],
+      "text": "Dosa (Lunch Only) VEG Dosa - Plain / Ghee Freshly prepared South Indian Dosa - Plain / Ghee with a delicate crisp edge and tradition View More al flavour. Options: Plain $12.90 | Ghee $13.90 Regular $12.90 / $13.90 VEG 🌶🌶🌶 Dosa - Onion / Masala Freshly prepared South Indian Dosa - Onion / Masala with a delicate crisp edge and traditi View More onal flavour. Options: Onion $14.90 | Masala $15.90 Regular $14.90 / $15.90 VEG Rava Dosa - Plain Freshly prepared South Indian Rava Dosa - Plain with a delicate crisp edge and traditional View More flavour. Regular $13.90 VEG 🌶🌶🌶 Rava Dosa - Onion / Masala Freshly prepared South Indian Rava Dosa - Onion / Masala with a delicate crisp edge and tr View More aditional flavour. Options: Onion $14.90 | Masala $14.90 Regular $14.90"
+    },
+    {
+      "tag": "section",
+      "id": "cat-kids-menu",
+      "className": "menu-category-section",
+      "headings": [
+        {
+          "tag": "h2",
+          "text": "Kids Menu"
+        },
+        {
+          "tag": "h3",
+          "text": "French Fries"
+        }
+      ],
+      "paragraphs": [
+        "A family-friendly serving of French Fries made for younger guests."
+      ],
+      "listItems": [],
+      "ctas": [],
+      "text": "Kids Menu VEG French Fries A family-friendly serving of French Fries made for younger guests. Regular $9.90"
+    },
+    {
+      "tag": "section",
+      "id": "cat-veg-curries",
+      "className": "menu-category-section",
+      "headings": [
+        {
+          "tag": "h2",
+          "text": "Veg Curries"
+        },
+        {
+          "tag": "h3",
+          "text": "Dana Dan Dal Tadka"
+        },
+        {
+          "tag": "h3",
+          "text": "Gundamma Guthi Vankaya - Brinjal"
+        },
+        {
+          "tag": "h3",
+          "text": "Mumtaz Mushroom Masala"
+        },
+        {
+          "tag": "h3",
+          "text": "Soya Chaap Masala"
+        },
+        {
+          "tag": "h3",
+          "text": "Melting Butter Paneer"
+        },
+        {
+          "tag": "h3",
+          "text": "Pyaari Palak Paneer / Mushroom"
+        },
+        {
+          "tag": "h3",
+          "text": "Methi Malai Paneer"
+        },
+        {
+          "tag": "h3",
+          "text": "Kadai Paneer / Veg"
+        },
+        {
+          "tag": "h3",
+          "text": "Kaju Paneer Matar"
+        },
+        {
+          "tag": "h3",
+          "text": "Dadi Ka Dal Makhani"
+        }
+      ],
+      "paragraphs": [
+        "A hearty vegetarian curry of Dana Dan Dal Tadka simmered with fragrant Indian spices.",
+        "A hearty vegetarian curry of Gundamma Guthi Vankaya - Brinjal simmered with fragrant India View More n spices.",
+        "A hearty vegetarian curry of Mumtaz Mushroom Masala simmered with fragrant Indian spices.",
+        "A hearty vegetarian curry of Soya Chaap Masala simmered with fragrant Indian spices.",
+        "A hearty vegetarian curry of Melting Butter Paneer simmered with fragrant Indian spices.",
+        "A hearty vegetarian curry of Pyaari Palak Paneer / Mushroom simmered with fragrant Indian View More spices. Options: Paneer $19.90 | Mushroom $19.90",
+        "A hearty vegetarian curry of Methi Malai Paneer simmered with fragrant Indian spices.",
+        "A hearty vegetarian curry of Kadai Paneer / Veg simmered with fragrant Indian spices. Opti View More ons: Paneer $19.90 | Veg $19.90",
+        "A hearty vegetarian curry of Kaju Paneer Matar simmered with fragrant Indian spices.",
+        "A hearty vegetarian curry of Dadi Ka Dal Makhani simmered with fragrant Indian spices."
+      ],
+      "listItems": [],
+      "ctas": [
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        },
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        },
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        }
+      ],
+      "text": "Veg Curries VEG Dana Dan Dal Tadka A hearty vegetarian curry of Dana Dan Dal Tadka simmered with fragrant Indian spices. Regular $16.90 VEG Gundamma Guthi Vankaya - Brinjal A hearty vegetarian curry of Gundamma Guthi Vankaya - Brinjal simmered with fragrant India View More n spices. Regular $18.90 VEG 🌶🌶🌶 Mumtaz Mushroom Masala A hearty vegetarian curry of Mumtaz Mushroom Masala simmered with fragrant Indian spices. Regular $18.90 VEG 🌶🌶🌶 Soya Chaap Masala A hearty vegetarian curry of Soya Chaap Masala simmered with fragrant Indian spices. Regular $18.90 VEG Melting Butter Paneer A hearty vegetarian curry of Melting Butter Paneer simmered with fragrant Indian spices. Half Bucket$16.90 Full Bucket$22.90 VEG Pyaari Palak Paneer / Mushroom A hearty vegetarian curry of Pyaari Palak Paneer / Mushroom simmered with fragrant Indian View More spices. Options: Paneer $19.90 | Mushroom $19.90 Regular $19.90 VEG Methi Malai Paneer A hearty vegetarian curry of Methi Malai Paneer simmered with fragrant Indian spices. Regular $19.90 VEG Kadai Paneer / Veg A hearty vegetarian curry of Kadai Paneer / Veg simmered with fragrant Indian spices. Opti View More ons: Paneer $19.90 | Veg $19.90 Regular $19.90 VEG Kaju Paneer Matar A hearty vegetarian curry of Kaju Paneer Matar simmered with fragrant Indian spices. Regular $19.90 VEG Dadi Ka Dal Makhani A hearty vegetarian curry of Dadi Ka Dal Makhani simmered with fragrant Indian spices. Regular $19.90"
+    },
+    {
+      "tag": "section",
+      "id": "cat-non-veg-curries",
+      "className": "menu-category-section",
+      "headings": [
+        {
+          "tag": "h2",
+          "text": "Non Veg Curries"
+        },
+        {
+          "tag": "h3",
+          "text": "Matar Keema Masala"
+        }
+      ],
+      "paragraphs": [
+        "A rich Indian curry featuring Matar Keema Masala cooked with layered spices and a balanced View More finish."
+      ],
+      "listItems": [],
+      "ctas": [
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        }
+      ],
+      "text": "Non Veg Curries VEG 🌶🌶🌶 Matar Keema Masala A rich Indian curry featuring Matar Keema Masala cooked with layered spices and a balanced View More finish. Regular $21.90"
+    },
+    {
+      "tag": "section",
+      "id": "cat-weekday-lunch-thali",
+      "className": "menu-category-section",
+      "headings": [
+        {
+          "tag": "h2",
+          "text": "Weekday Lunch Thali"
+        },
+        {
+          "tag": "h3",
+          "text": "Veg Feast (Veg Fry + Veg Curry + Common Items)"
+        }
+      ],
+      "paragraphs": [
+        "A complete weekday lunch thali featuring Veg Feast (Veg Fry + Veg Curry + Common Items) an View More d comforting Indian accompaniments. Common Items include Biryani Rice, White Rice, Dal, Roti, Sambar, Chutney, and Raita for a wholesome, satisfying meal."
+      ],
+      "listItems": [],
+      "ctas": [
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        }
+      ],
+      "text": "Weekday Lunch Thali VEG Veg Feast (Veg Fry + Veg Curry + Common Items) A complete weekday lunch thali featuring Veg Feast (Veg Fry + Veg Curry + Common Items) an View More d comforting Indian accompaniments. Common Items include Biryani Rice, White Rice, Dal, Roti, Sambar, Chutney, and Raita for a wholesome, satisfying meal. Regular $17.90"
+    },
+    {
+      "tag": "section",
+      "id": "cat-antera-signature-combos",
+      "className": "menu-category-section",
+      "headings": [
+        {
+          "tag": "h2",
+          "text": "Antera Signature Combos"
+        },
+        {
+          "tag": "h3",
+          "text": "Chef's Special Paneer + Veg Curry of the Day + Mom's Dal + Bilal Rice + Roti + Spiced Raita"
+        }
+      ],
+      "paragraphs": [
+        "Available from 5:00 PM onwards",
+        "An Antera signature combination of Chef's Special Paneer + Veg Curry of the Day + Mom's Da View More l + Bilal Rice + Roti + Spiced Raita served as a generous, flavour-packed meal."
+      ],
+      "listItems": [],
+      "ctas": [
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        }
+      ],
+      "text": "Antera Signature Combos Available from 5:00 PM onwards VEG Chef's Special Paneer + Veg Curry of the Day + Mom's Dal + Bilal Rice + Roti + Spiced Raita An Antera signature combination of Chef's Special Paneer + Veg Curry of the Day + Mom's Da View More l + Bilal Rice + Roti + Spiced Raita served as a generous, flavour-packed meal. Regular $24.90"
+    },
+    {
+      "tag": "section",
+      "id": "cat-biryanis-veg",
+      "className": "menu-category-section",
+      "headings": [
+        {
+          "tag": "h2",
+          "text": "Biryanis - Veg"
+        },
+        {
+          "tag": "h3",
+          "text": "Panner 65 Biryani"
+        },
+        {
+          "tag": "h3",
+          "text": "Mix Vegetable Biryani"
+        },
+        {
+          "tag": "h3",
+          "text": "Gobi 65 Biryani"
+        },
+        {
+          "tag": "h3",
+          "text": "Guthi Vankaya (Brinjal) Biryani"
+        },
+        {
+          "tag": "h3",
+          "text": "Kaju Paneer Biryani"
+        },
+        {
+          "tag": "h3",
+          "text": "Mushroom Biryani"
+        },
+        {
+          "tag": "h3",
+          "text": "Ulavacharu / Gongura Veg Biryani"
+        }
+      ],
+      "paragraphs": [
+        "Paneer 65 Biryani is a flavorful fusion dish that combines the spicy, crispy bite of South View More Indian Paneer 65 with fragrant, slow-cooked biryani rice. Options: Regular $18.90 | Family Pack $49.90 | Half Bucket $74.90 | Full Bucket $144.90",
+        "Fragrant basmati biryani featuring Mix Vegetable Biryani layered with aromatic spices. Opt View More ions: Regular $18.90 | Family Pack $49.90 | Half Bucket $74.90 | Full Bucket $144.90",
+        "Fragrant basmati biryani featuring Gobi 65 Biryani layered with aromatic spices. Options: View More Regular $18.90 | Family Pack $49.90 | Half Bucket $74.90 | Full Bucket $144.90",
+        "Fragrant basmati biryani featuring Guthi Vankaya (Brinjal) Biryani layered with aromatic s View More pices. Options: Regular $18.90 | Family Pack $49.90 | Half Bucket $74.90 | Full Bucket $144.90",
+        "Fragrant basmati biryani featuring Kaju Paneer Biryani layered with aromatic spices. Optio View More ns: Regular $18.90 | Family Pack $49.90 | Half Bucket $74.90 | Full Bucket $144.90",
+        "Fragrant basmati biryani featuring Mushroom Biryani layered with aromatic spices. Options: View More Regular $18.90 | Family Pack $49.90",
+        "Fragrant basmati biryani featuring Ulavacharu / Gongura Veg Biryani layered with aromatic View More spices. Options: Ulavacharu - Regular $18.90 | Gongura - Regular $18.90 | Ulavacharu - Family Pack $49.90 | Gongura - Family Pack $49.90"
+      ],
+      "listItems": [],
+      "ctas": [
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        },
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        },
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        },
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        },
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        },
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        },
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        }
+      ],
+      "text": "Biryanis - Veg VEG Panner 65 Biryani Paneer 65 Biryani is a flavorful fusion dish that combines the spicy, crispy bite of South View More Indian Paneer 65 with fragrant, slow-cooked biryani rice. Options: Regular $18.90 | Family Pack $49.90 | Half Bucket $74.90 | Full Bucket $144.90 Regular $18.90 Family$49.90 Half Bucket$74.90 Full Bucket$144.90 VEG Mix Vegetable Biryani Fragrant basmati biryani featuring Mix Vegetable Biryani layered with aromatic spices. Opt View More ions: Regular $18.90 | Family Pack $49.90 | Half Bucket $74.90 | Full Bucket $144.90 Regular $18.90 Family$49.90 Half Bucket$74.90 Full Bucket$144.90 VEG 🌶🌶🌶 Gobi 65 Biryani Fragrant basmati biryani featuring Gobi 65 Biryani layered with aromatic spices. Options: View More Regular $18.90 | Family Pack $49.90 | Half Bucket $74.90 | Full Bucket $144.90 Regular $18.90 Family$49.90 Half Bucket$74.90 Full Bucket$144.90 VEG Guthi Vankaya (Brinjal) Biryani Fragrant basmati biryani featuring Guthi Vankaya (Brinjal) Biryani layered with aromatic s View More pices. Options: Regular $18.90 | Family Pack $49.90 | Half Bucket $74.90 | Full Bucket $144.90 Regular $18.90 Family$49.90 Half Bucket$74.90 Full Bucket$144.90 VEG Kaju Paneer Biryani Fragrant basmati biryani featuring Kaju Paneer Biryani layered with aromatic spices. Optio View More ns: Regular $18.90 | Family Pack $49.90 | Half Bucket $74.90 | Full Bucket $144.90 Regular $18.90 Family$49.90 Half Bucket$74.90 Full Bucket$144.90 VEG Mushroom Biryani Fragrant basmati biryani featuring Mushroom Biryani layered with aromatic spices. Options: View More Regular $18.90 | Family Pack $49.90 Regular $18.90 Family$49.90 VEG Ulavacharu / Gongura Veg Biryani Fragrant basmati biryani featuring Ulavacharu / Gongura Veg Biryani layered with aromatic View More spices. Options: Ulavacharu - Regular $18.90 | Gongura - Regular $18.90 | Ulavacharu - Family Pack $49.90 | Gongura - Family Pack $49.90 Regular $18.90 Family$49.90"
+    },
+    {
+      "tag": "section",
+      "id": "cat-breads",
+      "className": "menu-category-section",
+      "headings": [
+        {
+          "tag": "h2",
+          "text": "Breads"
+        },
+        {
+          "tag": "h3",
+          "text": "Tandoori Roti"
+        },
+        {
+          "tag": "h3",
+          "text": "Butter Roti"
+        },
+        {
+          "tag": "h3",
+          "text": "Plain Naan"
+        },
+        {
+          "tag": "h3",
+          "text": "Butter Naan"
+        },
+        {
+          "tag": "h3",
+          "text": "Garlic Naan"
+        },
+        {
+          "tag": "h3",
+          "text": "Cheese Naan"
+        },
+        {
+          "tag": "h3",
+          "text": "Cheese N Garlic"
+        }
+      ],
+      "paragraphs": [
+        "Freshly prepared Indian bread: Tandoori Roti, ideal with curries and grills.",
+        "Freshly prepared Indian bread: Butter Roti, ideal with curries and grills.",
+        "Freshly prepared Indian bread: Plain Naan, ideal with curries and grills.",
+        "Freshly prepared Indian bread: Butter Naan, ideal with curries and grills.",
+        "Freshly prepared Indian bread: Garlic Naan, ideal with curries and grills.",
+        "Freshly prepared Indian bread: Cheese Naan, ideal with curries and grills.",
+        "Freshly prepared Indian bread: Cheese N Garlic, ideal with curries and grills."
+      ],
+      "listItems": [],
+      "ctas": [],
+      "text": "Breads VEG Tandoori Roti Freshly prepared Indian bread: Tandoori Roti, ideal with curries and grills. Regular $3.90 VEG Butter Roti Freshly prepared Indian bread: Butter Roti, ideal with curries and grills. Regular $4.50 VEG Plain Naan Freshly prepared Indian bread: Plain Naan, ideal with curries and grills. Regular $4.50 VEG Butter Naan Freshly prepared Indian bread: Butter Naan, ideal with curries and grills. Regular $3.90 VEG Garlic Naan Freshly prepared Indian bread: Garlic Naan, ideal with curries and grills. Regular $4.50 VEG Cheese Naan Freshly prepared Indian bread: Cheese Naan, ideal with curries and grills. Regular $4.90 VEG Cheese N Garlic Freshly prepared Indian bread: Cheese N Garlic, ideal with curries and grills. Regular $5.50"
+    },
+    {
+      "tag": "section",
+      "id": "cat-rice",
+      "className": "menu-category-section",
+      "headings": [
+        {
+          "tag": "h2",
+          "text": "Rice"
+        },
+        {
+          "tag": "h3",
+          "text": "Plain Rice"
+        },
+        {
+          "tag": "h3",
+          "text": "Jeera Rice"
+        },
+        {
+          "tag": "h3",
+          "text": "Bhagara Rice"
+        },
+        {
+          "tag": "h3",
+          "text": "Sambar Rice"
+        }
+      ],
+      "paragraphs": [
+        "A fragrant rice accompaniment of Plain Rice prepared to complement curries and main dishes View More .",
+        "A fragrant rice accompaniment of Jeera Rice prepared to complement curries and main dishes View More .",
+        "A fragrant rice accompaniment of Bhagara Rice prepared to complement curries and main dish View More es.",
+        "A fragrant rice accompaniment of Sambar Rice prepared to complement curries and main dishe View More s."
+      ],
+      "listItems": [],
+      "ctas": [
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        },
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        },
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        },
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        }
+      ],
+      "text": "Rice VEG Plain Rice A fragrant rice accompaniment of Plain Rice prepared to complement curries and main dishes View More . Regular $4.90 VEG Jeera Rice A fragrant rice accompaniment of Jeera Rice prepared to complement curries and main dishes View More . Regular $7.90 VEG Bhagara Rice A fragrant rice accompaniment of Bhagara Rice prepared to complement curries and main dish View More es. Regular $8.90 VEG Sambar Rice A fragrant rice accompaniment of Sambar Rice prepared to complement curries and main dishe View More s. Regular $12.90"
+    },
+    {
+      "tag": "section",
+      "id": "cat-antera-grand-feast",
+      "className": "menu-category-section",
+      "headings": [
+        {
+          "tag": "h2",
+          "text": "Antera Grand Feast"
+        },
+        {
+          "tag": "h3",
+          "text": "Veg Feast (Veg Fry + Veg Curry + Common Items)"
+        }
+      ],
+      "paragraphs": [
+        "Available Saturday & Sunday — Till 4:00 PM",
+        "A complete weekend lunch thali featuring an unlimited Veg Feast (Veg Fry + Veg Curry + Com View More mon Items) and comforting Indian accompaniments.Common Items include Biryani Rice, White Rice, Dal, Roti, Sambar, Chutney, and Raita for a hearty, satisfying feast."
+      ],
+      "listItems": [],
+      "ctas": [
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        }
+      ],
+      "text": "Antera Grand Feast Available Saturday & Sunday — Till 4:00 PM VEG Veg Feast (Veg Fry + Veg Curry + Common Items) A complete weekend lunch thali featuring an unlimited Veg Feast (Veg Fry + Veg Curry + Com View More mon Items) and comforting Indian accompaniments.Common Items include Biryani Rice, White Rice, Dal, Roti, Sambar, Chutney, and Raita for a hearty, satisfying feast. Regular $24.90"
+    },
+    {
+      "tag": "section",
+      "id": "cat-desserts",
+      "className": "menu-category-section",
+      "headings": [
+        {
+          "tag": "h2",
+          "text": "Desserts"
+        },
+        {
+          "tag": "h3",
+          "text": "Rasmalai"
+        },
+        {
+          "tag": "h3",
+          "text": "Kulfi (Mango / Pistachio)"
+        },
+        {
+          "tag": "h3",
+          "text": "Gulab Jamun (2 pcs)"
+        },
+        {
+          "tag": "h3",
+          "text": "Gulab Jamun Ka Ghosla"
+        },
+        {
+          "tag": "h3",
+          "text": "Double Ka Meetha"
+        },
+        {
+          "tag": "h3",
+          "text": "Special Dessert of the Week"
+        }
+      ],
+      "paragraphs": [
+        "A sweet Indian dessert featuring Rasmalai with a rich and memorable finish. Options: Optio View More n 1 $3.90 | Option 2 $6.90",
+        "A sweet Indian dessert featuring Kulfi (Mango / Pistachio) with a rich and memorable finis View More h. Options: Mango $6.90 | Pistachio $6.90",
+        "A sweet Indian dessert featuring Gulab Jamun (2 pcs) with a rich and memorable finish.",
+        "A sweet Indian dessert featuring Gulab Jamun Ka Ghosla with a rich and memorable finish.",
+        "A sweet Indian dessert featuring Double Ka Meetha with a rich and memorable finish.",
+        "A sweet Indian dessert featuring Special Dessert of the Week with a rich and memorable fin View More ish."
+      ],
+      "listItems": [],
+      "ctas": [
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        },
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        },
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        }
+      ],
+      "text": "Desserts VEG Rasmalai A sweet Indian dessert featuring Rasmalai with a rich and memorable finish. Options: Optio View More n 1 $3.90 | Option 2 $6.90 Regular $3.90 Option$6.90 VEG Kulfi (Mango / Pistachio) A sweet Indian dessert featuring Kulfi (Mango / Pistachio) with a rich and memorable finis View More h. Options: Mango $6.90 | Pistachio $6.90 Regular $6.90 VEG Gulab Jamun (2 pcs) A sweet Indian dessert featuring Gulab Jamun (2 pcs) with a rich and memorable finish. Regular $6.90 VEG Gulab Jamun Ka Ghosla A sweet Indian dessert featuring Gulab Jamun Ka Ghosla with a rich and memorable finish. Regular $6.90 VEG Double Ka Meetha A sweet Indian dessert featuring Double Ka Meetha with a rich and memorable finish. Regular $6.90 VEG Special Dessert of the Week A sweet Indian dessert featuring Special Dessert of the Week with a rich and memorable fin View More ish. Regular $6.90"
+    },
+    {
+      "tag": "section",
+      "id": "cat-beverages",
+      "className": "menu-category-section",
+      "headings": [
+        {
+          "tag": "h2",
+          "text": "Beverages"
+        },
+        {
+          "tag": "h3",
+          "text": "Sparkling Water"
+        },
+        {
+          "tag": "h3",
+          "text": "Coke / Sprite / Thumpsup / Limca"
+        },
+        {
+          "tag": "h3",
+          "text": "Nimbu Pani / Nimbu Soda"
+        },
+        {
+          "tag": "h3",
+          "text": "Goli Soda"
+        },
+        {
+          "tag": "h3",
+          "text": "Lassi (Mango / Salt)"
+        },
+        {
+          "tag": "h3",
+          "text": "Lemon Lime Bitters"
+        },
+        {
+          "tag": "h3",
+          "text": "Non Alcoholic Beer"
+        }
+      ],
+      "paragraphs": [
+        "A refreshing beverage selection of Sparkling Water to enjoy with your meal.",
+        "A refreshing beverage selection of Coke / Sprite / Thumpsup / Limca to enjoy with your mea View More l. Options: Coke $3.90 | Sprite $3.90 | Thumpsup $3.90 | Limca $3.90",
+        "A refreshing beverage selection of Nimbu Pani / Nimbu Soda to enjoy with your meal. Option View More s: Nimbu Pani $6.90 | Nimbu Soda $6.90",
+        "A refreshing beverage selection of Goli Soda to enjoy with your meal.",
+        "A refreshing beverage selection of Lassi (Mango / Salt) to enjoy with your meal. Options: View More Mango $5.90 | Salt $5.90",
+        "A refreshing beverage selection of Lemon Lime Bitters to enjoy with your meal.",
+        "A refreshing beverage selection of Non Alcoholic Beer to enjoy with your meal."
+      ],
+      "listItems": [],
+      "ctas": [
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        },
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        },
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        }
+      ],
+      "text": "Beverages VEG Sparkling Water A refreshing beverage selection of Sparkling Water to enjoy with your meal. Regular $5.90 VEG Coke / Sprite / Thumpsup / Limca A refreshing beverage selection of Coke / Sprite / Thumpsup / Limca to enjoy with your mea View More l. Options: Coke $3.90 | Sprite $3.90 | Thumpsup $3.90 | Limca $3.90 Regular $3.90 VEG Nimbu Pani / Nimbu Soda A refreshing beverage selection of Nimbu Pani / Nimbu Soda to enjoy with your meal. Option View More s: Nimbu Pani $6.90 | Nimbu Soda $6.90 Regular $6.90 VEG Goli Soda A refreshing beverage selection of Goli Soda to enjoy with your meal. Regular $5.90 VEG Lassi (Mango / Salt) A refreshing beverage selection of Lassi (Mango / Salt) to enjoy with your meal. Options: View More Mango $5.90 | Salt $5.90 Regular $5.90 VEG Lemon Lime Bitters A refreshing beverage selection of Lemon Lime Bitters to enjoy with your meal. Regular $6.90 VEG Non Alcoholic Beer A refreshing beverage selection of Non Alcoholic Beer to enjoy with your meal. Regular $7.90"
+    },
+    {
+      "tag": "section",
+      "id": "cat-mocktails",
+      "className": "menu-category-section",
+      "headings": [
+        {
+          "tag": "h2",
+          "text": "Mocktails"
+        },
+        {
+          "tag": "h3",
+          "text": "Jahangeer Ka Jal Jeera"
+        },
+        {
+          "tag": "h3",
+          "text": "Last Bench Pina Colada"
+        },
+        {
+          "tag": "h3",
+          "text": "Cross Breed Mojito"
+        },
+        {
+          "tag": "h3",
+          "text": "Passion Pandey Punch"
+        }
+      ],
+      "paragraphs": [
+        "A vibrant non-alcoholic mocktail featuring Jahangeer Ka Jal Jeera with a refreshing finish View More .",
+        "A vibrant non-alcoholic mocktail featuring Last Bench Pina Colada with a refreshing finish View More .",
+        "A vibrant non-alcoholic mocktail featuring Cross Breed Mojito with a refreshing finish.",
+        "A vibrant non-alcoholic mocktail featuring Passion Pandey Punch with a refreshing finish."
+      ],
+      "listItems": [],
+      "ctas": [
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        },
+        {
+          "tag": "a",
+          "text": "View More",
+          "href": "javascript:void(0)",
+          "className": "view-description"
+        }
+      ],
+      "text": "Mocktails VEG Jahangeer Ka Jal Jeera A vibrant non-alcoholic mocktail featuring Jahangeer Ka Jal Jeera with a refreshing finish View More . Regular $9.90 VEG Last Bench Pina Colada A vibrant non-alcoholic mocktail featuring Last Bench Pina Colada with a refreshing finish View More . Regular $9.90 VEG Cross Breed Mojito A vibrant non-alcoholic mocktail featuring Cross Breed Mojito with a refreshing finish. Regular $9.90 VEG Passion Pandey Punch A vibrant non-alcoholic mocktail featuring Passion Pandey Punch with a refreshing finish. Regular $9.90"
+    }
+  ],
+  "mainText": "Home Menu Veg Starters Non Veg Starters Kababs & Tikkas Soups Indo Chinese Mains - Veg Indo Chinese Mains - Non Veg Dosa (Lunch Only) Kids Menu Veg Curries Non Veg Curries Weekday Lunch Thali Antera Signature Combos Biryanis - Non Veg Biryanis - Veg Breads Rice Antera Grand Feast Desserts Beverages Mocktails Cocktails Beers Spirits Wines Our Story Gallery Catering & Events Function Centre Franchise Contact 📅 Reserve Table Explore Our Menu Home › Menu All Items 🌿 Vegetarian 🍖 Non-Veg Categories Veg Starters Non Veg Starters Kababs & Tikkas Soups Indo Chinese Mains - Veg Indo Chinese Mains - Non Veg Dosa (Lunch Only) Kids Menu Veg Curries Non Veg Curries Weekday Lunch Thali Antera Signature Combos Biryanis - Non Veg Biryanis - Veg Breads Rice Antera Grand Feast Desserts Beverages Mocktails Cocktails Beers Spirits Wines Reserve Table Veg Starters VEG Kabhi Mirchi Bhaji / Kabhi Cut Mirchi A vibrant vegetarian starter of Kabhi Mirchi Bhaji / Kabhi Cut Mirchi with a crisp finish View More and aromatic seasoning. Options: Kabhi Mirchi Bhaji $12.90 | Kabhi Cut Mirchi $12.90 Regular $12.90 VEG Veg Manchurian A vibrant vegetarian starter of Veg Manchurian with a crisp finish and aromatic seasoning. Regular $16.90 VEG 🌶🌶🌶 Gobi - 65 / Chilli / Manchurian A vibrant vegetarian starter of Gobi - 65 / Chilli / Manchurian with a crisp finish and ar View More omatic seasoning. Options: 65 $17.90 | Chilli $17.90 | Manchurian $17.90 Regular $17.90 VEG 🌶🌶🌶 Baby Corn - Crispy / 65 / Chilli / Manchurian A vibrant vegetarian starter of Baby Corn - Crispy / 65 / Chilli / Manchurian with a crisp View More finish and aromatic seasoning. Options: Crispy $17.90 | 65 $17.90 | Chilli $17.90 | Manchurian $17.90 Regular $17.90 VEG 🌶🌶🌶 Mushroom - Pepper Dry / Chilli A vibrant vegetarian starter of Mushroom - Pepper Dry / Chilli with a crisp finish and aro View More matic seasoning. Options: Pepper Dry $17.90 | Chilli $17.90 Regular $17.90 VEG 🌶🌶🌶 Soya - 65 / Chilli A vibrant vegetarian starter of Soya - 65 / Chilli with a crisp finish and aromatic season View More ing. Options: 65 $17.90 | Chilli $17.90 Regular $17.90 VEG 🌶🌶🌶 Paneer - 65 / Chilli / Manchurian A vibrant vegetarian starter of Paneer - 65 / Chilli / Manchurian with a crisp finish and View More aromatic seasoning. Options: 65 $18.90 | Chilli $18.90 | Manchurian $18.90 Regular $18.90 Kababs & Tikkas VEG Malai Soya Chaap Tandoor-grilled Malai Soya Chaap finished with a smoky char and fragrant spices. Options: View More 2 Skewer $17.90 | 3 Skewer $26.90 2 Skewer $17.90 3 Skewer $26.90 VEG Pushpa's Paneer Tikka Tandoor-grilled Pushpa's Paneer Tikka finished with a smoky char and fragrant spices. Opti View More ons: 2 Skewer $17.90 | 3 Skewer $26.90 2 Skewer $17.90 3 Skewer $26.90 VEG 🌶🌶🌶 Spicy Antera Signature Kebab Tandoor-grilled Spicy Antera Signature Kebab finished with a smoky char and fragrant spice View More s. Options: 2 Skewer $18.90 | 3 Skewer $27.90 2 Skewer $18.90 3 Skewer $27.90 Soups VEG 🌶🌶🌶 Veg - Manchow / Hot & Sour / Sweet Corn A comforting bowl of Veg - Manchow / Hot & Sour / Sweet Corn prepared with warming spices View More and rich Indian flavours. Options: Manchow - Single $9.90 | Hot & Sour - Single $9.90 | Sweet Corn - Single $9.90 | Manchow - Half $14.90 | Hot & Sour - Half $14.90 | Sweet Corn - Half $14.90 Single $9.90 Half $14.90 Indo Chinese Mains - Veg VEG Fried Rice / Noodles (Veg / Paneer) An Indo-Chinese favourite of Fried Rice / Noodles (Veg / Paneer) tossed with aromatic sauc View More es and wok-style seasoning. Options: Veg Fried Rice $15.90 | Veg Noodles $15.90 | Paneer Fried Rice $17.90 | Paneer Noodles $17.90 Regular $15.90 / $17.90 VEG 🌶🌶🌶 Schezwan Fried Rice / Noodles (Veg / Paneer) An Indo-Chinese favourite of Schezwan Fried Rice / Noodles (Veg / Paneer) tossed with arom View More atic sauces and wok-style seasoning. Options: Veg Schezwan Fried Rice $16.90 | Veg Schezwan Noodles $16.90 | Paneer Schezwan Fried Rice $18.90 | Paneer Schezwan Noodles $18.90 Regular $16.90 / $18.90 Dosa (Lunch Only) VEG Dosa - Plain / Ghee Freshly prepared South Indian Dosa - Plain / Ghee with a delicate crisp edge and tradition View More al flavour. Options: Plain $12.90 | Ghee $13.90 Regular $12.90 / $13.90 VEG 🌶🌶🌶 Dosa - Onion / Masala Freshly prepared South Indian Dosa - Onion / Masala with a delicate crisp edge and traditi View More onal flavour. Options: Onion $14.90 | Masala $15.90 Regular $14.90 / $15.90 VEG Rava Dosa - Plain Freshly prepared South Indian Rava Dosa - Plain with a delicate crisp edge and traditional View More flavour. Regular $13.90 VEG 🌶🌶🌶 Rava Dosa - Onion / Masala Freshly prepared South Indian Rava Dosa - Onion / Masala with a delicate crisp edge and tr View More aditional flavour. Options: Onion $14.90 | Masala $14.90 Regular $14.90 Kids Menu VEG French Fries A family-friendly serving of French Fries made for younger guests. Regular $9.90 Veg Curries VEG Dana Dan Dal Tadka A hearty vegetarian curry of Dana Dan Dal Tadka simmered with fragrant Indian spices. Regular $16.90 VEG Gundamma Guthi Vankaya - Brinjal A hearty vegetarian curry of Gundamma Guthi Vankaya - Brinjal simmered with fragrant India View More n spices. Regular $18.90 VEG 🌶🌶🌶 Mumtaz Mushroom Masala A hearty vegetarian curry of Mumtaz Mushroom Masala simmered with fragrant Indian spices. Regular $18.90 VEG 🌶🌶🌶 Soya Chaap Masala A hearty vegetarian curry of Soya Chaap Masala simmered with fragrant Indian spices. Regular $18.90 VEG Melting Butter Paneer A hearty vegetarian curry of Melting Butter Paneer simmered with fragrant Indian spices. Half Bucket$16.90 Full Bucket$22.90 VEG Pyaari Palak Paneer / Mushroom A hearty vegetarian curry of Pyaari Palak Paneer / Mushroom simmered with fragrant Indian View More spices. Options: Paneer $19.90 | Mushroom $19.90 Regular $19.90 VEG Methi Malai Paneer A hearty vegetarian curry of Methi Malai Paneer simmered with fragrant Indian spices. Regular $19.90 VEG Kadai Paneer / Veg A hearty vegetarian curry of Kadai Paneer / Veg simmered with fragrant Indian spices. Opti View More ons: Paneer $19.90 | Veg $19.90 Regular $19.90 VEG Kaju Paneer Matar A hearty vegetarian curry of Kaju Paneer Matar simmered with fragrant Indian spices. Regular $19.90 VEG Dadi Ka Dal Makhani A hearty vegetarian curry of Dadi Ka Dal Makhani simmered with fragrant Indian spices. Regular $19.90 Non Veg Curries VEG 🌶🌶🌶 Matar Keema Masala A rich Indian curry featuring Matar Keema Masala cooked with layered spices and a balanced View More finish. Regular $21.90 Weekday Lunch Thali VEG Veg Feast (Veg Fry + Veg Curry + Common Items) A complete weekday lunch thali featuring Veg Feast (Veg Fry + Veg Curry + Common Items) an View More d comforting Indian accompaniments. Common Items include Biryani Rice, White Rice, Dal, Roti, Sambar, Chutney, and Raita for a wholesome, satisfying meal. Regular $17.90 Antera Signature Combos Available from 5:00 PM onwards VEG Chef's Special Paneer + Veg Curry of the Day + Mom's Dal + Bilal Rice + Roti + Spiced Raita An Antera signature combination of Chef's Special Paneer + Veg Curry of the Day + Mom's Da View More l + Bilal Rice + Roti + Spiced Raita served as a generous, flavour-packed meal. Regular $24.90 Biryanis - Veg VEG Panner 65 Biryani Paneer 65 Biryani is a flavorful fusion dish that combines the spicy, crispy bite of South View More Indian Paneer 65 with fragrant, slow-cooked biryani rice. Options: Regular $18.90 | Family Pack $49.90 | Half Bucket $74.90 | Full Bucket $144.90 Regular $18.90 Family$49.90 Half Bucket$74.90 Full Bucket$144.90 VEG Mix Vegetable Biryani Fragrant basmati biryani featuring Mix Vegetable Biryani layered with aromatic spices. Opt View More ions: Regular $18.90 | Family Pack $49.90 | Half Bucket $74.90 | Full Bucket $144.90 Regular $18.90 Family$49.90 Half Bucket$74.90 Full Bucket$144.90 VEG 🌶🌶🌶 Gobi 65 Biryani Fragrant basmati biryani featuring Gobi 65 Biryani layered with aromatic spices. Options: View More Regular $18.90 | Family Pack $49.90 | Half Bucket $74.90 | Full Bucket $144.90 Regular $18.90 Family$49.90 Half Bucket$74.90 Full Bucket$144.90 VEG Guthi Vankaya (Brinjal) Biryani Fragrant basmati biryani featuring Guthi Vankaya (Brinjal) Biryani layered with aromatic s View More pices. Options: Regular $18.90 | Family Pack $49.90 | Half Bucket $74.90 | Full Bucket $144.90 Regular $18.90 Family$49.90 Half Bucket$74.90 Full Bucket$144.90 VEG Kaju Paneer Biryani Fragrant basmati biryani featuring Kaju Paneer Biryani layered with aromatic spices. Optio View More ns: Regular $18.90 | Family Pack $49.90 | Half Bucket $74.90 | Full Bucket $144.90 Regular $18.90 Family$49.90 Half Bucket$74.90 Full Bucket$144.90 VEG Mushroom Biryani Fragrant basmati biryani featuring Mushroom Biryani layered with aromatic spices. Options: View More Regular $18.90 | Family Pack $49.90 Regular $18.90 Family$49.90 VEG Ulavacharu / Gongura Veg Biryani Fragrant basmati biryani featuring Ulavacharu / Gongura Veg Biryani layered with aromatic View More spices. Options: Ulavacharu - Regular $18.90 | Gongura - Regular $18.90 | Ulavacharu - Family Pack $49.90 | Gongura - Family Pack $49.90 Regular $18.90 Family$49.90 Breads VEG Tandoori Roti Freshly prepared Indian bread: Tandoori Roti, ideal with curries and grills. Regular $3.90 VEG Butter Roti Freshly prepared Indian bread: Butter Roti, ideal with curries and grills. Regular $4.50 VEG Plain Naan Freshly prepared Indian bread: Plain Naan, ideal with curries and grills. Regular $4.50 VEG Butter Naan Freshly prepared Indian bread: Butter Naan, ideal with curries and grills. Regular $3.90 VEG Garlic Naan Freshly prepared Indian bread: Garlic Naan, ideal with curries and grills. Regular $4.50 VEG Cheese Naan Freshly prepared Indian bread: Cheese Naan, ideal with curries and grills. Regular $4.90 VEG Cheese N Garlic Freshly prepared Indian bread: Cheese N Garlic, ideal with curries and grills. Regular $5.50 Rice VEG Plain Rice A fragrant rice accompaniment of Plain Rice prepared to complement curries and main dishes View More . Regular $4.90 VEG Jeera Rice A fragrant rice accompaniment of Jeera Rice prepared to complement curries and main dishes View More . Regular $7.90 VEG Bhagara Rice A fragrant rice accompaniment of Bhagara Rice prepared to complement curries and main dish View More es. Regular $8.90 VEG Sambar Rice A fragrant rice accompaniment of Sambar Rice prepared to complement curries and main dishe View More s. Regular $12.90 Antera Grand Feast Available Saturday & Sunday — Till 4:00 PM VEG Veg Feast (Veg Fry + Veg Curry + Common Items) A complete weekend lunch thali featuring an unlimited Veg Feast (Veg Fry + Veg Curry + Com View More mon Items) and comforting Indian accompaniments.Common Items include Biryani Rice, White Rice, Dal, Roti, Sambar, Chutney, and Raita for a hearty, satisfying feast. Regular $24.90 Desserts VEG Rasmalai A sweet Indian dessert featuring Rasmalai with a rich and memorable finish. Options: Optio View More n 1 $3.90 | Option 2 $6.90 Regular $3.90 Option$6.90 VEG Kulfi (Mango / Pistachio) A sweet Indian dessert featuring Kulfi (Mango / Pistachio) with a rich and memorable finis View More h. Options: Mango $6.90 | Pistachio $6.90 Regular $6.90 VEG Gulab Jamun (2 pcs) A sweet Indian dessert featuring Gulab Jamun (2 pcs) with a rich and memorable finish. Regular $6.90 VEG Gulab Jamun Ka Ghosla A sweet Indian dessert featuring Gulab Jamun Ka Ghosla with a rich and memorable finish. Regular $6.90 VEG Double Ka Meetha A sweet Indian dessert featuring Double Ka Meetha with a rich and memorable finish. Regular $6.90 VEG Special Dessert of the Week A sweet Indian dessert featuring Special Dessert of the Week with a rich and memorable fin View More ish. Regular $6.90 Beverages VEG Sparkling Water A refreshing beverage selection of Sparkling Water to enjoy with your meal. Regular $5.90 VEG Coke / Sprite / Thumpsup / Limca A refreshing beverage selection of Coke / Sprite / Thumpsup / Limca to enjoy with your mea View More l. Options: Coke $3.90 | Sprite $3.90 | Thumpsup $3.90 | Limca $3.90 Regular $3.90 VEG Nimbu Pani / Nimbu Soda A refreshing beverage selection of Nimbu Pani / Nimbu Soda to enjoy with your meal. Option View More s: Nimbu Pani $6.90 | Nimbu Soda $6.90 Regular $6.90 VEG Goli Soda A refreshing beverage selection of Goli Soda to enjoy with your meal. Regular $5.90 VEG Lassi (Mango / Salt) A refreshing beverage selection of Lassi (Mango / Salt) to enjoy with your meal. Options: View More Mango $5.90 | Salt $5.90 Regular $5.90 VEG Lemon Lime Bitters A refreshing beverage selection of Lemon Lime Bitters to enjoy with your meal. Regular $6.90 VEG Non Alcoholic Beer A refreshing beverage selection of Non Alcoholic Beer to enjoy with your meal. Regular $7.90 Mocktails VEG Jahangeer Ka Jal Jeera A vibrant non-alcoholic mocktail featuring Jahangeer Ka Jal Jeera with a refreshing finish View More . Regular $9.90 VEG Last Bench Pina Colada A vibrant non-alcoholic mocktail featuring Last Bench Pina Colada with a refreshing finish View More . Regular $9.90 VEG Cross Breed Mojito A vibrant non-alcoholic mocktail featuring Cross Breed Mojito with a refreshing finish. Regular $9.90 VEG Passion Pandey Punch A vibrant non-alcoholic mocktail featuring Passion Pandey Punch with a refreshing finish. Regular $9.90 Floating Buttons Container --> Online Order Download Menu × ← →",
+  "forms": [
+    {
+      "id": null,
+      "className": "newsletter-form",
+      "action": "/ajax/subscribe.php",
+      "method": "POST",
+      "fields": [
+        {
+          "tag": "input",
+          "type": "hidden",
+          "name": "csrf_token",
+          "id": null,
+          "placeholder": null,
+          "required": false,
+          "value": "faf4b82ca18786e26471b4dd3f0498ee762d0b380ba2d9f99b7b1e7c883ced90"
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "website_url_hp",
+          "id": null,
+          "placeholder": null,
+          "required": false,
+          "value": null
+        },
+        {
+          "tag": "input",
+          "type": "hidden",
+          "name": "form_start_time",
+          "id": null,
+          "placeholder": null,
+          "required": false,
+          "value": "1797579012"
+        },
+        {
+          "tag": "input",
+          "type": "email",
+          "name": "email",
+          "id": null,
+          "placeholder": "Your email address",
+          "required": true,
+          "value": null
+        },
+        {
+          "tag": "button",
+          "type": "submit",
+          "name": null,
+          "id": null,
+          "placeholder": null,
+          "required": false,
+          "value": null,
+          "text": "Join"
+        }
+      ]
+    }
+  ],
+  "links": {
+    "internal": [
+      "https://antera.com.au/",
+      "https://antera.com.au/about",
+      "https://antera.com.au/assets/images/menu/Latest-menu.pdf",
+      "https://antera.com.au/blog/",
+      "https://antera.com.au/catering",
+      "https://antera.com.au/contact",
+      "https://antera.com.au/franchise",
+      "https://antera.com.au/function-centre",
+      "https://antera.com.au/gallery",
+      "https://antera.com.au/menu",
+      "https://antera.com.au/menu?category=antera-grand-feast",
+      "https://antera.com.au/menu?category=antera-signature-combos",
+      "https://antera.com.au/menu?category=beers",
+      "https://antera.com.au/menu?category=beverages",
+      "https://antera.com.au/menu?category=biryanis-non-veg",
+      "https://antera.com.au/menu?category=biryanis-veg",
+      "https://antera.com.au/menu?category=breads",
+      "https://antera.com.au/menu?category=cocktails",
+      "https://antera.com.au/menu?category=desserts",
+      "https://antera.com.au/menu?category=dosa-lunch-only",
+      "https://antera.com.au/menu?category=indo-chinese-mains-non-veg",
+      "https://antera.com.au/menu?category=indo-chinese-mains-veg",
+      "https://antera.com.au/menu?category=kababs-tikkas",
+      "https://antera.com.au/menu?category=kids-menu",
+      "https://antera.com.au/menu?category=mocktails",
+      "https://antera.com.au/menu?category=non-veg-curries",
+      "https://antera.com.au/menu?category=non-veg-starters",
+      "https://antera.com.au/menu?category=rice",
+      "https://antera.com.au/menu?category=soups",
+      "https://antera.com.au/menu?category=spirits",
+      "https://antera.com.au/menu?category=veg-curries",
+      "https://antera.com.au/menu?category=veg-starters",
+      "https://antera.com.au/menu?category=weekday-lunch-thali",
+      "https://antera.com.au/menu?category=wines",
+      "https://antera.com.au/reservation"
+    ],
+    "external": [
+      "https://flymediatech.com/",
+      "https://orderonline-antera.twirll.com/order-online/menu",
+      "https://wa.me/61481552666",
+      "https://www.facebook.com/people/Antera-Riverstone/61578949727535/",
+      "https://www.instagram.com/anterariverstone/",
+      "https://www.tiktok.com/@antera.riverstone"
+    ],
+    "tel": [
+      "tel:+61481552666",
+      "tel:0286052666"
+    ],
+    "mailto": [
+      "mailto:anterariv@gmail.com"
+    ]
+  },
+  "media": [
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/logo.png",
+      "localPath": "/assets/images/logo.png",
+      "alt": "Antera",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_biryani.jpg",
+      "localPath": "/assets/images/dishes/chicken_biryani.jpg",
+      "alt": "Category Preview",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/mirchi_bhaji.jpg",
+      "localPath": "/assets/images/dishes/mirchi_bhaji.jpg",
+      "alt": "Kabhi Mirchi Bhaji / Kabhi Cut Mirchi",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/veg_manchurian.jpg",
+      "localPath": "/assets/images/dishes/veg_manchurian.jpg",
+      "alt": "Veg Manchurian",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/gobi_65_chilli.jpg",
+      "localPath": "/assets/images/dishes/gobi_65_chilli.jpg",
+      "alt": "Gobi - 65 / Chilli / Manchurian",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/baby_corn_65_chilli.jpg",
+      "localPath": "/assets/images/dishes/baby_corn_65_chilli.jpg",
+      "alt": "Baby Corn - Crispy / 65 / Chilli / Manchurian",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/mushroom_pepper_dry.jpg",
+      "localPath": "/assets/images/dishes/mushroom_pepper_dry.jpg",
+      "alt": "Mushroom - Pepper Dry / Chilli",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/products/img_6a633d983b07e8.98866166.jpg",
+      "localPath": "/assets/uploads/products/img_6a633d983b07e8.98866166.jpg",
+      "alt": "Soya - 65 / Chilli",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/paneer_65_chilli.jpg",
+      "localPath": "/assets/images/dishes/paneer_65_chilli.jpg",
+      "alt": "Paneer - 65 / Chilli / Manchurian",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/products/img_6a632dc9d9f9b8.08824620.jpg",
+      "localPath": "/assets/uploads/products/img_6a632dc9d9f9b8.08824620.jpg",
+      "alt": "Malai Soya Chaap",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/paneer_tikka_grill.jpg",
+      "localPath": "/assets/images/dishes/paneer_tikka_grill.jpg",
+      "alt": "Pushpa's Paneer Tikka",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/products/img_6a632f94119509.06099388.jpg",
+      "localPath": "/assets/uploads/products/img_6a632f94119509.06099388.jpg",
+      "alt": "Spicy Antera Signature Kebab",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/manchow_soup_new.jpg",
+      "localPath": "/assets/images/dishes/manchow_soup_new.jpg",
+      "alt": "Veg - Manchow / Hot & Sour / Sweet Corn",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/plain_fried_rice_noodles.jpg",
+      "localPath": "/assets/images/dishes/plain_fried_rice_noodles.jpg",
+      "alt": "Fried Rice / Noodles (Veg / Paneer)",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/schezwan_rice_noodles.jpg",
+      "localPath": "/assets/images/dishes/schezwan_rice_noodles.jpg",
+      "alt": "Schezwan Fried Rice / Noodles (Veg / Paneer)",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/products/img_6a6337c6cdc3f2.09269992.jpg",
+      "localPath": "/assets/uploads/products/img_6a6337c6cdc3f2.09269992.jpg",
+      "alt": "Dosa - Plain / Ghee",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/dosa_masala_onion.jpg",
+      "localPath": "/assets/images/dishes/dosa_masala_onion.jpg",
+      "alt": "Dosa - Onion / Masala",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/rava_dosa_plain.jpg",
+      "localPath": "/assets/images/dishes/rava_dosa_plain.jpg",
+      "alt": "Rava Dosa - Plain",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/rava_dosa_onion_masala.jpg",
+      "localPath": "/assets/images/dishes/rava_dosa_onion_masala.jpg",
+      "alt": "Rava Dosa - Onion / Masala",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/french_fries.jpg",
+      "localPath": "/assets/images/dishes/french_fries.jpg",
+      "alt": "French Fries",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/dal_of_the_day.jpg",
+      "localPath": "/assets/images/dishes/dal_of_the_day.jpg",
+      "alt": "Dana Dan Dal Tadka",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/baghara_masala_baingan.jpg",
+      "localPath": "/assets/images/dishes/baghara_masala_baingan.jpg",
+      "alt": "Gundamma Guthi Vankaya - Brinjal",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/mushroom_pepper.jpg",
+      "localPath": "/assets/images/dishes/mushroom_pepper.jpg",
+      "alt": "Mumtaz Mushroom Masala",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/products/img_6a6338e8a09499.33251728.jpg",
+      "localPath": "/assets/uploads/products/img_6a6338e8a09499.33251728.jpg",
+      "alt": "Soya Chaap Masala",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/paneer_masala.jpg",
+      "localPath": "/assets/images/dishes/paneer_masala.jpg",
+      "alt": "Melting Butter Paneer",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/palak_paneer.jpg",
+      "localPath": "/assets/images/dishes/palak_paneer.jpg",
+      "alt": "Pyaari Palak Paneer / Mushroom",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/methi_malai_chaman_new.jpg",
+      "localPath": "/assets/images/dishes/methi_malai_chaman_new.jpg",
+      "alt": "Methi Malai Paneer",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/products/img_6a63389a1620d7.09146900.jpg",
+      "localPath": "/assets/uploads/products/img_6a63389a1620d7.09146900.jpg",
+      "alt": "Kadai Paneer / Veg",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/kaju_paneer_matar.jpg",
+      "localPath": "/assets/images/dishes/kaju_paneer_matar.jpg",
+      "alt": "Kaju Paneer Matar",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/products/img_6a63394e466b98.75932444.jpg",
+      "localPath": "/assets/uploads/products/img_6a63394e466b98.75932444.jpg",
+      "alt": "Dadi Ka Dal Makhani",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/products/img_6a633a9b3b7475.08679456.jpg",
+      "localPath": "/assets/uploads/products/img_6a633a9b3b7475.08679456.jpg",
+      "alt": "Matar Keema Masala",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/products/img_6a63434091d689.65221478.jpg",
+      "localPath": "/assets/uploads/products/img_6a63434091d689.65221478.jpg",
+      "alt": "Veg Feast (Veg Fry + Veg Curry + Common Items)",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/products/img_6a6346da0c17f0.30696757.jpg",
+      "localPath": "/assets/uploads/products/img_6a6346da0c17f0.30696757.jpg",
+      "alt": "Chef's Special Paneer + Veg Curry of the Day + Mom's Dal + Bilal Rice + Roti + Spiced Raita",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/products/img_6a85466fc3e477.53876241.jpg",
+      "localPath": "/assets/uploads/products/img_6a85466fc3e477.53876241.jpg",
+      "alt": "Panner 65 Biryani",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/mix_veg_biryani.jpg",
+      "localPath": "/assets/images/dishes/mix_veg_biryani.jpg",
+      "alt": "Mix Vegetable Biryani",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/products/img_6a63471df33cc5.75211400.jpg",
+      "localPath": "/assets/uploads/products/img_6a63471df33cc5.75211400.jpg",
+      "alt": "Gobi 65 Biryani",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/guthi_vankaya_biryani.jpg",
+      "localPath": "/assets/images/dishes/guthi_vankaya_biryani.jpg",
+      "alt": "Guthi Vankaya (Brinjal) Biryani",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/paneer_biryani.jpg",
+      "localPath": "/assets/images/dishes/paneer_biryani.jpg",
+      "alt": "Kaju Paneer Biryani",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/mushroom_biryani.jpg",
+      "localPath": "/assets/images/dishes/mushroom_biryani.jpg",
+      "alt": "Mushroom Biryani",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/products/img_6a6330fbb8e967.61245233.jpg",
+      "localPath": "/assets/uploads/products/img_6a6330fbb8e967.61245233.jpg",
+      "alt": "Ulavacharu / Gongura Veg Biryani",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/products/img_6a6348641493a3.67596330.jpg",
+      "localPath": "/assets/uploads/products/img_6a6348641493a3.67596330.jpg",
+      "alt": "Tandoori Roti",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/products/img_6a6347884c37f0.75714718.jpg",
+      "localPath": "/assets/uploads/products/img_6a6347884c37f0.75714718.jpg",
+      "alt": "Butter Roti",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/products/img_6a63489b743666.89870400.jpg",
+      "localPath": "/assets/uploads/products/img_6a63489b743666.89870400.jpg",
+      "alt": "Plain Naan",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/butter_naan.jpg",
+      "localPath": "/assets/images/dishes/butter_naan.jpg",
+      "alt": "Butter Naan",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/garlic_naan.jpg",
+      "localPath": "/assets/images/dishes/garlic_naan.jpg",
+      "alt": "Garlic Naan",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/cheese_naan.jpg",
+      "localPath": "/assets/images/dishes/cheese_naan.jpg",
+      "alt": "Cheese Naan",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/cheese_garlic_naan.jpg",
+      "localPath": "/assets/images/dishes/cheese_garlic_naan.jpg",
+      "alt": "Cheese N Garlic",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/plain_basmati_rice_new.jpg",
+      "localPath": "/assets/images/dishes/plain_basmati_rice_new.jpg",
+      "alt": "Plain Rice",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/jeera_baghara_rice.jpg",
+      "localPath": "/assets/images/dishes/jeera_baghara_rice.jpg",
+      "alt": "Jeera Rice",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/zaffrani_bhagara_rice.jpg",
+      "localPath": "/assets/images/dishes/zaffrani_bhagara_rice.jpg",
+      "alt": "Bhagara Rice",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/ghee_sambhar_rice.jpg",
+      "localPath": "/assets/images/dishes/ghee_sambhar_rice.jpg",
+      "alt": "Sambar Rice",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/grand_feast.jpg",
+      "localPath": "/assets/images/dishes/grand_feast.jpg",
+      "alt": "Veg Feast (Veg Fry + Veg Curry + Common Items)",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/rasmalai_new.jpg",
+      "localPath": "/assets/images/dishes/rasmalai_new.jpg",
+      "alt": "Rasmalai",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/products/img_6a63470ad1f129.27369642.jpg",
+      "localPath": "/assets/uploads/products/img_6a63470ad1f129.27369642.jpg",
+      "alt": "Kulfi (Mango / Pistachio)",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/gulab_jamun_new.jpg",
+      "localPath": "/assets/images/dishes/gulab_jamun_new.jpg",
+      "alt": "Gulab Jamun (2 pcs)",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/gulab_jamun_ghosla.jpg",
+      "localPath": "/assets/images/dishes/gulab_jamun_ghosla.jpg",
+      "alt": "Gulab Jamun Ka Ghosla",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/double_ka_meetha.jpg",
+      "localPath": "/assets/images/dishes/double_ka_meetha.jpg",
+      "alt": "Double Ka Meetha",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/kaddu_kheer.jpg",
+      "localPath": "/assets/images/dishes/kaddu_kheer.jpg",
+      "alt": "Special Dessert of the Week",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/sparkling_water.jpg",
+      "localPath": "/assets/images/dishes/sparkling_water.jpg",
+      "alt": "Sparkling Water",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/soft_drinks.jpg",
+      "localPath": "/assets/images/dishes/soft_drinks.jpg",
+      "alt": "Coke / Sprite / Thumpsup / Limca",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/nimbu_pani.jpg",
+      "localPath": "/assets/images/dishes/nimbu_pani.jpg",
+      "alt": "Nimbu Pani / Nimbu Soda",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/products/img_6a6367f0541e36.53003391.jpg",
+      "localPath": "/assets/uploads/products/img_6a6367f0541e36.53003391.jpg",
+      "alt": "Goli Soda",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/mango_lassi_new.jpg",
+      "localPath": "/assets/images/dishes/mango_lassi_new.jpg",
+      "alt": "Lassi (Mango / Salt)",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/lemon_lime_bitters.jpg",
+      "localPath": "/assets/images/dishes/lemon_lime_bitters.jpg",
+      "alt": "Lemon Lime Bitters",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/non_alcoholic_beer.jpg",
+      "localPath": "/assets/images/dishes/non_alcoholic_beer.jpg",
+      "alt": "Non Alcoholic Beer",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/jal_jeera.jpg",
+      "localPath": "/assets/images/dishes/jal_jeera.jpg",
+      "alt": "Jahangeer Ka Jal Jeera",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/last_bench_pina_colada.jpg",
+      "localPath": "/assets/images/dishes/last_bench_pina_colada.jpg",
+      "alt": "Last Bench Pina Colada",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/cross_breed_mojito.jpg",
+      "localPath": "/assets/images/dishes/cross_breed_mojito.jpg",
+      "alt": "Cross Breed Mojito",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/passion_punch.jpg",
+      "localPath": "/assets/images/dishes/passion_punch.jpg",
+      "alt": "Passion Pandey Punch",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/svg/handi.png",
+      "localPath": "/assets/svg/handi.png",
+      "alt": "",
+      "title": null,
+      "width": "120",
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/svg/mandala.png",
+      "localPath": "/assets/svg/mandala.png",
+      "alt": "",
+      "title": null,
+      "width": "200",
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/svg/saffron.png",
+      "localPath": "/assets/svg/saffron.png",
+      "alt": "",
+      "title": null,
+      "width": "80",
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/gobi_65_chilli.jpg",
+      "localPath": "/assets/images/dishes/gobi_65_chilli.jpg",
+      "alt": "Veg Starters"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_65_chilli.jpg",
+      "localPath": "/assets/images/dishes/chicken_65_chilli.jpg",
+      "alt": "Non Veg Starters"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/tandoori_chicken.jpg",
+      "localPath": "/assets/images/dishes/tandoori_chicken.jpg",
+      "alt": "Kababs & Tikkas"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/manchow_soup_new.jpg",
+      "localPath": "/assets/images/dishes/manchow_soup_new.jpg",
+      "alt": "Soups"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/veg_manchurian.jpg",
+      "localPath": "/assets/images/dishes/veg_manchurian.jpg",
+      "alt": "Indo Chinese Mains - Veg"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_chilli.jpg",
+      "localPath": "/assets/images/dishes/chicken_chilli.jpg",
+      "alt": "Indo Chinese Mains - Non Veg"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/dosa_varieties.jpg",
+      "localPath": "/assets/images/dishes/dosa_varieties.jpg",
+      "alt": "Dosa (Lunch Only)"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_nuggets.jpg",
+      "localPath": "/assets/images/dishes/chicken_nuggets.jpg",
+      "alt": "Kids Menu"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/palak_paneer.jpg",
+      "localPath": "/assets/images/dishes/palak_paneer.jpg",
+      "alt": "Veg Curries"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/mutton_curry.jpg",
+      "localPath": "/assets/images/dishes/mutton_curry.jpg",
+      "alt": "Non Veg Curries"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/feast_thali_mutton.jpg",
+      "localPath": "/assets/images/dishes/feast_thali_mutton.jpg",
+      "alt": "Weekday Lunch Thali"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/combo_pakodi_korma.jpg",
+      "localPath": "/assets/images/dishes/combo_pakodi_korma.jpg",
+      "alt": "Antera Signature Combos"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_biryani.jpg",
+      "localPath": "/assets/images/dishes/chicken_biryani.jpg",
+      "alt": "Biryanis - Non Veg"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/mix_veg_biryani.jpg",
+      "localPath": "/assets/images/dishes/mix_veg_biryani.jpg",
+      "alt": "Biryanis - Veg"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/garlic_naan.jpg",
+      "localPath": "/assets/images/dishes/garlic_naan.jpg",
+      "alt": "Breads"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/jeera_rice.jpg",
+      "localPath": "/assets/images/dishes/jeera_rice.jpg",
+      "alt": "Rice"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/grand_feast.jpg",
+      "localPath": "/assets/images/dishes/grand_feast.jpg",
+      "alt": "Antera Grand Feast"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/gulab_jamun.jpg",
+      "localPath": "/assets/images/dishes/gulab_jamun.jpg",
+      "alt": "Desserts"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/mango_lassi.jpg",
+      "localPath": "/assets/images/dishes/mango_lassi.jpg",
+      "alt": "Beverages"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/lychee_cocktail.jpg",
+      "localPath": "/assets/images/dishes/lychee_cocktail.jpg",
+      "alt": "Mocktails"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/long_island_cocktail.jpg",
+      "localPath": "/assets/images/dishes/long_island_cocktail.jpg",
+      "alt": "Cocktails"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/beer_bottles.jpg",
+      "localPath": "/assets/images/dishes/beer_bottles.jpg",
+      "alt": "Beers"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chivas.jpg",
+      "localPath": "/assets/images/dishes/chivas.jpg",
+      "alt": "Spirits"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/brut_cuvee.jpg",
+      "localPath": "/assets/images/dishes/brut_cuvee.jpg",
+      "alt": "Wines"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/nalli_biryani.jpg",
+      "localPath": "/assets/images/dishes/nalli_biryani.jpg",
+      "alt": "Best Sellers"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/paneer_masala.jpg",
+      "localPath": "/assets/images/dishes/paneer_masala.jpg",
+      "alt": "Vegetarian"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/guntur_chicken.jpg",
+      "localPath": "/assets/images/dishes/guntur_chicken.jpg",
+      "alt": "Spicy Picks"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/mutton_biryani.jpg",
+      "localPath": "/assets/images/dishes/mutton_biryani.jpg",
+      "alt": "Signature Combos"
+    },
+    {
+      "type": "pdf",
+      "url": "https://antera.com.au/assets/images/menu/Latest-menu.pdf",
+      "localPath": "/assets/images/menu/Latest-menu.pdf",
+      "label": "Download Menu"
+    }
+  ],
+  "stylesheets": [
+    "/assets/css/style.css",
+    "/assets/css/animations.css",
+    "/assets/css/banner.css"
+  ],
+  "scripts": [
+    "https://www.googletagmanager.com/gtag/js?id=G-J8919308CE",
+    "/assets/js/main.js"
+  ]
+}

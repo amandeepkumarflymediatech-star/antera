@@ -1,0 +1,334 @@
+[
+  {
+    "loc": "https://antera.com.au/",
+    "lastmod": "2025-01-01",
+    "changefreq": "weekly",
+    "priority": "1.0",
+    "images": [
+      "https://antera.com.au/assets/images/hero/hero-with-food.png",
+      "https://antera.com.au/assets/images/hero/hero_feast.jpg",
+      "https://antera.com.au/assets/images/hero/hero_exterior.jpg",
+      "https://antera.com.au/assets/images/dishes/grand_feast.jpg",
+      "https://antera.com.au/assets/images/dishes/mutton_biryani.jpg",
+      "https://antera.com.au/assets/images/dishes/butter_chicken_card.png",
+      "https://antera.com.au/assets/images/logo.png"
+    ]
+  },
+  {
+    "loc": "https://antera.com.au/menu",
+    "lastmod": "2025-01-01",
+    "changefreq": "weekly",
+    "priority": "0.9",
+    "images": [
+      "https://antera.com.au/assets/images/dishes/chicken_biryani.jpg",
+      "https://antera.com.au/assets/images/dishes/tandoori_chicken_hero.jpg",
+      "https://antera.com.au/assets/images/dishes/mutton_ghee_roast.jpg",
+      "https://antera.com.au/assets/images/dishes/masala_dosa.jpg",
+      "https://antera.com.au/assets/images/dishes/chicken_65.jpg",
+      "https://antera.com.au/assets/images/dishes/paneer_tikka_grill.jpg",
+      "https://antera.com.au/assets/images/dishes/gulab_jamun.jpg",
+      "https://antera.com.au/assets/images/dishes/mango_lassi.jpg",
+      "https://antera.com.au/assets/images/dishes/garlic_naan.jpg",
+      "https://antera.com.au/assets/images/dishes/schezwan_rice.jpg",
+      "https://antera.com.au/assets/images/dishes/nalli_biryani.jpg",
+      "https://antera.com.au/assets/images/dishes/grill_platter.jpg"
+    ]
+  },
+  {
+    "loc": "https://antera.com.au/about",
+    "lastmod": "2025-01-01",
+    "changefreq": "monthly",
+    "priority": "0.7",
+    "images": [
+      "https://antera.com.au/assets/images/bg/spices_hero.jpg",
+      "https://antera.com.au/assets/images/bg/ingredients.jpg"
+    ]
+  },
+  {
+    "loc": "https://antera.com.au/gallery",
+    "lastmod": "2025-01-01",
+    "changefreq": "monthly",
+    "priority": "0.6",
+    "images": [
+      "https://antera.com.au/assets/images/dishes/seafood.jpg",
+      "https://antera.com.au/assets/images/dishes/feast_full_platter.jpg",
+      "https://antera.com.au/assets/images/dishes/feast_thali_mutton.jpg",
+      "https://antera.com.au/assets/images/dishes/feast_thali_fish.jpg",
+      "https://antera.com.au/assets/images/dishes/bahubali_land_sea.jpg",
+      "https://antera.com.au/assets/images/dishes/bahubali_nonveg.jpg",
+      "https://antera.com.au/assets/images/hero/hero_exterior.jpg"
+    ]
+  },
+  {
+    "loc": "https://antera.com.au/catering",
+    "lastmod": "2025-01-01",
+    "changefreq": "monthly",
+    "priority": "0.8",
+    "images": [
+      "https://antera.com.au/assets/images/dishes/feast_full_platter.jpg",
+      "https://antera.com.au/assets/images/dishes/grand_feast.jpg",
+      "https://antera.com.au/assets/images/dishes/grill_platter.jpg",
+      "https://antera.com.au/assets/images/dishes/mutton_biryani.jpg"
+    ]
+  },
+  {
+    "loc": "https://antera.com.au/franchise",
+    "lastmod": "2025-01-01",
+    "changefreq": "monthly",
+    "priority": "0.7",
+    "images": [
+      "https://antera.com.au/assets/images/logo.png",
+      "https://antera.com.au/assets/images/hero/hero_exterior.jpg"
+    ]
+  },
+  {
+    "loc": "https://antera.com.au/contact",
+    "lastmod": "2025-01-01",
+    "changefreq": "monthly",
+    "priority": "0.7",
+    "images": [
+      "https://antera.com.au/assets/images/hero/hero_exterior.jpg",
+      "https://antera.com.au/assets/images/logo.png"
+    ]
+  },
+  {
+    "loc": "https://antera.com.au/reservation",
+    "lastmod": "2025-01-01",
+    "changefreq": "monthly",
+    "priority": "0.8",
+    "images": [
+      "https://antera.com.au/assets/images/dishes/chicken_starter_drink.jpg",
+      "https://antera.com.au/assets/images/dishes/feast_full_platter.jpg"
+    ]
+  },
+  {
+    "loc": "https://antera.com.au/menu?category=starters",
+    "lastmod": null,
+    "changefreq": "monthly",
+    "priority": "0.5",
+    "images": [
+      "https://antera.com.au/assets/images/dishes/chicken_65.jpg",
+      "https://antera.com.au/assets/images/dishes/chicken_lollypop.jpg",
+      "https://antera.com.au/assets/images/dishes/paneer_65.jpg",
+      "https://antera.com.au/assets/images/dishes/samosa_chat.jpg"
+    ]
+  },
+  {
+    "loc": "https://antera.com.au/menu?category=flame-grills",
+    "lastmod": null,
+    "changefreq": "monthly",
+    "priority": "0.5",
+    "images": [
+      "https://antera.com.au/assets/images/dishes/tandoori_chicken_hero.jpg",
+      "https://antera.com.au/assets/images/dishes/grill_platter.jpg",
+      "https://antera.com.au/assets/images/dishes/mutton_seekh.jpg",
+      "https://antera.com.au/assets/images/dishes/grilled_prawns.jpg"
+    ]
+  },
+  {
+    "loc": "https://antera.com.au/menu?category=curries",
+    "lastmod": null,
+    "changefreq": "monthly",
+    "priority": "0.5",
+    "images": [
+      "https://antera.com.au/assets/images/dishes/mutton_ghee_roast.jpg",
+      "https://antera.com.au/assets/images/dishes/butter_chicken_card.png",
+      "https://antera.com.au/assets/images/dishes/prawns_curry.jpg",
+      "https://antera.com.au/assets/images/dishes/palak_paneer.jpg"
+    ]
+  },
+  {
+    "loc": "https://antera.com.au/menu?category=biryanis",
+    "lastmod": null,
+    "changefreq": "monthly",
+    "priority": "0.5",
+    "images": [
+      "https://antera.com.au/assets/images/dishes/chicken_biryani.jpg",
+      "https://antera.com.au/assets/images/dishes/mutton_biryani.jpg",
+      "https://antera.com.au/assets/images/dishes/nalli_biryani.jpg",
+      "https://antera.com.au/assets/images/dishes/paneer_biryani.jpg"
+    ]
+  },
+  {
+    "loc": "https://antera.com.au/menu?category=idli-dosa",
+    "lastmod": null,
+    "changefreq": "monthly",
+    "priority": "0.5",
+    "images": [
+      "https://antera.com.au/assets/images/dishes/masala_dosa.jpg",
+      "https://antera.com.au/assets/images/dishes/rava_dosa.jpg",
+      "https://antera.com.au/assets/images/dishes/idli.jpg",
+      "https://antera.com.au/assets/images/dishes/dosa_chicken_curry.jpg"
+    ]
+  },
+  {
+    "loc": "https://antera.com.au/menu?category=indo-chinese",
+    "lastmod": null,
+    "changefreq": "monthly",
+    "priority": "0.5",
+    "images": [
+      "https://antera.com.au/assets/images/dishes/schezwan_rice.jpg",
+      "https://antera.com.au/assets/images/dishes/triple_schezwan.jpg",
+      "https://antera.com.au/assets/images/dishes/veg_manchurian.jpg",
+      "https://antera.com.au/assets/images/dishes/chinese_chopsuey.jpg"
+    ]
+  },
+  {
+    "loc": "https://antera.com.au/menu?category=grand-feast",
+    "lastmod": null,
+    "changefreq": "weekly",
+    "priority": "0.6",
+    "images": [
+      "https://antera.com.au/assets/images/dishes/grand_feast.jpg",
+      "https://antera.com.au/assets/images/dishes/feast_full_platter.jpg",
+      "https://antera.com.au/assets/images/dishes/feast_thali_mutton.jpg",
+      "https://antera.com.au/assets/images/dishes/feast_thali_fish.jpg",
+      "https://antera.com.au/assets/images/dishes/bahubali_land_sea.jpg"
+    ]
+  },
+  {
+    "loc": "https://antera.com.au/menu?category=signature-combos",
+    "lastmod": null,
+    "changefreq": "monthly",
+    "priority": "0.5",
+    "images": [
+      "https://antera.com.au/assets/images/dishes/mutton_biryani.jpg",
+      "https://antera.com.au/assets/images/dishes/chicken_starter_drink.jpg"
+    ]
+  },
+  {
+    "loc": "https://antera.com.au/menu?category=desserts",
+    "lastmod": null,
+    "changefreq": "monthly",
+    "priority": "0.5",
+    "images": [
+      "https://antera.com.au/assets/images/dishes/gulab_jamun.jpg",
+      "https://antera.com.au/assets/images/dishes/gulab_jamun_ghosla.jpg",
+      "https://antera.com.au/assets/images/dishes/rasmalai.jpg",
+      "https://antera.com.au/assets/images/dishes/double_ka_meetha.jpg",
+      "https://antera.com.au/assets/images/dishes/khubani_meetha.jpg"
+    ]
+  },
+  {
+    "loc": "https://antera.com.au/menu?category=drinks",
+    "lastmod": null,
+    "changefreq": "monthly",
+    "priority": "0.5",
+    "images": [
+      "https://antera.com.au/assets/images/dishes/mango_lassi.jpg",
+      "https://antera.com.au/assets/images/dishes/masala_chai.jpg",
+      "https://antera.com.au/assets/images/dishes/jal_jeera.jpg",
+      "https://antera.com.au/assets/images/dishes/lychee_cocktail.jpg"
+    ]
+  },
+  {
+    "loc": "https://antera.com.au/menu?category=breads-sides",
+    "lastmod": null,
+    "changefreq": "monthly",
+    "priority": "0.5",
+    "images": [
+      "https://antera.com.au/assets/images/dishes/garlic_naan.jpg",
+      "https://antera.com.au/assets/images/dishes/cheese_naan.jpg",
+      "https://antera.com.au/assets/images/dishes/malabar_roti.jpg",
+      "https://antera.com.au/assets/images/dishes/plain_roti.jpg"
+    ]
+  },
+  {
+    "loc": "https://antera.com.au/function-centre",
+    "lastmod": "2026-12-05",
+    "changefreq": "monthly",
+    "priority": "0.8",
+    "images": []
+  },
+  {
+    "loc": "https://antera.com.au/blog/",
+    "lastmod": "2026-12-08",
+    "changefreq": "weekly",
+    "priority": "0.8",
+    "images": []
+  },
+  {
+    "loc": "https://antera.com.au/blog/indian-desserts-beyond-gulab-jamun-a-guide-to-textures-flavours-and-festive-sweets",
+    "lastmod": "2026-12-18",
+    "changefreq": "monthly",
+    "priority": "0.7",
+    "images": []
+  },
+  {
+    "loc": "https://antera.com.au/blog/ordering-indian-food-guide-how-to-order-a-balanced-indian-meal-for-the-first-time",
+    "lastmod": "2026-12-18",
+    "changefreq": "monthly",
+    "priority": "0.7",
+    "images": []
+  },
+  {
+    "loc": "https://antera.com.au/blog/what-bhojpuri-dishes-are-recommended-if-you-are-trying-uttar-pradesh-and-bihari-cuisine-for-the-first-time",
+    "lastmod": "2026-12-18",
+    "changefreq": "monthly",
+    "priority": "0.7",
+    "images": []
+  },
+  {
+    "loc": "https://antera.com.au/blog/what-do-you-order-from-the-vegetarian-menu-for-high-protein",
+    "lastmod": "2026-12-18",
+    "changefreq": "monthly",
+    "priority": "0.7",
+    "images": []
+  },
+  {
+    "loc": "https://antera.com.au/blog/what-are-the-popular-lip-smacking-dishes-of-the-malwa-region",
+    "lastmod": "2026-12-18",
+    "changefreq": "monthly",
+    "priority": "0.7",
+    "images": []
+  },
+  {
+    "loc": "https://antera.com.au/blog/what-are-the-signature-dishes-of-chettinad-cuisine-in-tamil-nadu",
+    "lastmod": "2026-12-18",
+    "changefreq": "monthly",
+    "priority": "0.7",
+    "images": []
+  },
+  {
+    "loc": "https://antera.com.au/blog/how-to-choose-your-spice-level-at-an-indian-restaurant-without-losing-the-flavour",
+    "lastmod": "2026-12-18",
+    "changefreq": "monthly",
+    "priority": "0.7",
+    "images": []
+  },
+  {
+    "loc": "https://antera.com.au/blog/which-are-the-famous-and-must-try-dishes-of-indian-street-food",
+    "lastmod": "2026-12-18",
+    "changefreq": "monthly",
+    "priority": "0.7",
+    "images": []
+  },
+  {
+    "loc": "https://antera.com.au/blog/how-is-a-small-ingredient-coriander-important-for-every-indian-dish",
+    "lastmod": "2026-12-18",
+    "changefreq": "monthly",
+    "priority": "0.7",
+    "images": []
+  },
+  {
+    "loc": "https://antera.com.au/blog/how-to-order-indian-food-for-easy-group-sharing",
+    "lastmod": "2026-12-18",
+    "changefreq": "monthly",
+    "priority": "0.7",
+    "images": []
+  },
+  {
+    "loc": "https://antera.com.au/blog/too-much-curry-or-not-enough-naan-how-much-indian-takeout-to-order-depending-on-the-number-of-members",
+    "lastmod": "2026-12-18",
+    "changefreq": "monthly",
+    "priority": "0.7",
+    "images": []
+  },
+  {
+    "loc": "https://antera.com.au/blog/indian-wedding-catering-comprehensive-guide-to-indian-wedding-food",
+    "lastmod": "2026-12-18",
+    "changefreq": "monthly",
+    "priority": "0.7",
+    "images": []
+  }
+]

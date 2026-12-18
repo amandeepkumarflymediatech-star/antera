@@ -1,0 +1,969 @@
+{
+  "url": "https://antera.com.au/reservation",
+  "route": "/reservation",
+  "pathname": "/reservation",
+  "query": {},
+  "status": 200,
+  "finalUrl": "https://antera.com.au/reservation",
+  "redirected": false,
+  "rawHtmlFile": "raw-html/reservation.html",
+  "seo": {
+    "title": "Indian Restaurant Booking Riverstone | Reserve a Table",
+    "description": "Book your Antera table for lunch, dinner, birthdays, anniversaries, group dining and celebrations. Choose your date, time and number of guests online.",
+    "keywords": null,
+    "robots": "index, follow",
+    "author": null,
+    "viewport": "width=device-width, initial-scale=1.0",
+    "canonical": "https://antera.com.au/reservation",
+    "openGraph": {
+      "og:title": "Your Table at Antera Awaits",
+      "og:description": "Choose your preferred date, time and number of guests, then reserve your Antera Riverstone dining experience online.",
+      "og:type": "restaurant",
+      "og:url": "https://antera.com.au/reservation",
+      "og:image": "https://antera.com.au/assets/images/hero/hero-with-food.png"
+    },
+    "twitter": {},
+    "icons": [
+      {
+        "rel": "icon",
+        "type": "image/png",
+        "sizes": null,
+        "href": "/assets/images/logo.png"
+      }
+    ],
+    "alternates": [],
+    "otherMeta": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "@id": "https://antera.com.au/#restaurant",
+        "name": "Antera Riverstone",
+        "url": "https://antera.com.au/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://antera.com.au/assets/images/logo.png"
+        },
+        "description": "Antera Riverstone is an Indian restaurant in Riverstone, NSW, serving authentic Indian cuisine for lunch, dinner, family dining, celebrations and catered events.",
+        "telephone": "+61 2 8605 2666",
+        "email": "anterariv@gmail.com",
+        "servesCuisine": "Indian",
+        "menu": "https://antera.com.au/menu",
+        "acceptsReservations": true,
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "50 Garfield Road East",
+          "addressLocality": "Riverstone",
+          "addressRegion": "NSW",
+          "postalCode": "2765",
+          "addressCountry": "AU"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "https://schema.org/Monday",
+              "https://schema.org/Tuesday",
+              "https://schema.org/Wednesday",
+              "https://schema.org/Thursday",
+              "https://schema.org/Friday"
+            ],
+            "opens": "12:00",
+            "closes": "22:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "https://schema.org/Saturday",
+              "https://schema.org/Sunday"
+            ],
+            "opens": "11:00",
+            "closes": "23:59"
+          }
+        ],
+        "potentialAction": {
+          "@type": "ReserveAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://antera.com.au/reservation",
+            "inLanguage": "en-AU",
+            "actionPlatform": [
+              "https://schema.org/DesktopWebPlatform",
+              "https://schema.org/MobileWebPlatform"
+            ]
+          },
+          "result": {
+            "@type": "FoodEstablishmentReservation",
+            "name": "Reserve a table at Antera Riverstone"
+          }
+        }
+      }
+    ]
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "id": null,
+      "className": null,
+      "text": "Reserve a Table"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": null,
+      "text": "Book Your Experience"
+    },
+    {
+      "tag": "h4",
+      "id": null,
+      "className": null,
+      "text": "Riverstone"
+    }
+  ],
+  "sections": [
+    {
+      "tag": "section",
+      "id": null,
+      "className": "section-pad",
+      "headings": [
+        {
+          "tag": "h2",
+          "text": "Book Your Experience"
+        },
+        {
+          "tag": "h4",
+          "text": "Riverstone"
+        }
+      ],
+      "paragraphs": [
+        "Dine With Us",
+        "Reserve your table at Antera Riverstone. We'll make sure your visit is unforgettable.",
+        "50 Garfield Rd E, Riverstone NSW 2765",
+        "Mon – Fri: 12:00 - 22:00",
+        "Sat – Sun: 11:00 - 22:00"
+      ],
+      "listItems": [],
+      "ctas": [
+        {
+          "tag": "button",
+          "text": "Confirm Reservation",
+          "href": null,
+          "className": "btn btn-primary"
+        },
+        {
+          "tag": "a",
+          "text": "+61 481 552 666",
+          "href": "tel:+61481552666",
+          "className": null
+        },
+        {
+          "tag": "a",
+          "text": "02 8605 2666",
+          "href": "tel:0286052666",
+          "className": null
+        }
+      ],
+      "text": "Dine With Us Book Your Experience Reserve your table at Antera Riverstone. We'll make sure your visit is unforgettable. Full Name * Phone Number * Email Address Select Branch * Riverstone 50 Garfield Rd E, Riverstone Preferred Date * Preferred Time * Select time 11:00 AM 11:30 AM 12:00 PM 12:30 PM 1:00 PM 1:30 PM 2:00 PM 2:30 PM 3:00 PM 3:30 PM 4:00 PM 4:30 PM 5:00 PM 5:30 PM 6:00 PM 6:30 PM 7:00 PM 7:30 PM 8:00 PM 8:30 PM 9:00 PM 9:30 PM 10:00 PM Number of Guests * 1 Guest 2 Guests 3 Guests 4 Guests 5 Guests 6 Guests 7 Guests 8 Guests 9 Guests 10 Guests 11 Guests 12 Guests 13 Guests 14 Guests 15 Guests 16 Guests 17 Guests 18 Guests 19 Guests 20 Guests 21 Guests 22 Guests 23 Guests 24 Guests 25 Guests 26 Guests 27 Guests 28 Guests 29 Guests 30 Guests 31 Guests 32 Guests 33 Guests 34 Guests 35 Guests 36 Guests 37 Guests 38 Guests 39 Guests 40 Guests 41 Guests 42 Guests 43 Guests 44 Guests 45 Guests 46 Guests 47 Guests 48 Guests 49 Guests 50 Guests Special Occasion None / Regular Dining Birthday Anniversary Corporate Event Other Celebration Special Requests Confirm Reservation Riverstone 50 Garfield Rd E, Riverstone NSW 2765 Mon – Fri: 12:00 - 22:00 Sat – Sun: 11:00 - 22:00 +61 481 552 666 02 8605 2666"
+    }
+  ],
+  "mainText": "Home Menu Veg Starters Non Veg Starters Kababs & Tikkas Soups Indo Chinese Mains - Veg Indo Chinese Mains - Non Veg Dosa (Lunch Only) Kids Menu Veg Curries Non Veg Curries Weekday Lunch Thali Antera Signature Combos Biryanis - Non Veg Biryanis - Veg Breads Rice Antera Grand Feast Desserts Beverages Mocktails Cocktails Beers Spirits Wines Our Story Gallery Catering & Events Function Centre Franchise Contact 📅 Reserve Table Book Your Visit Reserve a Table Home›Reservation Dine With Us Book Your Experience Reserve your table at Antera Riverstone. We'll make sure your visit is unforgettable. Full Name * Phone Number * Email Address Select Branch * Riverstone 50 Garfield Rd E, Riverstone Preferred Date * Preferred Time * Select time 11:00 AM 11:30 AM 12:00 PM 12:30 PM 1:00 PM 1:30 PM 2:00 PM 2:30 PM 3:00 PM 3:30 PM 4:00 PM 4:30 PM 5:00 PM 5:30 PM 6:00 PM 6:30 PM 7:00 PM 7:30 PM 8:00 PM 8:30 PM 9:00 PM 9:30 PM 10:00 PM Number of Guests * 1 Guest 2 Guests 3 Guests 4 Guests 5 Guests 6 Guests 7 Guests 8 Guests 9 Guests 10 Guests 11 Guests 12 Guests 13 Guests 14 Guests 15 Guests 16 Guests 17 Guests 18 Guests 19 Guests 20 Guests 21 Guests 22 Guests 23 Guests 24 Guests 25 Guests 26 Guests 27 Guests 28 Guests 29 Guests 30 Guests 31 Guests 32 Guests 33 Guests 34 Guests 35 Guests 36 Guests 37 Guests 38 Guests 39 Guests 40 Guests 41 Guests 42 Guests 43 Guests 44 Guests 45 Guests 46 Guests 47 Guests 48 Guests 49 Guests 50 Guests Special Occasion None / Regular Dining Birthday Anniversary Corporate Event Other Celebration Special Requests Confirm Reservation Riverstone 50 Garfield Rd E, Riverstone NSW 2765 Mon – Fri: 12:00 - 22:00 Sat – Sun: 11:00 - 22:00 +61 481 552 666 02 8605 2666 Floating Buttons Container --> Online Order Download Menu × ← →",
+  "forms": [
+    {
+      "id": null,
+      "className": null,
+      "action": "/reservation",
+      "method": "POST",
+      "fields": [
+        {
+          "tag": "input",
+          "type": "hidden",
+          "name": "csrf_token",
+          "id": null,
+          "placeholder": null,
+          "required": false,
+          "value": "dd96e7ecca60aae6c6e2bc5952759034296ddc75f61f0f20ff9f3c75489c4d01"
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "website_url_hp",
+          "id": null,
+          "placeholder": null,
+          "required": false,
+          "value": null
+        },
+        {
+          "tag": "input",
+          "type": "hidden",
+          "name": "form_start_time",
+          "id": null,
+          "placeholder": null,
+          "required": false,
+          "value": "1797578996"
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "name",
+          "id": null,
+          "placeholder": "Your full name",
+          "required": true,
+          "value": null
+        },
+        {
+          "tag": "input",
+          "type": "tel",
+          "name": "phone",
+          "id": null,
+          "placeholder": "+61 4XX XXX XXX",
+          "required": true,
+          "value": null
+        },
+        {
+          "tag": "input",
+          "type": "email",
+          "name": "email",
+          "id": null,
+          "placeholder": "your@email.com",
+          "required": false,
+          "value": null
+        },
+        {
+          "tag": "input",
+          "type": "radio",
+          "name": "branch",
+          "id": null,
+          "placeholder": null,
+          "required": true,
+          "value": "Riverstone"
+        },
+        {
+          "tag": "input",
+          "type": "date",
+          "name": "date",
+          "id": null,
+          "placeholder": null,
+          "required": true,
+          "value": null
+        },
+        {
+          "tag": "select",
+          "type": null,
+          "name": "time",
+          "id": null,
+          "placeholder": null,
+          "required": true,
+          "value": null,
+          "options": [
+            {
+              "value": "",
+              "text": "Select time"
+            },
+            {
+              "value": "11:00 AM",
+              "text": "11:00 AM"
+            },
+            {
+              "value": "11:30 AM",
+              "text": "11:30 AM"
+            },
+            {
+              "value": "12:00 PM",
+              "text": "12:00 PM"
+            },
+            {
+              "value": "12:30 PM",
+              "text": "12:30 PM"
+            },
+            {
+              "value": "1:00 PM",
+              "text": "1:00 PM"
+            },
+            {
+              "value": "1:30 PM",
+              "text": "1:30 PM"
+            },
+            {
+              "value": "2:00 PM",
+              "text": "2:00 PM"
+            },
+            {
+              "value": "2:30 PM",
+              "text": "2:30 PM"
+            },
+            {
+              "value": "3:00 PM",
+              "text": "3:00 PM"
+            },
+            {
+              "value": "3:30 PM",
+              "text": "3:30 PM"
+            },
+            {
+              "value": "4:00 PM",
+              "text": "4:00 PM"
+            },
+            {
+              "value": "4:30 PM",
+              "text": "4:30 PM"
+            },
+            {
+              "value": "5:00 PM",
+              "text": "5:00 PM"
+            },
+            {
+              "value": "5:30 PM",
+              "text": "5:30 PM"
+            },
+            {
+              "value": "6:00 PM",
+              "text": "6:00 PM"
+            },
+            {
+              "value": "6:30 PM",
+              "text": "6:30 PM"
+            },
+            {
+              "value": "7:00 PM",
+              "text": "7:00 PM"
+            },
+            {
+              "value": "7:30 PM",
+              "text": "7:30 PM"
+            },
+            {
+              "value": "8:00 PM",
+              "text": "8:00 PM"
+            },
+            {
+              "value": "8:30 PM",
+              "text": "8:30 PM"
+            },
+            {
+              "value": "9:00 PM",
+              "text": "9:00 PM"
+            },
+            {
+              "value": "9:30 PM",
+              "text": "9:30 PM"
+            },
+            {
+              "value": "10:00 PM",
+              "text": "10:00 PM"
+            }
+          ]
+        },
+        {
+          "tag": "select",
+          "type": null,
+          "name": "guests",
+          "id": null,
+          "placeholder": null,
+          "required": true,
+          "value": null,
+          "options": [
+            {
+              "value": "1",
+              "text": "1 Guest"
+            },
+            {
+              "value": "2",
+              "text": "2 Guests"
+            },
+            {
+              "value": "3",
+              "text": "3 Guests"
+            },
+            {
+              "value": "4",
+              "text": "4 Guests"
+            },
+            {
+              "value": "5",
+              "text": "5 Guests"
+            },
+            {
+              "value": "6",
+              "text": "6 Guests"
+            },
+            {
+              "value": "7",
+              "text": "7 Guests"
+            },
+            {
+              "value": "8",
+              "text": "8 Guests"
+            },
+            {
+              "value": "9",
+              "text": "9 Guests"
+            },
+            {
+              "value": "10",
+              "text": "10 Guests"
+            },
+            {
+              "value": "11",
+              "text": "11 Guests"
+            },
+            {
+              "value": "12",
+              "text": "12 Guests"
+            },
+            {
+              "value": "13",
+              "text": "13 Guests"
+            },
+            {
+              "value": "14",
+              "text": "14 Guests"
+            },
+            {
+              "value": "15",
+              "text": "15 Guests"
+            },
+            {
+              "value": "16",
+              "text": "16 Guests"
+            },
+            {
+              "value": "17",
+              "text": "17 Guests"
+            },
+            {
+              "value": "18",
+              "text": "18 Guests"
+            },
+            {
+              "value": "19",
+              "text": "19 Guests"
+            },
+            {
+              "value": "20",
+              "text": "20 Guests"
+            },
+            {
+              "value": "21",
+              "text": "21 Guests"
+            },
+            {
+              "value": "22",
+              "text": "22 Guests"
+            },
+            {
+              "value": "23",
+              "text": "23 Guests"
+            },
+            {
+              "value": "24",
+              "text": "24 Guests"
+            },
+            {
+              "value": "25",
+              "text": "25 Guests"
+            },
+            {
+              "value": "26",
+              "text": "26 Guests"
+            },
+            {
+              "value": "27",
+              "text": "27 Guests"
+            },
+            {
+              "value": "28",
+              "text": "28 Guests"
+            },
+            {
+              "value": "29",
+              "text": "29 Guests"
+            },
+            {
+              "value": "30",
+              "text": "30 Guests"
+            },
+            {
+              "value": "31",
+              "text": "31 Guests"
+            },
+            {
+              "value": "32",
+              "text": "32 Guests"
+            },
+            {
+              "value": "33",
+              "text": "33 Guests"
+            },
+            {
+              "value": "34",
+              "text": "34 Guests"
+            },
+            {
+              "value": "35",
+              "text": "35 Guests"
+            },
+            {
+              "value": "36",
+              "text": "36 Guests"
+            },
+            {
+              "value": "37",
+              "text": "37 Guests"
+            },
+            {
+              "value": "38",
+              "text": "38 Guests"
+            },
+            {
+              "value": "39",
+              "text": "39 Guests"
+            },
+            {
+              "value": "40",
+              "text": "40 Guests"
+            },
+            {
+              "value": "41",
+              "text": "41 Guests"
+            },
+            {
+              "value": "42",
+              "text": "42 Guests"
+            },
+            {
+              "value": "43",
+              "text": "43 Guests"
+            },
+            {
+              "value": "44",
+              "text": "44 Guests"
+            },
+            {
+              "value": "45",
+              "text": "45 Guests"
+            },
+            {
+              "value": "46",
+              "text": "46 Guests"
+            },
+            {
+              "value": "47",
+              "text": "47 Guests"
+            },
+            {
+              "value": "48",
+              "text": "48 Guests"
+            },
+            {
+              "value": "49",
+              "text": "49 Guests"
+            },
+            {
+              "value": "50",
+              "text": "50 Guests"
+            }
+          ]
+        },
+        {
+          "tag": "select",
+          "type": null,
+          "name": "occasion",
+          "id": null,
+          "placeholder": null,
+          "required": false,
+          "value": null,
+          "options": [
+            {
+              "value": "",
+              "text": "None / Regular Dining"
+            },
+            {
+              "value": "Birthday",
+              "text": "Birthday"
+            },
+            {
+              "value": "Anniversary",
+              "text": "Anniversary"
+            },
+            {
+              "value": "Corporate",
+              "text": "Corporate Event"
+            },
+            {
+              "value": "Other",
+              "text": "Other Celebration"
+            }
+          ]
+        },
+        {
+          "tag": "textarea",
+          "type": null,
+          "name": "requests",
+          "id": null,
+          "placeholder": "Dietary requirements, seating preferences, allergies, cake arrangements...",
+          "required": false,
+          "value": null
+        },
+        {
+          "tag": "button",
+          "type": "submit",
+          "name": null,
+          "id": null,
+          "placeholder": null,
+          "required": false,
+          "value": null,
+          "text": "Confirm Reservation"
+        }
+      ]
+    },
+    {
+      "id": null,
+      "className": "newsletter-form",
+      "action": "/ajax/subscribe.php",
+      "method": "POST",
+      "fields": [
+        {
+          "tag": "input",
+          "type": "hidden",
+          "name": "csrf_token",
+          "id": null,
+          "placeholder": null,
+          "required": false,
+          "value": "dd96e7ecca60aae6c6e2bc5952759034296ddc75f61f0f20ff9f3c75489c4d01"
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "website_url_hp",
+          "id": null,
+          "placeholder": null,
+          "required": false,
+          "value": null
+        },
+        {
+          "tag": "input",
+          "type": "hidden",
+          "name": "form_start_time",
+          "id": null,
+          "placeholder": null,
+          "required": false,
+          "value": "1797578996"
+        },
+        {
+          "tag": "input",
+          "type": "email",
+          "name": "email",
+          "id": null,
+          "placeholder": "Your email address",
+          "required": true,
+          "value": null
+        },
+        {
+          "tag": "button",
+          "type": "submit",
+          "name": null,
+          "id": null,
+          "placeholder": null,
+          "required": false,
+          "value": null,
+          "text": "Join"
+        }
+      ]
+    }
+  ],
+  "links": {
+    "internal": [
+      "https://antera.com.au/",
+      "https://antera.com.au/about",
+      "https://antera.com.au/assets/images/menu/Latest-menu.pdf",
+      "https://antera.com.au/blog/",
+      "https://antera.com.au/catering",
+      "https://antera.com.au/contact",
+      "https://antera.com.au/franchise",
+      "https://antera.com.au/function-centre",
+      "https://antera.com.au/gallery",
+      "https://antera.com.au/menu",
+      "https://antera.com.au/menu?category=antera-grand-feast",
+      "https://antera.com.au/menu?category=antera-signature-combos",
+      "https://antera.com.au/menu?category=beers",
+      "https://antera.com.au/menu?category=beverages",
+      "https://antera.com.au/menu?category=biryanis-non-veg",
+      "https://antera.com.au/menu?category=biryanis-veg",
+      "https://antera.com.au/menu?category=breads",
+      "https://antera.com.au/menu?category=cocktails",
+      "https://antera.com.au/menu?category=desserts",
+      "https://antera.com.au/menu?category=dosa-lunch-only",
+      "https://antera.com.au/menu?category=indo-chinese-mains-non-veg",
+      "https://antera.com.au/menu?category=indo-chinese-mains-veg",
+      "https://antera.com.au/menu?category=kababs-tikkas",
+      "https://antera.com.au/menu?category=kids-menu",
+      "https://antera.com.au/menu?category=mocktails",
+      "https://antera.com.au/menu?category=non-veg-curries",
+      "https://antera.com.au/menu?category=non-veg-starters",
+      "https://antera.com.au/menu?category=rice",
+      "https://antera.com.au/menu?category=soups",
+      "https://antera.com.au/menu?category=spirits",
+      "https://antera.com.au/menu?category=veg-curries",
+      "https://antera.com.au/menu?category=veg-starters",
+      "https://antera.com.au/menu?category=weekday-lunch-thali",
+      "https://antera.com.au/menu?category=wines",
+      "https://antera.com.au/reservation"
+    ],
+    "external": [
+      "https://flymediatech.com/",
+      "https://orderonline-antera.twirll.com/order-online/menu",
+      "https://wa.me/61481552666",
+      "https://www.facebook.com/people/Antera-Riverstone/61578949727535/",
+      "https://www.instagram.com/anterariverstone/",
+      "https://www.tiktok.com/@antera.riverstone"
+    ],
+    "tel": [
+      "tel:+61481552666",
+      "tel:0286052666"
+    ],
+    "mailto": [
+      "mailto:anterariv@gmail.com"
+    ]
+  },
+  "media": [
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/logo.png",
+      "localPath": "/assets/images/logo.png",
+      "alt": "Antera",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_biryani.jpg",
+      "localPath": "/assets/images/dishes/chicken_biryani.jpg",
+      "alt": "Category Preview",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/svg/handi.png",
+      "localPath": "/assets/svg/handi.png",
+      "alt": "",
+      "title": null,
+      "width": "120",
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/svg/mandala.png",
+      "localPath": "/assets/svg/mandala.png",
+      "alt": "",
+      "title": null,
+      "width": "200",
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/svg/saffron.png",
+      "localPath": "/assets/svg/saffron.png",
+      "alt": "",
+      "title": null,
+      "width": "80",
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/gobi_65_chilli.jpg",
+      "localPath": "/assets/images/dishes/gobi_65_chilli.jpg",
+      "alt": "Veg Starters"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_65_chilli.jpg",
+      "localPath": "/assets/images/dishes/chicken_65_chilli.jpg",
+      "alt": "Non Veg Starters"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/tandoori_chicken.jpg",
+      "localPath": "/assets/images/dishes/tandoori_chicken.jpg",
+      "alt": "Kababs & Tikkas"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/manchow_soup_new.jpg",
+      "localPath": "/assets/images/dishes/manchow_soup_new.jpg",
+      "alt": "Soups"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/veg_manchurian.jpg",
+      "localPath": "/assets/images/dishes/veg_manchurian.jpg",
+      "alt": "Indo Chinese Mains - Veg"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_chilli.jpg",
+      "localPath": "/assets/images/dishes/chicken_chilli.jpg",
+      "alt": "Indo Chinese Mains - Non Veg"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/dosa_varieties.jpg",
+      "localPath": "/assets/images/dishes/dosa_varieties.jpg",
+      "alt": "Dosa (Lunch Only)"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_nuggets.jpg",
+      "localPath": "/assets/images/dishes/chicken_nuggets.jpg",
+      "alt": "Kids Menu"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/palak_paneer.jpg",
+      "localPath": "/assets/images/dishes/palak_paneer.jpg",
+      "alt": "Veg Curries"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/mutton_curry.jpg",
+      "localPath": "/assets/images/dishes/mutton_curry.jpg",
+      "alt": "Non Veg Curries"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/feast_thali_mutton.jpg",
+      "localPath": "/assets/images/dishes/feast_thali_mutton.jpg",
+      "alt": "Weekday Lunch Thali"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/combo_pakodi_korma.jpg",
+      "localPath": "/assets/images/dishes/combo_pakodi_korma.jpg",
+      "alt": "Antera Signature Combos"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_biryani.jpg",
+      "localPath": "/assets/images/dishes/chicken_biryani.jpg",
+      "alt": "Biryanis - Non Veg"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/mix_veg_biryani.jpg",
+      "localPath": "/assets/images/dishes/mix_veg_biryani.jpg",
+      "alt": "Biryanis - Veg"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/garlic_naan.jpg",
+      "localPath": "/assets/images/dishes/garlic_naan.jpg",
+      "alt": "Breads"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/jeera_rice.jpg",
+      "localPath": "/assets/images/dishes/jeera_rice.jpg",
+      "alt": "Rice"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/grand_feast.jpg",
+      "localPath": "/assets/images/dishes/grand_feast.jpg",
+      "alt": "Antera Grand Feast"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/gulab_jamun.jpg",
+      "localPath": "/assets/images/dishes/gulab_jamun.jpg",
+      "alt": "Desserts"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/mango_lassi.jpg",
+      "localPath": "/assets/images/dishes/mango_lassi.jpg",
+      "alt": "Beverages"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/lychee_cocktail.jpg",
+      "localPath": "/assets/images/dishes/lychee_cocktail.jpg",
+      "alt": "Mocktails"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/long_island_cocktail.jpg",
+      "localPath": "/assets/images/dishes/long_island_cocktail.jpg",
+      "alt": "Cocktails"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/beer_bottles.jpg",
+      "localPath": "/assets/images/dishes/beer_bottles.jpg",
+      "alt": "Beers"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chivas.jpg",
+      "localPath": "/assets/images/dishes/chivas.jpg",
+      "alt": "Spirits"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/brut_cuvee.jpg",
+      "localPath": "/assets/images/dishes/brut_cuvee.jpg",
+      "alt": "Wines"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/nalli_biryani.jpg",
+      "localPath": "/assets/images/dishes/nalli_biryani.jpg",
+      "alt": "Best Sellers"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/paneer_masala.jpg",
+      "localPath": "/assets/images/dishes/paneer_masala.jpg",
+      "alt": "Vegetarian"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/guntur_chicken.jpg",
+      "localPath": "/assets/images/dishes/guntur_chicken.jpg",
+      "alt": "Spicy Picks"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/mutton_biryani.jpg",
+      "localPath": "/assets/images/dishes/mutton_biryani.jpg",
+      "alt": "Signature Combos"
+    },
+    {
+      "type": "pdf",
+      "url": "https://antera.com.au/assets/images/menu/Latest-menu.pdf",
+      "localPath": "/assets/images/menu/Latest-menu.pdf",
+      "label": "Download Menu"
+    },
+    {
+      "type": "css-inline-url",
+      "url": "https://antera.com.au/assets/images/hero/hero_feast.jpg",
+      "localPath": "/assets/images/hero/hero_feast.jpg"
+    }
+  ],
+  "stylesheets": [
+    "/assets/css/style.css",
+    "/assets/css/animations.css",
+    "/assets/css/banner.css"
+  ],
+  "scripts": [
+    "https://www.googletagmanager.com/gtag/js?id=G-J8919308CE",
+    "https://challenges.cloudflare.com/turnstile/v0/api.js",
+    "/assets/js/main.js"
+  ]
+}

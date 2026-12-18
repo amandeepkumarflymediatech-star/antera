@@ -1,0 +1,679 @@
+{
+  "url": "https://antera.com.au/blog/what-bhojpuri-dishes-are-recommended-if-you-are-trying-uttar-pradesh-and-bihari-cuisine-for-the-first-time",
+  "route": "/blog/what-bhojpuri-dishes-are-recommended-if-you-are-trying-uttar-pradesh-and-bihari-cuisine-for-the-first-time",
+  "pathname": "/blog/what-bhojpuri-dishes-are-recommended-if-you-are-trying-uttar-pradesh-and-bihari-cuisine-for-the-first-time",
+  "query": {},
+  "status": 200,
+  "finalUrl": "https://antera.com.au/blog/what-bhojpuri-dishes-are-recommended-if-you-are-trying-uttar-pradesh-and-bihari-cuisine-for-the-first-time",
+  "redirected": false,
+  "rawHtmlFile": "raw-html/blog/what-bhojpuri-dishes-are-recommended-if-you-are-trying-uttar-pradesh-and-bihari-cuisine-for-the-first-time.html",
+  "seo": {
+    "title": "Recommended dishes for Uttar Pradesh and Bihari cuisine",
+    "description": "Check the first time Uttar Pradesh and Bihari cuisine, what dishes you need to choose from them, and what are the top Bhojpuri dishes you can try.",
+    "keywords": null,
+    "robots": "noindex, follow",
+    "author": null,
+    "viewport": "width=device-width, initial-scale=1.0",
+    "canonical": "https://antera.com.au/blog/what-bhojpuri-dishes-are-recommended-if-you-are-trying-uttar-pradesh-and-bihari-cuisine-for-the-first-time",
+    "openGraph": {
+      "og:title": "Top dishes for the Uttar Pradesh and Bihari cuisine",
+      "og:description": "Some Bhojpuri dishes you can try if you are going to try Uttar Pradesh and Bihari cuisine for the first time in your life. To choose which ones to try, check out our article.",
+      "og:type": "article",
+      "og:url": "https://antera.com.au/blog/what-bhojpuri-dishes-are-recommended-if-you-are-trying-uttar-pradesh-and-bihari-cuisine-for-the-first-time",
+      "og:image": "https://antera.com.au/assets/uploads/blog/a8341e5797f0b43e0a8da219e6ea0993.png"
+    },
+    "twitter": {},
+    "icons": [
+      {
+        "rel": "icon",
+        "type": "image/png",
+        "sizes": null,
+        "href": "/assets/images/logo.png"
+      }
+    ],
+    "alternates": [],
+    "otherMeta": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "@id": "https://antera.com.au/#restaurant",
+        "name": "Antera Riverstone",
+        "url": "https://antera.com.au/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://antera.com.au/assets/images/logo.png"
+        },
+        "description": "Antera Riverstone is an Indian restaurant in Riverstone, NSW, serving authentic Indian cuisine for lunch, dinner, family dining, celebrations and catered events.",
+        "telephone": "+61 2 8605 2666",
+        "email": "anterariv@gmail.com",
+        "servesCuisine": "Indian",
+        "menu": "https://antera.com.au/menu",
+        "acceptsReservations": true,
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "50 Garfield Road East",
+          "addressLocality": "Riverstone",
+          "addressRegion": "NSW",
+          "postalCode": "2765",
+          "addressCountry": "AU"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "https://schema.org/Monday",
+              "https://schema.org/Tuesday",
+              "https://schema.org/Wednesday",
+              "https://schema.org/Thursday",
+              "https://schema.org/Friday"
+            ],
+            "opens": "12:00",
+            "closes": "22:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "https://schema.org/Saturday",
+              "https://schema.org/Sunday"
+            ],
+            "opens": "11:00",
+            "closes": "23:59"
+          }
+        ],
+        "potentialAction": {
+          "@type": "ReserveAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://antera.com.au/reservation",
+            "inLanguage": "en-AU",
+            "actionPlatform": [
+              "https://schema.org/DesktopWebPlatform",
+              "https://schema.org/MobileWebPlatform"
+            ]
+          },
+          "result": {
+            "@type": "FoodEstablishmentReservation",
+            "name": "Reserve a table at Antera Riverstone"
+          }
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "What Bhojpuri dishes are recommended if you are trying Uttar Pradesh and Bihari cuisine for the first time?",
+        "description": "",
+        "author": {
+          "@type": "Organization",
+          "name": "Antera Restaurant"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Antera Restaurant",
+          "url": "https://antera.com.au"
+        }
+      }
+    ]
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "id": null,
+      "className": "post-hero-title",
+      "text": "What Bhojpuri dishes are recommended if you are trying Uttar Pradesh and Bihari cuisine for the first time?"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": "ql-align-justify",
+      "text": "Litti Chokha"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": "ql-align-justify",
+      "text": "Sattu Paratha"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": "ql-align-justify",
+      "text": "Thekua"
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "className": "ql-align-justify",
+      "text": "Conclusion"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": null,
+      "text": "Frequently Asked Questions"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": null,
+      "text": "More from Antera"
+    }
+  ],
+  "sections": [
+    {
+      "tag": "article",
+      "id": null,
+      "className": "blog-post",
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "What Bhojpuri dishes are recommended if you are trying Uttar Pradesh and Bihari cuisine for the first time?"
+        },
+        {
+          "tag": "h2",
+          "text": "Litti Chokha"
+        },
+        {
+          "tag": "h2",
+          "text": "Sattu Paratha"
+        },
+        {
+          "tag": "h2",
+          "text": "Thekua"
+        },
+        {
+          "tag": "h3",
+          "text": "Conclusion"
+        },
+        {
+          "tag": "h2",
+          "text": "Frequently Asked Questions"
+        },
+        {
+          "tag": "h2",
+          "text": "More from Antera"
+        }
+      ],
+      "paragraphs": [
+        "Bhojpuri cuisine is famous because of its simple ingredients, rich flavours and inviting tastes. Many Bhojpuri dishes are made with everyday ingredients such as wheat, rice, lentils, vegetables, gram flour and other local spices to add a more flavorful taste. All the meals are prepared using mustard oil because it gives a distinct aroma and flavor. If you want to try Uttar Pradesh and Bihar cuisine for the first time, You can start with Litti Chokha, Sattu Paratha, Chana Guhugni, Dal Pithi, Thekua, and Tilkut to introduce you to the unique and comforting flavors of this regional cuisine. By trying these dishes for the first time, you will enjoy them and still want to have more. This blog is going to show you the best dishes to try when you are in Bihar and Uttar Pradesh for the first time, and you won't be disappointed.",
+        "It is one of the best dishes associated with Bihar and Uttar Pradesh traditions. Litti consists of roasted wheat dough balls filled with a mixture of sattu, herbs, spices, and mustard oil. It is served with chokha, a mashed preparation made with roasted vegetables such as potatoes, tomatoes, and eggplant. You will appreciate this dish because of the presentation and serving style. When you are eating this dish, you are supposed to cut a piece of ghee-soaked Litti, quickly pick up a generous portion of the smoky chokha and eat them together. You feel the crunchiness of Litti chokha; it tastes so good, and obviously you enjoy the aroma.",
+        "Sattu is an ingredient you find in every Bhojpuri kitchen because it is already fully cooked. If a household runs out of cooking gas, firewood, or time, a nutritious meal can still be prepared. Sattu Paratha is made by stuffing wheat dough with roasted gram flour mixed with spices, herbs, onion, and mustard oil. Before it is served, you can smell the fresh aroma, which makes your taste buds go crazy. It is served with plain creamy yogurt, a side of sweet-sour tomato chutney and a spicy mango pickle to create a perfect temperature and flavor balance. You have to tear a soft piece to your own size, dip it well into the yogurt, take a bit of sweet-and-sour tomato chutney and take a bite.",
+        "This traditional snack is prepared with wheat flour, ghee, jaggery, sugar and aromatic ingredients such as cardamom. The dough is shaped into a round shape and deep-fried until it becomes crispy and golden. It is served when it cools in order to create a satisfying, biscuit-like crunch. First-timers will probably cherish it as a companion to an afternoon cup of hot, spicy ginger masala chai paired with Thekua cookie. The warmth of the chai melts ghee in the cookie with every bite, increasing the flavours of cardamom and fennel. Mostly, Thekua is prepared for festive celebrations as a way for people to experience the sweeter side of Bihar's cuisine.",
+        "If you want to enjoy exploring Uttar Pradesh and Bihar cuisines for the first time, start with Litti chokha, Sattu Paratha and Thekua. Bhojphuri cuisine offers plenty of flavours to discover whether you are vegetarian or you enjoy meat-based curries; these dishes cater for everyone. They provide you with a delicious introduction to the region's rich culinary traditions. Bhojphuri dishes help people understand and discover the unique tastes and food traditions of Bihar and Uttar Pradesh. At Antera, we provide different catering services: veg starters, non-veg, and kids' menu. Our chefs make it their mission to serve high-quality Indian food to satisfy your cravings. If you are planning to host a family party, feel free to contact us; we are here to satisfy our customers.",
+        "They use green chilies, red chilli, coriander, garlic, and mustard seeds, which are not heavy spices and are mild.",
+        "Masala Chaas, because it provides a cooling and refreshing taste, balances the spices and makes a great pairing.",
+        "Keep exploring"
+      ],
+      "listItems": [],
+      "ctas": [
+        {
+          "tag": "a",
+          "text": "Antera",
+          "href": "https://antera.com.au/",
+          "className": null
+        },
+        {
+          "tag": "a",
+          "text": "← Back to all blogs",
+          "href": "/blog/",
+          "className": null
+        },
+        {
+          "tag": "a",
+          "text": "Indian food Indian Wedding Catering: Comprehensive Guide To Indian Wedding Food Dec 7, 2026",
+          "href": "/blog/indian-wedding-catering-comprehensive-guide-to-indian-wedding-food",
+          "className": "post-related-slide"
+        },
+        {
+          "tag": "a",
+          "text": "Indian Food How to Choose Your Spice Level at an Indian Restaurant Without Losing the Flavour Oct 19, 2026",
+          "href": "/blog/how-to-choose-your-spice-level-at-an-indian-restaurant-without-losing-the-flavour",
+          "className": "post-related-slide"
+        },
+        {
+          "tag": "a",
+          "text": "Indian Food How To Order Indian Food For Easy Group Sharing? Sep 23, 2026",
+          "href": "/blog/how-to-order-indian-food-for-easy-group-sharing",
+          "className": "post-related-slide"
+        },
+        {
+          "tag": "a",
+          "text": "Indian Food What Do You Order From The Vegetarian Menu For High Protein? Sep 21, 2026",
+          "href": "/blog/what-do-you-order-from-the-vegetarian-menu-for-high-protein",
+          "className": "post-related-slide"
+        },
+        {
+          "tag": "a",
+          "text": "Indian Food What Are The Signature Dishes Of Chettinad Cuisine In Tamil Nadu? Aug 29, 2026",
+          "href": "/blog/what-are-the-signature-dishes-of-chettinad-cuisine-in-tamil-nadu",
+          "className": "post-related-slide"
+        },
+        {
+          "tag": "button",
+          "text": "←",
+          "href": null,
+          "className": null
+        },
+        {
+          "tag": "button",
+          "text": "→",
+          "href": null,
+          "className": null
+        }
+      ],
+      "text": "Indian Food What Bhojpuri dishes are recommended if you are trying Uttar Pradesh and Bihari cuisine for the first time? Aug 29, 2026 · 4 min read · 46 views Bhojpuri cuisine is famous because of its simple ingredients, rich flavours and inviting tastes. Many Bhojpuri dishes are made with everyday ingredients such as wheat, rice, lentils, vegetables, gram flour and other local spices to add a more flavorful taste. All the meals are prepared using mustard oil because it gives a distinct aroma and flavor. If you want to try Uttar Pradesh and Bihar cuisine for the first time, You can start with Litti Chokha, Sattu Paratha, Chana Guhugni, Dal Pithi, Thekua, and Tilkut to introduce you to the unique and comforting flavors of this regional cuisine. By trying these dishes for the first time, you will enjoy them and still want to have more. This blog is going to show you the best dishes to try when you are in Bihar and Uttar Pradesh for the first time, and you won't be disappointed. Litti ChokhaIt is one of the best dishes associated with Bihar and Uttar Pradesh traditions. Litti consists of roasted wheat dough balls filled with a mixture of sattu, herbs, spices, and mustard oil. It is served with chokha, a mashed preparation made with roasted vegetables such as potatoes, tomatoes, and eggplant. You will appreciate this dish because of the presentation and serving style. When you are eating this dish, you are supposed to cut a piece of ghee-soaked Litti, quickly pick up a generous portion of the smoky chokha and eat them together. You feel the crunchiness of Litti chokha; it tastes so good, and obviously you enjoy the aroma. Sattu ParathaSattu is an ingredient you find in every Bhojpuri kitchen because it is already fully cooked. If a household runs out of cooking gas, firewood, or time, a nutritious meal can still be prepared. Sattu Paratha is made by stuffing wheat dough with roasted gram flour mixed with spices, herbs, onion, and mustard oil. Before it is served, you can smell the fresh aroma, which makes your taste buds go crazy. It is served with plain creamy yogurt, a side of sweet-sour tomato chutney and a spicy mango pickle to create a perfect temperature and flavor balance. You have to tear a soft piece to your own size, dip it well into the yogurt, take a bit of sweet-and-sour tomato chutney and take a bite. Thekua This traditional snack is prepared with wheat flour, ghee, jaggery, sugar and aromatic ingredients such as cardamom. The dough is shaped into a round shape and deep-fried until it becomes crispy and golden. It is served when it cools in order to create a satisfying, biscuit-like crunch. First-timers will probably cherish it as a companion to an afternoon cup of hot, spicy ginger masala chai paired with Thekua cookie. The warmth of the chai melts ghee in the cookie with every bite, increasing the flavours of cardamom and fennel. Mostly, Thekua is prepared for festive celebrations as a way for people to experience the sweeter side of Bihar's cuisine. ConclusionIf you want to enjoy exploring Uttar Pradesh and Bihar cuisines for the first time, start with Litti chokha, Sattu Paratha and Thekua. Bhojphuri cuisine offers plenty of flavours to discover whether you are vegetarian or you enjoy meat-based curries; these dishes cater for everyone. They provide you with a delicious introduction to the region's rich culinary traditions. Bhojphuri dishes help people understand and discover the unique tastes and food traditions of Bihar and Uttar Pradesh. At Antera, we provide different catering services: veg starters, non-veg, and kids' menu. Our chefs make it their mission to serve high-quality Indian food to satisfy your cravings. If you are planning to host a family party, feel free to contact us; we are here to satisfy our customers. Frequently Asked Questions Are Bhojiphuri dishes spicy? They use green chilies, red chilli, coriander, garlic, and mustard seeds, which are not heavy spices and are mild. Which drink goes well with Bhojiphuri dishes, especially Sattu Paratha? Masala Chaas, because it provides a cooling and refreshing taste, balances the spices and makes a great pairing. ← Back to all blogs Keep exploring More from Antera Indian food Indian Wedding Catering: Comprehensive Guide To Indian Wedding Food Dec 7, 2026 Indian Food How to Choose Your Spice Level at an Indian Restaurant Without Losing the Flavour Oct 19, 2026 Indian Food How To Order Indian Food For Easy Group Sharing? Sep 23, 2026 Indian Food What Do You Order From The Vegetarian Menu For High Protein? Sep 21, 2026 Indian Food What Are The Signature Dishes Of Chettinad Cuisine In Tamil Nadu? Aug 29, 2026 ← 5 stories →"
+    }
+  ],
+  "mainText": "Home Menu Veg Starters Non Veg Starters Kababs & Tikkas Soups Indo Chinese Mains - Veg Indo Chinese Mains - Non Veg Dosa (Lunch Only) Kids Menu Veg Curries Non Veg Curries Weekday Lunch Thali Antera Signature Combos Biryanis - Non Veg Biryanis - Veg Breads Rice Antera Grand Feast Desserts Beverages Mocktails Cocktails Beers Spirits Wines Our Story Gallery Catering & Events Function Centre Franchise Contact 📅 Reserve Table Bhojpuri cuisine is famous because of its simple ingredients, rich flavours and inviting tastes. Many Bhojpuri dishes are made with everyday ingredients such as wheat, rice, lentils, vegetables, gram flour and other local spices to add a more flavorful taste. All the meals are prepared using mustard oil because it gives a distinct aroma and flavor. If you want to try Uttar Pradesh and Bihar cuisine for the first time, You can start with Litti Chokha, Sattu Paratha, Chana Guhugni, Dal Pithi, Thekua, and Tilkut to introduce you to the unique and comforting flavors of this regional cuisine. By trying these dishes for the first time, you will enjoy them and still want to have more. This blog is going to show you the best dishes to try when you are in Bihar and Uttar Pradesh for the first time, and you won't be disappointed. Litti ChokhaIt is one of the best dishes associated with Bihar and Uttar Pradesh traditions. Litti consists of roasted wheat dough balls filled with a mixture of sattu, herbs, spices, and mustard oil. It is served with chokha, a mashed preparation made with roasted vegetables such as potatoes, tomatoes, and eggplant. You will appreciate this dish because of the presentation and serving style. When you are eating this dish, you are supposed to cut a piece of ghee-soaked Litti, quickly pick up a generous portion of the smoky chokha and eat them together. You feel the crunchiness of Litti chokha; it tastes so good, and obviously you enjoy the aroma. Sattu ParathaSattu is an ingredient you find in every Bhojpuri kitchen because it is already fully cooked. If a household runs out of cooking gas, firewood, or time, a nutritious meal can still be prepared. Sattu Paratha is made by stuffing wheat dough with roasted gram flour mixed with spices, herbs, onion, and mustard oil. Before it is served, you can smell the fresh aroma, which makes your taste buds go crazy. It is served with plain creamy yogurt, a side of sweet-sour tomato chutney and a spicy mango pickle to create a perfect temperature and flavor balance. You have to tear a soft piece to your own size, dip it well into the yogurt, take a bit of sweet-and-sour tomato chutney and take a bite. Thekua This traditional snack is prepared with wheat flour, ghee, jaggery, sugar and aromatic ingredients such as cardamom. The dough is shaped into a round shape and deep-fried until it becomes crispy and golden. It is served when it cools in order to create a satisfying, biscuit-like crunch. First-timers will probably cherish it as a companion to an afternoon cup of hot, spicy ginger masala chai paired with Thekua cookie. The warmth of the chai melts ghee in the cookie with every bite, increasing the flavours of cardamom and fennel. Mostly, Thekua is prepared for festive celebrations as a way for people to experience the sweeter side of Bihar's cuisine. ConclusionIf you want to enjoy exploring Uttar Pradesh and Bihar cuisines for the first time, start with Litti chokha, Sattu Paratha and Thekua. Bhojphuri cuisine offers plenty of flavours to discover whether you are vegetarian or you enjoy meat-based curries; these dishes cater for everyone. They provide you with a delicious introduction to the region's rich culinary traditions. Bhojphuri dishes help people understand and discover the unique tastes and food traditions of Bihar and Uttar Pradesh. At Antera, we provide different catering services: veg starters, non-veg, and kids' menu. Our chefs make it their mission to serve high-quality Indian food to satisfy your cravings. If you are planning to host a family party, feel free to contact us; we are here to satisfy our customers. Frequently Asked Questions Are Bhojiphuri dishes spicy? They use green chilies, red chilli, coriander, garlic, and mustard seeds, which are not heavy spices and are mild. Which drink goes well with Bhojiphuri dishes, especially Sattu Paratha? Masala Chaas, because it provides a cooling and refreshing taste, balances the spices and makes a great pairing. ← Back to all blogs Keep exploring More from Antera Indian food Indian Wedding Catering: Comprehensive Guide To Indian Wedding Food Dec 7, 2026 Indian Food How to Choose Your Spice Level at an Indian Restaurant Without Losing the Flavour Oct 19, 2026 Indian Food How To Order Indian Food For Easy Group Sharing? Sep 23, 2026 Indian Food What Do You Order From The Vegetarian Menu For High Protein? Sep 21, 2026 Indian Food What Are The Signature Dishes Of Chettinad Cuisine In Tamil Nadu? Aug 29, 2026 ← 5 stories → Floating Buttons Container --> Online Order Download Menu × ← →",
+  "forms": [
+    {
+      "id": null,
+      "className": "newsletter-form",
+      "action": "/ajax/subscribe.php",
+      "method": "POST",
+      "fields": [
+        {
+          "tag": "input",
+          "type": "hidden",
+          "name": "csrf_token",
+          "id": null,
+          "placeholder": null,
+          "required": false,
+          "value": "49b7a5d77f740514191712fbd3a56da342d1308a7ec9b911dcba7f07bccb2711"
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "website_url_hp",
+          "id": null,
+          "placeholder": null,
+          "required": false,
+          "value": null
+        },
+        {
+          "tag": "input",
+          "type": "hidden",
+          "name": "form_start_time",
+          "id": null,
+          "placeholder": null,
+          "required": false,
+          "value": "1797579001"
+        },
+        {
+          "tag": "input",
+          "type": "email",
+          "name": "email",
+          "id": null,
+          "placeholder": "Your email address",
+          "required": true,
+          "value": null
+        },
+        {
+          "tag": "button",
+          "type": "submit",
+          "name": null,
+          "id": null,
+          "placeholder": null,
+          "required": false,
+          "value": null,
+          "text": "Join"
+        }
+      ]
+    }
+  ],
+  "links": {
+    "internal": [
+      "https://antera.com.au/",
+      "https://antera.com.au/about",
+      "https://antera.com.au/assets/images/menu/Latest-menu.pdf",
+      "https://antera.com.au/blog/",
+      "https://antera.com.au/blog/how-to-choose-your-spice-level-at-an-indian-restaurant-without-losing-the-flavour",
+      "https://antera.com.au/blog/how-to-order-indian-food-for-easy-group-sharing",
+      "https://antera.com.au/blog/indian-wedding-catering-comprehensive-guide-to-indian-wedding-food",
+      "https://antera.com.au/blog/what-are-the-signature-dishes-of-chettinad-cuisine-in-tamil-nadu",
+      "https://antera.com.au/blog/what-do-you-order-from-the-vegetarian-menu-for-high-protein",
+      "https://antera.com.au/catering",
+      "https://antera.com.au/contact",
+      "https://antera.com.au/franchise",
+      "https://antera.com.au/function-centre",
+      "https://antera.com.au/gallery",
+      "https://antera.com.au/menu",
+      "https://antera.com.au/menu?category=antera-grand-feast",
+      "https://antera.com.au/menu?category=antera-signature-combos",
+      "https://antera.com.au/menu?category=beers",
+      "https://antera.com.au/menu?category=beverages",
+      "https://antera.com.au/menu?category=biryanis-non-veg",
+      "https://antera.com.au/menu?category=biryanis-veg",
+      "https://antera.com.au/menu?category=breads",
+      "https://antera.com.au/menu?category=cocktails",
+      "https://antera.com.au/menu?category=desserts",
+      "https://antera.com.au/menu?category=dosa-lunch-only",
+      "https://antera.com.au/menu?category=indo-chinese-mains-non-veg",
+      "https://antera.com.au/menu?category=indo-chinese-mains-veg",
+      "https://antera.com.au/menu?category=kababs-tikkas",
+      "https://antera.com.au/menu?category=kids-menu",
+      "https://antera.com.au/menu?category=mocktails",
+      "https://antera.com.au/menu?category=non-veg-curries",
+      "https://antera.com.au/menu?category=non-veg-starters",
+      "https://antera.com.au/menu?category=rice",
+      "https://antera.com.au/menu?category=soups",
+      "https://antera.com.au/menu?category=spirits",
+      "https://antera.com.au/menu?category=veg-curries",
+      "https://antera.com.au/menu?category=veg-starters",
+      "https://antera.com.au/menu?category=weekday-lunch-thali",
+      "https://antera.com.au/menu?category=wines",
+      "https://antera.com.au/reservation"
+    ],
+    "external": [
+      "https://flymediatech.com/",
+      "https://orderonline-antera.twirll.com/order-online/menu",
+      "https://wa.me/61481552666",
+      "https://www.facebook.com/people/Antera-Riverstone/61578949727535/",
+      "https://www.instagram.com/anterariverstone/",
+      "https://www.tiktok.com/@antera.riverstone"
+    ],
+    "tel": [
+      "tel:+61481552666",
+      "tel:0286052666"
+    ],
+    "mailto": [
+      "mailto:anterariv@gmail.com"
+    ]
+  },
+  "media": [
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/logo.png",
+      "localPath": "/assets/images/logo.png",
+      "alt": "Antera",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_biryani.jpg",
+      "localPath": "/assets/images/dishes/chicken_biryani.jpg",
+      "alt": "Category Preview",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/blog/a8341e5797f0b43e0a8da219e6ea0993.png",
+      "localPath": "/assets/uploads/blog/a8341e5797f0b43e0a8da219e6ea0993.png",
+      "alt": "What Bhojpuri dishes are recommended if you are trying Uttar Pradesh and Bihari cuisine for the first time?",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/blog/c103b721c92bbafc8831b5e4de4a8e60.png",
+      "localPath": "/assets/uploads/blog/c103b721c92bbafc8831b5e4de4a8e60.png",
+      "alt": "Indian Wedding Catering: Comprehensive Guide To Indian Wedding Food",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/blog/e711cdb1d5cae9b82775a91c5e85c8eb.png",
+      "localPath": "/assets/uploads/blog/e711cdb1d5cae9b82775a91c5e85c8eb.png",
+      "alt": "How to Choose Your Spice Level at an Indian Restaurant Without Losing the Flavour",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/blog/9b128cc831420cf1d1e90b5114c72770.png",
+      "localPath": "/assets/uploads/blog/9b128cc831420cf1d1e90b5114c72770.png",
+      "alt": "How To Order Indian Food For Easy Group Sharing?",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/blog/e73578a66bd65544296c8e6e6fb29417.png",
+      "localPath": "/assets/uploads/blog/e73578a66bd65544296c8e6e6fb29417.png",
+      "alt": "What Do You Order From The Vegetarian Menu For High Protein?",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/blog/55c05f4b664ebcd275ee6cc1ed916171.png",
+      "localPath": "/assets/uploads/blog/55c05f4b664ebcd275ee6cc1ed916171.png",
+      "alt": "What Are The Signature Dishes Of Chettinad Cuisine In Tamil Nadu?",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/svg/handi.png",
+      "localPath": "/assets/svg/handi.png",
+      "alt": "",
+      "title": null,
+      "width": "120",
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/svg/mandala.png",
+      "localPath": "/assets/svg/mandala.png",
+      "alt": "",
+      "title": null,
+      "width": "200",
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/svg/saffron.png",
+      "localPath": "/assets/svg/saffron.png",
+      "alt": "",
+      "title": null,
+      "width": "80",
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/gobi_65_chilli.jpg",
+      "localPath": "/assets/images/dishes/gobi_65_chilli.jpg",
+      "alt": "Veg Starters"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_65_chilli.jpg",
+      "localPath": "/assets/images/dishes/chicken_65_chilli.jpg",
+      "alt": "Non Veg Starters"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/tandoori_chicken.jpg",
+      "localPath": "/assets/images/dishes/tandoori_chicken.jpg",
+      "alt": "Kababs & Tikkas"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/manchow_soup_new.jpg",
+      "localPath": "/assets/images/dishes/manchow_soup_new.jpg",
+      "alt": "Soups"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/veg_manchurian.jpg",
+      "localPath": "/assets/images/dishes/veg_manchurian.jpg",
+      "alt": "Indo Chinese Mains - Veg"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_chilli.jpg",
+      "localPath": "/assets/images/dishes/chicken_chilli.jpg",
+      "alt": "Indo Chinese Mains - Non Veg"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/dosa_varieties.jpg",
+      "localPath": "/assets/images/dishes/dosa_varieties.jpg",
+      "alt": "Dosa (Lunch Only)"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_nuggets.jpg",
+      "localPath": "/assets/images/dishes/chicken_nuggets.jpg",
+      "alt": "Kids Menu"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/palak_paneer.jpg",
+      "localPath": "/assets/images/dishes/palak_paneer.jpg",
+      "alt": "Veg Curries"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/mutton_curry.jpg",
+      "localPath": "/assets/images/dishes/mutton_curry.jpg",
+      "alt": "Non Veg Curries"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/feast_thali_mutton.jpg",
+      "localPath": "/assets/images/dishes/feast_thali_mutton.jpg",
+      "alt": "Weekday Lunch Thali"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/combo_pakodi_korma.jpg",
+      "localPath": "/assets/images/dishes/combo_pakodi_korma.jpg",
+      "alt": "Antera Signature Combos"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_biryani.jpg",
+      "localPath": "/assets/images/dishes/chicken_biryani.jpg",
+      "alt": "Biryanis - Non Veg"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/mix_veg_biryani.jpg",
+      "localPath": "/assets/images/dishes/mix_veg_biryani.jpg",
+      "alt": "Biryanis - Veg"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/garlic_naan.jpg",
+      "localPath": "/assets/images/dishes/garlic_naan.jpg",
+      "alt": "Breads"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/jeera_rice.jpg",
+      "localPath": "/assets/images/dishes/jeera_rice.jpg",
+      "alt": "Rice"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/grand_feast.jpg",
+      "localPath": "/assets/images/dishes/grand_feast.jpg",
+      "alt": "Antera Grand Feast"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/gulab_jamun.jpg",
+      "localPath": "/assets/images/dishes/gulab_jamun.jpg",
+      "alt": "Desserts"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/mango_lassi.jpg",
+      "localPath": "/assets/images/dishes/mango_lassi.jpg",
+      "alt": "Beverages"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/lychee_cocktail.jpg",
+      "localPath": "/assets/images/dishes/lychee_cocktail.jpg",
+      "alt": "Mocktails"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/long_island_cocktail.jpg",
+      "localPath": "/assets/images/dishes/long_island_cocktail.jpg",
+      "alt": "Cocktails"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/beer_bottles.jpg",
+      "localPath": "/assets/images/dishes/beer_bottles.jpg",
+      "alt": "Beers"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chivas.jpg",
+      "localPath": "/assets/images/dishes/chivas.jpg",
+      "alt": "Spirits"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/brut_cuvee.jpg",
+      "localPath": "/assets/images/dishes/brut_cuvee.jpg",
+      "alt": "Wines"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/nalli_biryani.jpg",
+      "localPath": "/assets/images/dishes/nalli_biryani.jpg",
+      "alt": "Best Sellers"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/paneer_masala.jpg",
+      "localPath": "/assets/images/dishes/paneer_masala.jpg",
+      "alt": "Vegetarian"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/guntur_chicken.jpg",
+      "localPath": "/assets/images/dishes/guntur_chicken.jpg",
+      "alt": "Spicy Picks"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/mutton_biryani.jpg",
+      "localPath": "/assets/images/dishes/mutton_biryani.jpg",
+      "alt": "Signature Combos"
+    },
+    {
+      "type": "pdf",
+      "url": "https://antera.com.au/assets/images/menu/Latest-menu.pdf",
+      "localPath": "/assets/images/menu/Latest-menu.pdf",
+      "label": "Download Menu"
+    }
+  ],
+  "stylesheets": [
+    "/assets/css/style.css",
+    "/assets/css/animations.css",
+    "/assets/css/banner.css",
+    "/assets/css/blog.css"
+  ],
+  "scripts": [
+    "https://www.googletagmanager.com/gtag/js?id=G-J8919308CE",
+    "/assets/js/main.js"
+  ]
+}

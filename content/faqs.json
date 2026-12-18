@@ -1,0 +1,210 @@
+[
+  {
+    "id": "faq-1",
+    "pageKey": "home",
+    "question": "If I am new to Indian food, then what can I order?",
+    "answer": "You can start with Samosa, Indian curries or Butter Chicken if you have not been introduced to an Indian flavor yet.",
+    "sortOrder": 0,
+    "isActive": true
+  },
+  {
+    "id": "faq-2",
+    "pageKey": "home",
+    "question": "What can I have with Malai Kofte to excite my taste buds?",
+    "answer": "You can pick any Indian flatbread with the pickles or any spicy chutney to balance the flavor of your whole meal.",
+    "sortOrder": 1,
+    "isActive": true
+  },
+  {
+    "id": "faq-3",
+    "pageKey": "home",
+    "question": "I love having spicy food on my table. So what can I order to fulfill my taste?",
+    "answer": "You can order Paneer Tikka Masala, which has a higher spice level, making it a perfect dish for spicy lovers.",
+    "sortOrder": 2,
+    "isActive": true
+  },
+  {
+    "id": "faq-4",
+    "pageKey": "home",
+    "question": "Which drink can I have with Indian starters?",
+    "answer": "You can have Mango Lassi or sweet Lassi with Indian starters to balance the flavors and make your beginning beautiful.",
+    "sortOrder": 3,
+    "isActive": true
+  },
+  {
+    "id": "faq-5",
+    "pageKey": "about",
+    "question": "Do you have time restrictions for bookings?",
+    "answer": "You can make a reservation from around 12 pm to 10 pm on weekdays and from around 11 am to 12 pm on weekends.",
+    "sortOrder": 0,
+    "isActive": true
+  },
+  {
+    "id": "faq-6",
+    "pageKey": "about",
+    "question": "What is the reservation process at Antera Riverstone?",
+    "answer": "You can book a reservation on our website and fill in all your details; we will save a table for you.",
+    "sortOrder": 1,
+    "isActive": true
+  },
+  {
+    "id": "faq-7",
+    "pageKey": "about",
+    "question": "Does Antera Riverstone do deliveries?",
+    "answer": "Yes, we provide deliveries. You can check out our website.",
+    "sortOrder": 2,
+    "isActive": true
+  },
+  {
+    "id": "faq-8",
+    "pageKey": "about",
+    "question": "Are you able to prepare a table for around 10 people or more?",
+    "answer": "It is possible for you to make a reservation for more than 10 people; you can send the details on our website.",
+    "sortOrder": 3,
+    "isActive": true
+  },
+  {
+    "id": "faq-9",
+    "pageKey": "about",
+    "question": "Is the menu mainly for Indian dishes?",
+    "answer": "Yes, the menu mainly offers Indian food.",
+    "sortOrder": 4,
+    "isActive": true
+  },
+  {
+    "id": "faq-10",
+    "pageKey": "catering",
+    "question": "What is the right time to hire caterers in Riverstone during this wedding season?",
+    "answer": "During the wedding season, you can book caterers in Riverstone 6 to 9 months before your wedding day so that the booking is done without any chaos.",
+    "sortOrder": 0,
+    "isActive": true
+  },
+  {
+    "id": "faq-11",
+    "pageKey": "catering",
+    "question": "Do you also provide catering services in private celebrations?",
+    "answer": "Yes, we do provide catering for your private celebrations, along with house parties, to make it a memorable experience for your entire life.",
+    "sortOrder": 1,
+    "isActive": true
+  },
+  {
+    "id": "faq-12",
+    "pageKey": "catering",
+    "question": "Do you prefer including dietary preferences in catering services or not?",
+    "answer": "Yes, we make sure to listen to your dietary preferences with the purpose of providing you and your guests with an amazing dining experience.",
+    "sortOrder": 2,
+    "isActive": true
+  },
+  {
+    "id": "faq-13",
+    "pageKey": "catering",
+    "question": "Which food options are generally included in the Indian catering in Riverstone?",
+    "answer": "Generally, in Indian catering in Riverstone, different food options such as tandoori and fried appetisers, along with Indian curries, flatbreads and typical desserts, are included to let your guests experience exceptional dining moments.",
+    "sortOrder": 3,
+    "isActive": true
+  },
+  {
+    "id": "faq-14",
+    "pageKey": "catering",
+    "question": "Is Biryani also included in your catering options or not?",
+    "answer": "Yes, we do include Biryani in our catering food options as well, adding balanced and warm flavors to your parties and celebrations.",
+    "sortOrder": 4,
+    "isActive": true
+  },
+  {
+    "id": "faq-15",
+    "pageKey": "catering",
+    "question": "What are the serving sizes for starters in catering in Riverstone?",
+    "answer": "The serving sizes for starters begin with 1 kg at Antera, providing you with sufficient servings of Indian starters for your guests through catering in Riverstone.",
+    "sortOrder": 5,
+    "isActive": true
+  },
+  {
+    "id": "faq-16",
+    "pageKey": "function-centre",
+    "question": "Do you have any online reservation system for occasional parties?",
+    "answer": "Yes, we do have an online table reservation system for the occasional parties, providing you with a chaos-free and relaxing party event.",
+    "sortOrder": 0,
+    "isActive": true
+  },
+  {
+    "id": "faq-17",
+    "pageKey": "function-centre",
+    "question": "Do you provide regular table services or not?",
+    "answer": "Yes, we do provide regular table services as well, including different discount options and proper seating arrangements.",
+    "sortOrder": 1,
+    "isActive": true
+  },
+  {
+    "id": "faq-18",
+    "pageKey": "function-centre",
+    "question": "What is the right way to reserve a table for a birthday party?",
+    "answer": "You can reserve the table for your birthday party through online mode or phone call, mention the locaked date, time and number of guests through online mode, for a simple reservation process.",
+    "sortOrder": 2,
+    "isActive": true
+  },
+  {
+    "id": "faq-19",
+    "pageKey": "function-centre",
+    "question": "Are there any rescheduling options for catering services or not?",
+    "answer": "Yes, if the mentioned date does not align with your regular dates, then you can reschedule the catering services by contacting us directly.",
+    "sortOrder": 3,
+    "isActive": true
+  },
+  {
+    "id": "faq-20",
+    "pageKey": "function-centre",
+    "question": "Do you accept last-minute events for catering or not?",
+    "answer": "Our catering service includes a 24-hour turnaround time to respond regarding your catering services, which you can coordinate with our team for urgent requirements.",
+    "sortOrder": 4,
+    "isActive": true
+  },
+  {
+    "id": "faq-21",
+    "pageKey": "franchise",
+    "question": "Is it possible to change the menu after being a franchisee?",
+    "answer": "No, the menu change option can not be taken independently as a franchisee; in fact, it is crucial to protect the integrity of the franchisor.",
+    "sortOrder": 0,
+    "isActive": true
+  },
+  {
+    "id": "faq-22",
+    "pageKey": "franchise",
+    "question": "How does the franchisor provide any help to the franchisee?",
+    "answer": "The franchisor basically helps the franchisee with the selection of a specific site, along with staff training and interior design layout.",
+    "sortOrder": 1,
+    "isActive": true
+  },
+  {
+    "id": "faq-23",
+    "pageKey": "franchise",
+    "question": "Does the franchisor help in the staff recruitment process?",
+    "answer": "The franchisor helps in the staff recruitment process in terms of providing job descriptions, along with helping in the staff training process, although the day-to-day hiring can be handled by the franchisee itself.",
+    "sortOrder": 2,
+    "isActive": true
+  },
+  {
+    "id": "faq-24",
+    "pageKey": "franchise",
+    "question": "What minimum financial investment is required to be a part of Antera’s family as a franchisee?",
+    "answer": "To get the detailed financial investment amount for being our franchisee, you can simply contact us, and we’ll make sure to guide you in the right manner.",
+    "sortOrder": 3,
+    "isActive": true
+  },
+  {
+    "id": "faq-25",
+    "pageKey": "franchise",
+    "question": "Can freshers become part of an Indian restaurant as a franchisee?",
+    "answer": "Yes, freshers can be part of an Indian restaurant as a franchisee; however, they need to consider their financial investment first, along with space and legal requirements, before starting.",
+    "sortOrder": 4,
+    "isActive": true
+  },
+  {
+    "id": "faq-26",
+    "pageKey": "franchise",
+    "question": "Are there any fees which need to be paid to the franchisor?",
+    "answer": "Yes, there's a one-time fee that needs to be paid to the franchisor, and it is usually mentioned beforehand only.",
+    "sortOrder": 5,
+    "isActive": true
+  }
+]

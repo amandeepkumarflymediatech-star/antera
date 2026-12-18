@@ -1,0 +1,707 @@
+{
+  "url": "https://antera.com.au/blog/what-do-you-order-from-the-vegetarian-menu-for-high-protein",
+  "route": "/blog/what-do-you-order-from-the-vegetarian-menu-for-high-protein",
+  "pathname": "/blog/what-do-you-order-from-the-vegetarian-menu-for-high-protein",
+  "query": {},
+  "status": 200,
+  "finalUrl": "https://antera.com.au/blog/what-do-you-order-from-the-vegetarian-menu-for-high-protein",
+  "redirected": false,
+  "rawHtmlFile": "raw-html/blog/what-do-you-order-from-the-vegetarian-menu-for-high-protein.html",
+  "seo": {
+    "title": "High-Protein Vegetarian Foods: What to Order When Dining Out",
+    "description": "Discover high-protein vegetarian menu options, including paneer, tofu, lentils, chickpeas and beans, plus tips for ordering balanced, protein-rich meals.",
+    "keywords": null,
+    "robots": "noindex, follow",
+    "author": null,
+    "viewport": "width=device-width, initial-scale=1.0",
+    "canonical": "https://antera.com.au/blog/what-do-you-order-from-the-vegetarian-menu-for-high-protein",
+    "openGraph": {
+      "og:title": "Which Vegetarian Dishes Are Rich in Protein?",
+      "og:description": "Explore delicious, protein-rich vegetarian dishes to order at restaurants, from paneer and lentil curries to tofu bowls and chickpea-based meals.",
+      "og:type": "article",
+      "og:url": "https://antera.com.au/blog/what-do-you-order-from-the-vegetarian-menu-for-high-protein",
+      "og:image": "/assets/uploads/blog/e73578a66bd65544296c8e6e6fb29417.png"
+    },
+    "twitter": {},
+    "icons": [
+      {
+        "rel": "icon",
+        "type": "image/png",
+        "sizes": null,
+        "href": "/assets/images/logo.png"
+      }
+    ],
+    "alternates": [],
+    "otherMeta": [],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "@id": "https://antera.com.au/#restaurant",
+        "name": "Antera Riverstone",
+        "url": "https://antera.com.au/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://antera.com.au/assets/images/logo.png"
+        },
+        "description": "Antera Riverstone is an Indian restaurant in Riverstone, NSW, serving authentic Indian cuisine for lunch, dinner, family dining, celebrations and catered events.",
+        "telephone": "+61 2 8605 2666",
+        "email": "anterariv@gmail.com",
+        "servesCuisine": "Indian",
+        "menu": "https://antera.com.au/menu",
+        "acceptsReservations": true,
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "50 Garfield Road East",
+          "addressLocality": "Riverstone",
+          "addressRegion": "NSW",
+          "postalCode": "2765",
+          "addressCountry": "AU"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "https://schema.org/Monday",
+              "https://schema.org/Tuesday",
+              "https://schema.org/Wednesday",
+              "https://schema.org/Thursday",
+              "https://schema.org/Friday"
+            ],
+            "opens": "12:00",
+            "closes": "22:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "https://schema.org/Saturday",
+              "https://schema.org/Sunday"
+            ],
+            "opens": "11:00",
+            "closes": "23:59"
+          }
+        ],
+        "potentialAction": {
+          "@type": "ReserveAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://antera.com.au/reservation",
+            "inLanguage": "en-AU",
+            "actionPlatform": [
+              "https://schema.org/DesktopWebPlatform",
+              "https://schema.org/MobileWebPlatform"
+            ]
+          },
+          "result": {
+            "@type": "FoodEstablishmentReservation",
+            "name": "Reserve a table at Antera Riverstone"
+          }
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "What Do You Order From The Vegetarian Menu For High Protein?",
+        "description": "Fulfilling nutritious goals is as simple as that. Traditional Indian kitchens are heavily dependent on pulses and paneer to make meals.",
+        "author": {
+          "@type": "Organization",
+          "name": "Antera Restaurant"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Antera Restaurant",
+          "url": "https://antera.com.au"
+        }
+      }
+    ]
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "id": null,
+      "className": "post-hero-title",
+      "text": "What Do You Order From The Vegetarian Menu For High Protein?"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": "ql-align-justify",
+      "text": "Let's take an example of one dish that is high in protein: Paneer Tacos."
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": null,
+      "text": "Frequently Asked Questions"
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "className": null,
+      "text": "More from Antera"
+    }
+  ],
+  "sections": [
+    {
+      "tag": "article",
+      "id": null,
+      "className": "blog-post",
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "What Do You Order From The Vegetarian Menu For High Protein?"
+        },
+        {
+          "tag": "h2",
+          "text": "Let's take an example of one dish that is high in protein: Paneer Tacos."
+        },
+        {
+          "tag": "h2",
+          "text": "Frequently Asked Questions"
+        },
+        {
+          "tag": "h2",
+          "text": "More from Antera"
+        }
+      ],
+      "paragraphs": [
+        "Fulfilling nutritious goals is as simple as that. Traditional Indian kitchens are heavily dependent on pulses and paneer to make meals.",
+        "By making it your preferred choice, you can easily fuel your body with high protein by using these ingredients that you are already using throughout the week. High-protein vegetarian Indian food includes dairy-based and plant-based products that support muscles, tissue growth, and help to maintain overall health. Common sources of protein included in Indian food items are pulses, paneer, sprouts, chana, milk, beans and whole grains. Including these foods in daily meals helps to maintain a balanced vegetarian diet.",
+        "But there is one frequent question that's on the mind of high-protein veg Indian people: are vegetarians getting enough protein without meat, eggs or fish? The answer to this question is yes; they can get enough protein without including meat, eggs, or fish in their dish by including ingredients like chickpeas, rajma, paneer, pulses and so on. Even if they go to restaurants, they can order dishes like paneer tacos, paneer bhurji, paneer tikka, rajma rice bowl, mushroom tikka and many more dishes according to their taste.",
+        "Along with that, in the restaurant you can order the following dishes as high-protein dishes:",
+        "Thecha Paneer Bowl",
+        "Protein source: yogurt and paneer",
+        "Instant Pot Rajma",
+        "Protein source: kidney beans",
+        "Spinach Khichdi",
+        "Protein highlight: moong dal",
+        "Khichdi's name is well known as the sick food, but this is not true! This spinach khichdi is very comforting and made with a combination of yellow moong dal, which is easy to digest and also highly protein-rich. The fresh spinach adds iron and protein.",
+        "You can prefer this when you feel something comforting, nourishing, warm and effortless.",
+        "Mixed Veg Cutlet(Includes Chickpeas)",
+        "Protein source: chickpea",
+        "Cucumber Raita",
+        "Protein source: Greek yogurt",
+        "A bowl of cucumber raita is the easiest protein boost that you can add to your meal. Greek yogurt is used for the thick texture and high protein content. You can easily get 10 g of protein from 100 g of Greek yogurt, as compared to 3 to 4 g of regular dahi. Taking two large bowls in a week helps reduce fat.",
+        "You can pair this raita with biryani, dal rice or any grain bowl.",
+        "Easy Methi Thepla",
+        "Protein highlights: whole grains paired with yogurt",
+        "Conclusion",
+        "Completing the daily protein target is easy with vegetarian dishes and delicious Indian cuisine. By focusing on protein-rich staples and lentils, Greek yogurt, and chickpeas, you can enjoy the amazing and delicious flavours without relying on meat. Ordering dishes like paneer ghee roast and Choti moti paneer from the rich vegetarian menu of Antera restaurant ensures a satisfying and balanced meal of high-protein vegetarian and Indian food in Riverstone. The diversity of Indian spices used in vegetarian dishes means you need to sacrifice good taste for complete nutrition.",
+        "Data sources:",
+        "Petite paprika",
+        "NSW Government Food Authority",
+        "The indian dishes that contain high protein rather than meat are paneer tikka, soya chunk curry, chickpea salad and cucumber raita.",
+        "When looking for high-protein dishes, you can avoid naans, creamy kormas, malai curries and sugary chutneys.",
+        "To make Indian meals higher in protein, you can pair them with roasted chana or peanuts; have besan chilla or moong dal chilla for breakfast and a bowl of dal rice for dinner; it's better to combine it with Greek yogurt.",
+        "As a snacking option, you can add roasted makhan, roasted channa or peanuts, sprouts chaat, and mixed veg cutlets cooked in an air fryer.",
+        "You can add smoothies made with milk, berries and fruits as high-protein, refreshing drinks. To add some sweetness, you can add a little honey, but no sugar.",
+        "Keep exploring"
+      ],
+      "listItems": [
+        "Firstly, for the outer layer of tacos, chefs can take that layer of besan ka chila”. To make that, what they have to do is take besan in a bowl and add some finely chopped veggies like onion, carrot, or grated carrots, then make a batter by slowly adding the water to make sure that the batter maintains consistency.",
+        "Then take the pan, grease it with olive oil, spread the batter evenly and cook it for 10 to 15 minutes; then your Chila is ready!",
+        "Then, for the filling, you can take the mixture of cheese and boiled chickpeas and mix it well by adding some veggies of your choice, some spices including oregano and chilli flakes.",
+        "Spread this filling on one side of the chilla, fold it from the other side, and toast it for 5 to 10 minutes, and your tasty, delicious, high-protein tacos are ready! Serve it with mint sauce or tomato ketchup.",
+        "You can order this bowl when you want to have something indulgent and tasty but with proper nourishment. In this bowl, soft paneer cubes are completely coated with chilli garlic Thecha, warm grains and finished with crunchy vegetables and a cool yogurt dressing.",
+        "The combination of paneer and yogurt is the perfect punch of high protein without any effort. The other reason to love this bowl is that it works as a complete meal bowl. You can take this bowl as lunch or dinner.",
+        "Rajma chawal nights are always the comfort nights in your home. Kidney beans are the protein-dense legumes that deliver the Punjabi-style flavour without simmering for 2 hours. No soaking is required.",
+        "Rajma is also a good source of fibre, so the combination of protein and fibre keeps you full for hours. Most people prefer it as a lunch meal so that they can work well with full energy for the rest of the day.",
+        "Snacks get skipped in the conversation of high-protein diets. But these mixed veg cutlets with a base of chickpeas make them an amazing dish. They are cooked in an air fryer with minimal olive oil until they turn crispy without deep frying.",
+        "The mixture of these cutlets contains boiled potatoes, chickpeas, and veggies, giving the best texture with high protein.",
+        "As per the name of Thepla, you might not consider it a protein source, but whole wheat flour and fenugreek are the nutritional boosters. Methi Thepla is a meal prep-friendly item in Indian kitchens.",
+        "You can store the mixture of Thepla in an airtight container and refrigerate it for 3 days, but make sure to warm it before serving.",
+        "For a complete balanced plate, you can pair it with cucumber raita or spinach khichdi."
+      ],
+      "ctas": [
+        {
+          "tag": "a",
+          "text": "High-protein vegetarian Indian food",
+          "href": "https://antera.com.au/menu.php?category=veg-curries",
+          "className": null
+        },
+        {
+          "tag": "a",
+          "text": "vegetarian menu of Antera restaurant",
+          "href": "https://antera.com.au/",
+          "className": null
+        },
+        {
+          "tag": "a",
+          "text": "high-protein vegetarian and Indian food in Riverstone",
+          "href": "https://antera.com.au/menu.php",
+          "className": null
+        },
+        {
+          "tag": "a",
+          "text": "Indian spices",
+          "href": "https://antera.com.au/blog/how-is-a-small-ingredient-coriander-important-for-every-indian-dish",
+          "className": null
+        },
+        {
+          "tag": "a",
+          "text": "← Back to all blogs",
+          "href": "/blog/",
+          "className": null
+        },
+        {
+          "tag": "a",
+          "text": "Indian food Indian Wedding Catering: Comprehensive Guide To Indian Wedding Food Dec 7, 2026",
+          "href": "/blog/indian-wedding-catering-comprehensive-guide-to-indian-wedding-food",
+          "className": "post-related-slide"
+        },
+        {
+          "tag": "a",
+          "text": "Indian Food How to Choose Your Spice Level at an Indian Restaurant Without Losing the Flavour Oct 19, 2026",
+          "href": "/blog/how-to-choose-your-spice-level-at-an-indian-restaurant-without-losing-the-flavour",
+          "className": "post-related-slide"
+        },
+        {
+          "tag": "a",
+          "text": "Indian Food How To Order Indian Food For Easy Group Sharing? Sep 23, 2026",
+          "href": "/blog/how-to-order-indian-food-for-easy-group-sharing",
+          "className": "post-related-slide"
+        },
+        {
+          "tag": "a",
+          "text": "Indian Food What Are The Signature Dishes Of Chettinad Cuisine In Tamil Nadu? Aug 29, 2026",
+          "href": "/blog/what-are-the-signature-dishes-of-chettinad-cuisine-in-tamil-nadu",
+          "className": "post-related-slide"
+        },
+        {
+          "tag": "a",
+          "text": "Indian Food What Bhojpuri dishes are recommended if you are trying Uttar Pradesh and Bihari cuisine for the first time? Aug 29, 2026",
+          "href": "/blog/what-bhojpuri-dishes-are-recommended-if-you-are-trying-uttar-pradesh-and-bihari-cuisine-for-the-first-time",
+          "className": "post-related-slide"
+        },
+        {
+          "tag": "button",
+          "text": "←",
+          "href": null,
+          "className": null
+        },
+        {
+          "tag": "button",
+          "text": "→",
+          "href": null,
+          "className": null
+        }
+      ],
+      "text": "Indian Food What Do You Order From The Vegetarian Menu For High Protein? Sep 21, 2026 · 5 min read · 56 views Fulfilling nutritious goals is as simple as that. Traditional Indian kitchens are heavily dependent on pulses and paneer to make meals. By making it your preferred choice, you can easily fuel your body with high protein by using these ingredients that you are already using throughout the week. High-protein vegetarian Indian food includes dairy-based and plant-based products that support muscles, tissue growth, and help to maintain overall health. Common sources of protein included in Indian food items are pulses, paneer, sprouts, chana, milk, beans and whole grains. Including these foods in daily meals helps to maintain a balanced vegetarian diet. But there is one frequent question that's on the mind of high-protein veg Indian people: are vegetarians getting enough protein without meat, eggs or fish? The answer to this question is yes; they can get enough protein without including meat, eggs, or fish in their dish by including ingredients like chickpeas, rajma, paneer, pulses and so on. Even if they go to restaurants, they can order dishes like paneer tacos, paneer bhurji, paneer tikka, rajma rice bowl, mushroom tikka and many more dishes according to their taste. Let's take an example of one dish that is high in protein: Paneer Tacos. Firstly, for the outer layer of tacos, chefs can take that layer of besan ka chila”. To make that, what they have to do is take besan in a bowl and add some finely chopped veggies like onion, carrot, or grated carrots, then make a batter by slowly adding the water to make sure that the batter maintains consistency. Then take the pan, grease it with olive oil, spread the batter evenly and cook it for 10 to 15 minutes; then your Chila is ready!Then, for the filling, you can take the mixture of cheese and boiled chickpeas and mix it well by adding some veggies of your choice, some spices including oregano and chilli flakes. Spread this filling on one side of the chilla, fold it from the other side, and toast it for 5 to 10 minutes, and your tasty, delicious, high-protein tacos are ready! Serve it with mint sauce or tomato ketchup. Along with that, in the restaurant you can order the following dishes as high-protein dishes:Thecha Paneer Bowl Protein source: yogurt and paneer You can order this bowl when you want to have something indulgent and tasty but with proper nourishment. In this bowl, soft paneer cubes are completely coated with chilli garlic Thecha, warm grains and finished with crunchy vegetables and a cool yogurt dressing. The combination of paneer and yogurt is the perfect punch of high protein without any effort. The other reason to love this bowl is that it works as a complete meal bowl. You can take this bowl as lunch or dinner. Instant Pot Rajma Protein source: kidney beansRajma chawal nights are always the comfort nights in your home. Kidney beans are the protein-dense legumes that deliver the Punjabi-style flavour without simmering for 2 hours. No soaking is required. Rajma is also a good source of fibre, so the combination of protein and fibre keeps you full for hours. Most people prefer it as a lunch meal so that they can work well with full energy for the rest of the day. Spinach KhichdiProtein highlight: moong dalKhichdi's name is well known as the sick food, but this is not true! This spinach khichdi is very comforting and made with a combination of yellow moong dal, which is easy to digest and also highly protein-rich. The fresh spinach adds iron and protein.You can prefer this when you feel something comforting, nourishing, warm and effortless. Mixed Veg Cutlet(Includes Chickpeas)Protein source: chickpea Snacks get skipped in the conversation of high-protein diets. But these mixed veg cutlets with a base of chickpeas make them an amazing dish. They are cooked in an air fryer with minimal olive oil until they turn crispy without deep frying. The mixture of these cutlets contains boiled potatoes, chickpeas, and veggies, giving the best texture with high protein. Cucumber Raita Protein source: Greek yogurt A bowl of cucumber raita is the easiest protein boost that you can add to your meal. Greek yogurt is used for the thick texture and high protein content. You can easily get 10 g of protein from 100 g of Greek yogurt, as compared to 3 to 4 g of regular dahi. Taking two large bowls in a week helps reduce fat. You can pair this raita with biryani, dal rice or any grain bowl. Easy Methi Thepla Protein highlights: whole grains paired with yogurt As per the name of Thepla, you might not consider it a protein source, but whole wheat flour and fenugreek are the nutritional boosters. Methi Thepla is a meal prep-friendly item in Indian kitchens. You can store the mixture of Thepla in an airtight container and refrigerate it for 3 days, but make sure to warm it before serving. For a complete balanced plate, you can pair it with cucumber raita or spinach khichdi. Conclusion Completing the daily protein target is easy with vegetarian dishes and delicious Indian cuisine. By focusing on protein-rich staples and lentils, Greek yogurt, and chickpeas, you can enjoy the amazing and delicious flavours without relying on meat. Ordering dishes like paneer ghee roast and Choti moti paneer from the rich vegetarian menu of Antera restaurant ensures a satisfying and balanced meal of high-protein vegetarian and Indian food in Riverstone. The diversity of Indian spices used in vegetarian dishes means you need to sacrifice good taste for complete nutrition. Data sources: Petite paprika NSW Government Food Authority Frequently Asked Questions Which Indian dishes contain high protein except meat? The indian dishes that contain high protein rather than meat are paneer tikka, soya chunk curry, chickpea salad and cucumber raita. What to avoid on an Indian menu when looking for high protein dishes? When looking for high-protein dishes, you can avoid naans, creamy kormas, malai curries and sugary chutneys. How to make Indian meals higher in protein? To make Indian meals higher in protein, you can pair them with roasted chana or peanuts; have besan chilla or moong dal chilla for breakfast and a bowl of dal rice for dinner; it's better to combine it with Greek yogurt. What can we add as a snacking option for high protein? As a snacking option, you can add roasted makhan, roasted channa or peanuts, sprouts chaat, and mixed veg cutlets cooked in an air fryer. What can we add as options for high-protein, refreshing drinks? You can add smoothies made with milk, berries and fruits as high-protein, refreshing drinks. To add some sweetness, you can add a little honey, but no sugar. ← Back to all blogs Keep exploring More from Antera Indian food Indian Wedding Catering: Comprehensive Guide To Indian Wedding Food Dec 7, 2026 Indian Food How to Choose Your Spice Level at an Indian Restaurant Without Losing the Flavour Oct 19, 2026 Indian Food How To Order Indian Food For Easy Group Sharing? Sep 23, 2026 Indian Food What Are The Signature Dishes Of Chettinad Cuisine In Tamil Nadu? Aug 29, 2026 Indian Food What Bhojpuri dishes are recommended if you are trying Uttar Pradesh and Bihari cuisine for the first time? Aug 29, 2026 ← 5 stories →"
+    }
+  ],
+  "mainText": "Home Menu Veg Starters Non Veg Starters Kababs & Tikkas Soups Indo Chinese Mains - Veg Indo Chinese Mains - Non Veg Dosa (Lunch Only) Kids Menu Veg Curries Non Veg Curries Weekday Lunch Thali Antera Signature Combos Biryanis - Non Veg Biryanis - Veg Breads Rice Antera Grand Feast Desserts Beverages Mocktails Cocktails Beers Spirits Wines Our Story Gallery Catering & Events Function Centre Franchise Contact 📅 Reserve Table Fulfilling nutritious goals is as simple as that. Traditional Indian kitchens are heavily dependent on pulses and paneer to make meals. By making it your preferred choice, you can easily fuel your body with high protein by using these ingredients that you are already using throughout the week. High-protein vegetarian Indian food includes dairy-based and plant-based products that support muscles, tissue growth, and help to maintain overall health. Common sources of protein included in Indian food items are pulses, paneer, sprouts, chana, milk, beans and whole grains. Including these foods in daily meals helps to maintain a balanced vegetarian diet. But there is one frequent question that's on the mind of high-protein veg Indian people: are vegetarians getting enough protein without meat, eggs or fish? The answer to this question is yes; they can get enough protein without including meat, eggs, or fish in their dish by including ingredients like chickpeas, rajma, paneer, pulses and so on. Even if they go to restaurants, they can order dishes like paneer tacos, paneer bhurji, paneer tikka, rajma rice bowl, mushroom tikka and many more dishes according to their taste. Let's take an example of one dish that is high in protein: Paneer Tacos. Firstly, for the outer layer of tacos, chefs can take that layer of besan ka chila”. To make that, what they have to do is take besan in a bowl and add some finely chopped veggies like onion, carrot, or grated carrots, then make a batter by slowly adding the water to make sure that the batter maintains consistency. Then take the pan, grease it with olive oil, spread the batter evenly and cook it for 10 to 15 minutes; then your Chila is ready!Then, for the filling, you can take the mixture of cheese and boiled chickpeas and mix it well by adding some veggies of your choice, some spices including oregano and chilli flakes. Spread this filling on one side of the chilla, fold it from the other side, and toast it for 5 to 10 minutes, and your tasty, delicious, high-protein tacos are ready! Serve it with mint sauce or tomato ketchup. Along with that, in the restaurant you can order the following dishes as high-protein dishes:Thecha Paneer Bowl Protein source: yogurt and paneer You can order this bowl when you want to have something indulgent and tasty but with proper nourishment. In this bowl, soft paneer cubes are completely coated with chilli garlic Thecha, warm grains and finished with crunchy vegetables and a cool yogurt dressing. The combination of paneer and yogurt is the perfect punch of high protein without any effort. The other reason to love this bowl is that it works as a complete meal bowl. You can take this bowl as lunch or dinner. Instant Pot Rajma Protein source: kidney beansRajma chawal nights are always the comfort nights in your home. Kidney beans are the protein-dense legumes that deliver the Punjabi-style flavour without simmering for 2 hours. No soaking is required. Rajma is also a good source of fibre, so the combination of protein and fibre keeps you full for hours. Most people prefer it as a lunch meal so that they can work well with full energy for the rest of the day. Spinach KhichdiProtein highlight: moong dalKhichdi's name is well known as the sick food, but this is not true! This spinach khichdi is very comforting and made with a combination of yellow moong dal, which is easy to digest and also highly protein-rich. The fresh spinach adds iron and protein.You can prefer this when you feel something comforting, nourishing, warm and effortless. Mixed Veg Cutlet(Includes Chickpeas)Protein source: chickpea Snacks get skipped in the conversation of high-protein diets. But these mixed veg cutlets with a base of chickpeas make them an amazing dish. They are cooked in an air fryer with minimal olive oil until they turn crispy without deep frying. The mixture of these cutlets contains boiled potatoes, chickpeas, and veggies, giving the best texture with high protein. Cucumber Raita Protein source: Greek yogurt A bowl of cucumber raita is the easiest protein boost that you can add to your meal. Greek yogurt is used for the thick texture and high protein content. You can easily get 10 g of protein from 100 g of Greek yogurt, as compared to 3 to 4 g of regular dahi. Taking two large bowls in a week helps reduce fat. You can pair this raita with biryani, dal rice or any grain bowl. Easy Methi Thepla Protein highlights: whole grains paired with yogurt As per the name of Thepla, you might not consider it a protein source, but whole wheat flour and fenugreek are the nutritional boosters. Methi Thepla is a meal prep-friendly item in Indian kitchens. You can store the mixture of Thepla in an airtight container and refrigerate it for 3 days, but make sure to warm it before serving. For a complete balanced plate, you can pair it with cucumber raita or spinach khichdi. Conclusion Completing the daily protein target is easy with vegetarian dishes and delicious Indian cuisine. By focusing on protein-rich staples and lentils, Greek yogurt, and chickpeas, you can enjoy the amazing and delicious flavours without relying on meat. Ordering dishes like paneer ghee roast and Choti moti paneer from the rich vegetarian menu of Antera restaurant ensures a satisfying and balanced meal of high-protein vegetarian and Indian food in Riverstone. The diversity of Indian spices used in vegetarian dishes means you need to sacrifice good taste for complete nutrition. Data sources: Petite paprika NSW Government Food Authority Frequently Asked Questions Which Indian dishes contain high protein except meat? The indian dishes that contain high protein rather than meat are paneer tikka, soya chunk curry, chickpea salad and cucumber raita. What to avoid on an Indian menu when looking for high protein dishes? When looking for high-protein dishes, you can avoid naans, creamy kormas, malai curries and sugary chutneys. How to make Indian meals higher in protein? To make Indian meals higher in protein, you can pair them with roasted chana or peanuts; have besan chilla or moong dal chilla for breakfast and a bowl of dal rice for dinner; it's better to combine it with Greek yogurt. What can we add as a snacking option for high protein? As a snacking option, you can add roasted makhan, roasted channa or peanuts, sprouts chaat, and mixed veg cutlets cooked in an air fryer. What can we add as options for high-protein, refreshing drinks? You can add smoothies made with milk, berries and fruits as high-protein, refreshing drinks. To add some sweetness, you can add a little honey, but no sugar. ← Back to all blogs Keep exploring More from Antera Indian food Indian Wedding Catering: Comprehensive Guide To Indian Wedding Food Dec 7, 2026 Indian Food How to Choose Your Spice Level at an Indian Restaurant Without Losing the Flavour Oct 19, 2026 Indian Food How To Order Indian Food For Easy Group Sharing? Sep 23, 2026 Indian Food What Are The Signature Dishes Of Chettinad Cuisine In Tamil Nadu? Aug 29, 2026 Indian Food What Bhojpuri dishes are recommended if you are trying Uttar Pradesh and Bihari cuisine for the first time? Aug 29, 2026 ← 5 stories → Floating Buttons Container --> Online Order Download Menu × ← →",
+  "forms": [
+    {
+      "id": null,
+      "className": "newsletter-form",
+      "action": "/ajax/subscribe.php",
+      "method": "POST",
+      "fields": [
+        {
+          "tag": "input",
+          "type": "hidden",
+          "name": "csrf_token",
+          "id": null,
+          "placeholder": null,
+          "required": false,
+          "value": "488c3591b9511346256f3f8f56d5042f4558951cadb8629cb55dc40fb0f24cec"
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "website_url_hp",
+          "id": null,
+          "placeholder": null,
+          "required": false,
+          "value": null
+        },
+        {
+          "tag": "input",
+          "type": "hidden",
+          "name": "form_start_time",
+          "id": null,
+          "placeholder": null,
+          "required": false,
+          "value": "1797579001"
+        },
+        {
+          "tag": "input",
+          "type": "email",
+          "name": "email",
+          "id": null,
+          "placeholder": "Your email address",
+          "required": true,
+          "value": null
+        },
+        {
+          "tag": "button",
+          "type": "submit",
+          "name": null,
+          "id": null,
+          "placeholder": null,
+          "required": false,
+          "value": null,
+          "text": "Join"
+        }
+      ]
+    }
+  ],
+  "links": {
+    "internal": [
+      "https://antera.com.au/",
+      "https://antera.com.au/about",
+      "https://antera.com.au/assets/images/menu/Latest-menu.pdf",
+      "https://antera.com.au/blog/",
+      "https://antera.com.au/blog/how-is-a-small-ingredient-coriander-important-for-every-indian-dish",
+      "https://antera.com.au/blog/how-to-choose-your-spice-level-at-an-indian-restaurant-without-losing-the-flavour",
+      "https://antera.com.au/blog/how-to-order-indian-food-for-easy-group-sharing",
+      "https://antera.com.au/blog/indian-wedding-catering-comprehensive-guide-to-indian-wedding-food",
+      "https://antera.com.au/blog/what-are-the-signature-dishes-of-chettinad-cuisine-in-tamil-nadu",
+      "https://antera.com.au/blog/what-bhojpuri-dishes-are-recommended-if-you-are-trying-uttar-pradesh-and-bihari-cuisine-for-the-first-time",
+      "https://antera.com.au/catering",
+      "https://antera.com.au/contact",
+      "https://antera.com.au/franchise",
+      "https://antera.com.au/function-centre",
+      "https://antera.com.au/gallery",
+      "https://antera.com.au/menu",
+      "https://antera.com.au/menu.php",
+      "https://antera.com.au/menu.php?category=veg-curries",
+      "https://antera.com.au/menu?category=antera-grand-feast",
+      "https://antera.com.au/menu?category=antera-signature-combos",
+      "https://antera.com.au/menu?category=beers",
+      "https://antera.com.au/menu?category=beverages",
+      "https://antera.com.au/menu?category=biryanis-non-veg",
+      "https://antera.com.au/menu?category=biryanis-veg",
+      "https://antera.com.au/menu?category=breads",
+      "https://antera.com.au/menu?category=cocktails",
+      "https://antera.com.au/menu?category=desserts",
+      "https://antera.com.au/menu?category=dosa-lunch-only",
+      "https://antera.com.au/menu?category=indo-chinese-mains-non-veg",
+      "https://antera.com.au/menu?category=indo-chinese-mains-veg",
+      "https://antera.com.au/menu?category=kababs-tikkas",
+      "https://antera.com.au/menu?category=kids-menu",
+      "https://antera.com.au/menu?category=mocktails",
+      "https://antera.com.au/menu?category=non-veg-curries",
+      "https://antera.com.au/menu?category=non-veg-starters",
+      "https://antera.com.au/menu?category=rice",
+      "https://antera.com.au/menu?category=soups",
+      "https://antera.com.au/menu?category=spirits",
+      "https://antera.com.au/menu?category=veg-curries",
+      "https://antera.com.au/menu?category=veg-starters",
+      "https://antera.com.au/menu?category=weekday-lunch-thali",
+      "https://antera.com.au/menu?category=wines",
+      "https://antera.com.au/reservation"
+    ],
+    "external": [
+      "https://flymediatech.com/",
+      "https://orderonline-antera.twirll.com/order-online/menu",
+      "https://wa.me/61481552666",
+      "https://www.facebook.com/people/Antera-Riverstone/61578949727535/",
+      "https://www.instagram.com/anterariverstone/",
+      "https://www.tiktok.com/@antera.riverstone"
+    ],
+    "tel": [
+      "tel:+61481552666",
+      "tel:0286052666"
+    ],
+    "mailto": [
+      "mailto:anterariv@gmail.com"
+    ]
+  },
+  "media": [
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/logo.png",
+      "localPath": "/assets/images/logo.png",
+      "alt": "Antera",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_biryani.jpg",
+      "localPath": "/assets/images/dishes/chicken_biryani.jpg",
+      "alt": "Category Preview",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/blog/e73578a66bd65544296c8e6e6fb29417.png",
+      "localPath": "/assets/uploads/blog/e73578a66bd65544296c8e6e6fb29417.png",
+      "alt": "What Do You Order From The Vegetarian Menu For High Protein?",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/blog/c103b721c92bbafc8831b5e4de4a8e60.png",
+      "localPath": "/assets/uploads/blog/c103b721c92bbafc8831b5e4de4a8e60.png",
+      "alt": "Indian Wedding Catering: Comprehensive Guide To Indian Wedding Food",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/blog/e711cdb1d5cae9b82775a91c5e85c8eb.png",
+      "localPath": "/assets/uploads/blog/e711cdb1d5cae9b82775a91c5e85c8eb.png",
+      "alt": "How to Choose Your Spice Level at an Indian Restaurant Without Losing the Flavour",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/blog/9b128cc831420cf1d1e90b5114c72770.png",
+      "localPath": "/assets/uploads/blog/9b128cc831420cf1d1e90b5114c72770.png",
+      "alt": "How To Order Indian Food For Easy Group Sharing?",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/blog/55c05f4b664ebcd275ee6cc1ed916171.png",
+      "localPath": "/assets/uploads/blog/55c05f4b664ebcd275ee6cc1ed916171.png",
+      "alt": "What Are The Signature Dishes Of Chettinad Cuisine In Tamil Nadu?",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/uploads/blog/a8341e5797f0b43e0a8da219e6ea0993.png",
+      "localPath": "/assets/uploads/blog/a8341e5797f0b43e0a8da219e6ea0993.png",
+      "alt": "What Bhojpuri dishes are recommended if you are trying Uttar Pradesh and Bihari cuisine for the first time?",
+      "title": null,
+      "width": null,
+      "height": null,
+      "loading": "lazy"
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/svg/handi.png",
+      "localPath": "/assets/svg/handi.png",
+      "alt": "",
+      "title": null,
+      "width": "120",
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/svg/mandala.png",
+      "localPath": "/assets/svg/mandala.png",
+      "alt": "",
+      "title": null,
+      "width": "200",
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image",
+      "url": "https://antera.com.au/assets/svg/saffron.png",
+      "localPath": "/assets/svg/saffron.png",
+      "alt": "",
+      "title": null,
+      "width": "80",
+      "height": null,
+      "loading": null
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/gobi_65_chilli.jpg",
+      "localPath": "/assets/images/dishes/gobi_65_chilli.jpg",
+      "alt": "Veg Starters"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_65_chilli.jpg",
+      "localPath": "/assets/images/dishes/chicken_65_chilli.jpg",
+      "alt": "Non Veg Starters"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/tandoori_chicken.jpg",
+      "localPath": "/assets/images/dishes/tandoori_chicken.jpg",
+      "alt": "Kababs & Tikkas"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/manchow_soup_new.jpg",
+      "localPath": "/assets/images/dishes/manchow_soup_new.jpg",
+      "alt": "Soups"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/veg_manchurian.jpg",
+      "localPath": "/assets/images/dishes/veg_manchurian.jpg",
+      "alt": "Indo Chinese Mains - Veg"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_chilli.jpg",
+      "localPath": "/assets/images/dishes/chicken_chilli.jpg",
+      "alt": "Indo Chinese Mains - Non Veg"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/dosa_varieties.jpg",
+      "localPath": "/assets/images/dishes/dosa_varieties.jpg",
+      "alt": "Dosa (Lunch Only)"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_nuggets.jpg",
+      "localPath": "/assets/images/dishes/chicken_nuggets.jpg",
+      "alt": "Kids Menu"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/palak_paneer.jpg",
+      "localPath": "/assets/images/dishes/palak_paneer.jpg",
+      "alt": "Veg Curries"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/mutton_curry.jpg",
+      "localPath": "/assets/images/dishes/mutton_curry.jpg",
+      "alt": "Non Veg Curries"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/feast_thali_mutton.jpg",
+      "localPath": "/assets/images/dishes/feast_thali_mutton.jpg",
+      "alt": "Weekday Lunch Thali"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/combo_pakodi_korma.jpg",
+      "localPath": "/assets/images/dishes/combo_pakodi_korma.jpg",
+      "alt": "Antera Signature Combos"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chicken_biryani.jpg",
+      "localPath": "/assets/images/dishes/chicken_biryani.jpg",
+      "alt": "Biryanis - Non Veg"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/mix_veg_biryani.jpg",
+      "localPath": "/assets/images/dishes/mix_veg_biryani.jpg",
+      "alt": "Biryanis - Veg"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/garlic_naan.jpg",
+      "localPath": "/assets/images/dishes/garlic_naan.jpg",
+      "alt": "Breads"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/jeera_rice.jpg",
+      "localPath": "/assets/images/dishes/jeera_rice.jpg",
+      "alt": "Rice"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/grand_feast.jpg",
+      "localPath": "/assets/images/dishes/grand_feast.jpg",
+      "alt": "Antera Grand Feast"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/gulab_jamun.jpg",
+      "localPath": "/assets/images/dishes/gulab_jamun.jpg",
+      "alt": "Desserts"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/mango_lassi.jpg",
+      "localPath": "/assets/images/dishes/mango_lassi.jpg",
+      "alt": "Beverages"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/lychee_cocktail.jpg",
+      "localPath": "/assets/images/dishes/lychee_cocktail.jpg",
+      "alt": "Mocktails"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/long_island_cocktail.jpg",
+      "localPath": "/assets/images/dishes/long_island_cocktail.jpg",
+      "alt": "Cocktails"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/beer_bottles.jpg",
+      "localPath": "/assets/images/dishes/beer_bottles.jpg",
+      "alt": "Beers"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/chivas.jpg",
+      "localPath": "/assets/images/dishes/chivas.jpg",
+      "alt": "Spirits"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/brut_cuvee.jpg",
+      "localPath": "/assets/images/dishes/brut_cuvee.jpg",
+      "alt": "Wines"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/nalli_biryani.jpg",
+      "localPath": "/assets/images/dishes/nalli_biryani.jpg",
+      "alt": "Best Sellers"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/paneer_masala.jpg",
+      "localPath": "/assets/images/dishes/paneer_masala.jpg",
+      "alt": "Vegetarian"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/guntur_chicken.jpg",
+      "localPath": "/assets/images/dishes/guntur_chicken.jpg",
+      "alt": "Spicy Picks"
+    },
+    {
+      "type": "image-data-attr",
+      "url": "https://antera.com.au/assets/images/dishes/mutton_biryani.jpg",
+      "localPath": "/assets/images/dishes/mutton_biryani.jpg",
+      "alt": "Signature Combos"
+    },
+    {
+      "type": "pdf",
+      "url": "https://antera.com.au/assets/images/menu/Latest-menu.pdf",
+      "localPath": "/assets/images/menu/Latest-menu.pdf",
+      "label": "Download Menu"
+    }
+  ],
+  "stylesheets": [
+    "/assets/css/style.css",
+    "/assets/css/animations.css",
+    "/assets/css/banner.css",
+    "/assets/css/blog.css"
+  ],
+  "scripts": [
+    "https://www.googletagmanager.com/gtag/js?id=G-J8919308CE",
+    "/assets/js/main.js"
+  ]
+}
